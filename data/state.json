@@ -1,21 +1,14 @@
 {
   "seenArticles": {
-    "https://github.com/ZhuLinsen/daily_stock_analysis": 1795331476.0746834,
-    "https://github.com/HKUDS/Vibe-Trading": 1795377179.978363,
+    "https://github.com/ZhuLinsen/daily_stock_analysis": 1795897376.2629945,
+    "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795377179.9783728,
-    "https://devin.ai/blog/devin-apps": 1794680463.7474358,
-    "https://huggingface.co/blog/ggml-org/llama-cpp-v1": 1794680463.7474513,
-    "https://huggingface.co/blog/allenai/xybench": 1794680463.7474642,
-    "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia": 1794680463.747489,
-    "https://openai.com/index/introducing-chatgpt-wallet": 1794680463.747475,
     "https://cursor.com/blog/security-incident-update": 1794725692.411538,
     "https://simonwillison.net/2026/Nov/13/datasette-cluster-map": 1794725692.4115837,
     "https://huggingface.co/papers/2611.10439": 1794725692.4115517,
     "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": 1794725692.4115627,
     "https://latent.space/p/ainews-the-no-ai-slop-manifesto": 1794769287.539589,
-    "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams": 1794680463.7475035,
-    "https://simonwillison.net/2026/Nov/13/datasette-leaflet": 1794680463.7475245,
     "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature": 1794725692.4115756,
     "https://openai.com/business/customer-stories/shield": 1794725692.4115915,
     "https://simonwillison.net/2026/Nov/14/datasette-llm": 1794769287.5395997,
@@ -146,42 +139,44 @@
     "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795814991.0452697,
     "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": 1795853568.3763242,
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": 1795853568.3763928,
-    "https://huggingface.co/papers/2611.30025": 1795814991.0452416,
+    "https://huggingface.co/papers/2611.30025": 1795897376.2629626,
     "https://huggingface.co/papers/2611.27112": 1795814991.0452857,
     "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": 1795814991.045299,
-    "https://huggingface.co/blog/video-trainium3": 1795814991.045312,
+    "https://huggingface.co/blog/video-trainium3": 1795897376.2630157,
     "https://simonwillison.net/2026/Nov/27/datasette-mcp": 1795853568.3763406,
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": 1795853568.3763523,
-    "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": 1795853568.3763669
+    "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": 1795853568.3763669,
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795897376.2629406,
+    "https://huggingface.co/papers/2611.33885": 1795897376.2629817
   },
   "seenTweets": {},
   "seenVideos": {},
   "sentStories": {
     "https://github.com/ZhuLinsen/daily_stock_analysis": {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (73,653 stars)",
+      "title": "ZhuLinsen/daily_stock_analysis (75,156 stars)",
       "normalized_title": "zhulinsen daily_stock_analysis",
       "content_hash": "",
-      "last_sent": 1795331476.074677,
-      "digest_type": "morning",
+      "last_sent": 1795897376.2629893,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://github.com/HKUDS/Vibe-Trading": {
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "title": "HKUDS/Vibe-Trading (38,696 stars)",
+      "title": "HKUDS/Vibe-Trading (39,177 stars)",
       "normalized_title": "hkuds vibe",
       "content_hash": "",
-      "last_sent": 1795377179.9783576,
+      "last_sent": 1795897376.263,
       "digest_type": "evening",
       "score": 0.0
     },
     "title:zhulinsen daily_stock_analysis": {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (73,653 stars)",
+      "title": "ZhuLinsen/daily_stock_analysis (75,156 stars)",
       "normalized_title": "zhulinsen daily_stock_analysis",
       "content_hash": "",
-      "last_sent": 1795331476.074677,
-      "digest_type": "morning",
+      "last_sent": 1795897376.2629893,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
@@ -226,96 +221,6 @@
       "normalized_title": "llm",
       "content_hash": "",
       "last_sent": 1795289569.846311,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/devin-apps": {
-      "url": "https://devin.ai/blog/devin-apps",
-      "title": "Introducing Devin Apps",
-      "normalized_title": "introducing devin apps",
-      "content_hash": "",
-      "last_sent": 1794680463.747429,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing devin apps": {
-      "url": "https://devin.ai/blog/devin-apps",
-      "title": "Introducing Devin Apps",
-      "normalized_title": "introducing devin apps",
-      "content_hash": "",
-      "last_sent": 1794680463.747429,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ggml-org/llama-cpp-v1": {
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "normalized_title": "llama cpp v1 0 0",
-      "content_hash": "",
-      "last_sent": 1794680463.7474427,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:llama cpp v1 0 0": {
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "normalized_title": "llama cpp v1 0 0",
-      "content_hash": "",
-      "last_sent": 1794680463.7474427,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/xybench": {
-      "url": "https://huggingface.co/blog/allenai/xybench",
-      "title": "XYBench: Helping with the problem behind the question",
-      "normalized_title": "xybench",
-      "content_hash": "",
-      "last_sent": 1794680463.7474592,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:xybench": {
-      "url": "https://huggingface.co/blog/allenai/xybench",
-      "title": "XYBench: Helping with the problem behind the question",
-      "normalized_title": "xybench",
-      "content_hash": "",
-      "last_sent": 1794680463.7474592,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia": {
-      "url": "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia",
-      "title": "[AINews] Jensen Huang resigns after 33 years leading NVIDIA",
-      "normalized_title": "jensen huang resigns after 33 years leading nvidia",
-      "content_hash": "",
-      "last_sent": 1794680463.7474806,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:jensen huang resigns after 33 years leading nvidia": {
-      "url": "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia",
-      "title": "[AINews] Jensen Huang resigns after 33 years leading NVIDIA",
-      "normalized_title": "jensen huang resigns after 33 years leading nvidia",
-      "content_hash": "",
-      "last_sent": 1794680463.7474806,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/introducing-chatgpt-wallet": {
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "title": "Introducing ChatGPT Wallet",
-      "normalized_title": "introducing chatgpt wallet",
-      "content_hash": "",
-      "last_sent": 1794680463.7474697,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing chatgpt wallet": {
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "title": "Introducing ChatGPT Wallet",
-      "normalized_title": "introducing chatgpt wallet",
-      "content_hash": "",
-      "last_sent": 1794680463.7474697,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -406,33 +311,6 @@
       "normalized_title": "the no ai slop manifesto",
       "content_hash": "",
       "last_sent": 1794769287.5395715,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams": {
-      "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams",
-      "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-      "normalized_title": "how ai is helping care teams get patients the right care sooner",
-      "content_hash": "",
-      "last_sent": 1794680463.747496,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:how ai is helping care teams get patients the right care sooner": {
-      "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams",
-      "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-      "normalized_title": "how ai is helping care teams get patients the right care sooner",
-      "content_hash": "",
-      "last_sent": 1794680463.747496,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/13/datasette-leaflet": {
-      "url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet",
-      "title": "datasette-leaflet 0.3",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1794680463.7475183,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -1842,10 +1720,10 @@
     },
     "title:hkuds vibe": {
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "title": "HKUDS/Vibe-Trading (38,696 stars)",
+      "title": "HKUDS/Vibe-Trading (39,177 stars)",
       "normalized_title": "hkuds vibe",
       "content_hash": "",
-      "last_sent": 1795377179.9783576,
+      "last_sent": 1795897376.263,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2727,8 +2605,8 @@
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning (2 upvotes)",
       "normalized_title": "damped atomic wave integration neurons a universal primitive for continuous",
       "content_hash": "",
-      "last_sent": 1795814991.045228,
-      "digest_type": "morning",
+      "last_sent": 1795897376.26295,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:damped atomic wave integration neurons a universal primitive for continuous": {
@@ -2736,8 +2614,8 @@
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning (2 upvotes)",
       "normalized_title": "damped atomic wave integration neurons a universal primitive for continuous",
       "content_hash": "",
-      "last_sent": 1795814991.045228,
-      "digest_type": "morning",
+      "last_sent": 1795897376.26295,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/papers/2611.27112": {
@@ -2781,8 +2659,8 @@
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "normalized_title": "taking trainium3 to the track generating videos with ltx",
       "content_hash": "",
-      "last_sent": 1795814991.045305,
-      "digest_type": "morning",
+      "last_sent": 1795897376.2630088,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:taking trainium3 to the track generating videos with ltx": {
@@ -2790,8 +2668,8 @@
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "normalized_title": "taking trainium3 to the track generating videos with ltx",
       "content_hash": "",
-      "last_sent": 1795814991.045305,
-      "digest_type": "morning",
+      "last_sent": 1795897376.2630088,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/27/datasette-mcp": {
@@ -2837,6 +2715,42 @@
       "content_hash": "",
       "last_sent": 1795853568.376358,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "normalized_title": "code",
+      "content_hash": "",
+      "last_sent": 1795897376.2629218,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:code": {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "normalized_title": "code",
+      "content_hash": "",
+      "last_sent": 1795897376.2629218,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2611.33885": {
+      "url": "https://huggingface.co/papers/2611.33885",
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing (4 upvotes)",
+      "normalized_title": "layoutrecall preserving appearance in multi round 3d layout",
+      "content_hash": "",
+      "last_sent": 1795897376.2629738,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:layoutrecall preserving appearance in multi round 3d layout": {
+      "url": "https://huggingface.co/papers/2611.33885",
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing (4 upvotes)",
+      "normalized_title": "layoutrecall preserving appearance in multi round 3d layout",
+      "content_hash": "",
+      "last_sent": 1795897376.2629738,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
