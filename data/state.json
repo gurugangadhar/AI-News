@@ -5,13 +5,7 @@
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": 1794867784.599349,
-    "https://huggingface.co/papers/2611.18130": 1794812167.1285558,
-    "https://huggingface.co/papers/2611.16378": 1794812167.1285775,
-    "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup": 1794812167.128607,
     "https://simonwillison.net/2026/Nov/15/datasette": 1794903307.5641618,
-    "https://simonwillison.net/2026/Nov/15/datasette-2": 1794812167.1286383,
-    "https://openai.com/index/step-toward-defining-the-standard-model": 1794812167.128652,
-    "https://openai.com/index/our-new-blog-for-science": 1794812167.1286662,
     "https://huggingface.co/blog/openrouter": 1794949789.7922697,
     "https://latent.space/p/bfl": 1794949789.7923546,
     "https://simonwillison.net/2026/Nov/15/datasette-apps": 1794867784.599271,
@@ -80,7 +74,7 @@
     "https://simonwillison.net/2026/Nov/20/llm-gemini": 1795289569.8463142,
     "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
     "https://openai.com/index/perplexity-and-intelligence": 1795377179.978344,
-    "https://github.com/codewhale-hq/Codewhale": 1795938534.5571883,
+    "https://github.com/codewhale-hq/Codewhale": 1796028505.257343,
     "https://huggingface.co/papers/2611.25604": 1795377179.9783816,
     "https://huggingface.co/papers/2611.27973": 1795420706.77129,
     "https://huggingface.co/papers/2611.27915": 1795420706.7713053,
@@ -140,7 +134,11 @@
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795985038.746495,
     "https://huggingface.co/papers/2611.33885": 1795985038.746538,
     "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": 1795938534.5571792,
-    "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795985038.7465258
+    "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795985038.7465258,
+    "https://huggingface.co/papers/2611.36545": 1796028505.257327,
+    "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796028505.2573745,
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796028505.2573855
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -235,60 +233,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2611.18130": {
-      "url": "https://huggingface.co/papers/2611.18130",
-      "title": "JFinBench: A Continuously Refreshable Japanese Financial Benchmark from the Latest Certification Exams (1 upvotes)",
-      "normalized_title": "jfinbench",
-      "content_hash": "",
-      "last_sent": 1794812167.1285243,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:jfinbench": {
-      "url": "https://huggingface.co/papers/2611.18130",
-      "title": "JFinBench: A Continuously Refreshable Japanese Financial Benchmark from the Latest Certification Exams (1 upvotes)",
-      "normalized_title": "jfinbench",
-      "content_hash": "",
-      "last_sent": 1794812167.1285243,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.16378": {
-      "url": "https://huggingface.co/papers/2611.16378",
-      "title": "Evidence-Governed Adoption of Self-Generated Updates in Autonomous AI Agents (1 upvotes)",
-      "normalized_title": "evidence governed adoption of self",
-      "content_hash": "",
-      "last_sent": 1794812167.1285667,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:evidence governed adoption of self": {
-      "url": "https://huggingface.co/papers/2611.16378",
-      "title": "Evidence-Governed Adoption of Self-Generated Updates in Autonomous AI Agents (1 upvotes)",
-      "normalized_title": "evidence governed adoption of self",
-      "content_hash": "",
-      "last_sent": 1794812167.1285667,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup": {
-      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup",
-      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-      "normalized_title": "ai day seoul brings together korea s industry leaders startups and developer communities",
-      "content_hash": "",
-      "last_sent": 1794812167.1285884,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:ai day seoul brings together korea s industry leaders startups and developer communities": {
-      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup",
-      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-      "normalized_title": "ai day seoul brings together korea s industry leaders startups and developer communities",
-      "content_hash": "",
-      "last_sent": 1794812167.1285884,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/15/datasette": {
       "url": "https://simonwillison.net/2026/Nov/15/datasette",
       "title": "datasette 1.0a43",
@@ -304,60 +248,6 @@
       "normalized_title": "datasette 1 0a43",
       "content_hash": "",
       "last_sent": 1794903307.564156,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/15/datasette-2": {
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-2",
-      "title": "datasette 0.65.6",
-      "normalized_title": "datasette 0 65 6",
-      "content_hash": "",
-      "last_sent": 1794812167.1286323,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette 0 65 6": {
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-2",
-      "title": "datasette 0.65.6",
-      "normalized_title": "datasette 0 65 6",
-      "content_hash": "",
-      "last_sent": 1794812167.1286323,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/step-toward-defining-the-standard-model": {
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "normalized_title": "a step toward defining the standard model on a lattice",
-      "content_hash": "",
-      "last_sent": 1794812167.1286438,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:a step toward defining the standard model on a lattice": {
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "normalized_title": "a step toward defining the standard model on a lattice",
-      "content_hash": "",
-      "last_sent": 1794812167.1286438,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/our-new-blog-for-science": {
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "title": "Our new blog for science",
-      "normalized_title": "our new blog for science",
-      "content_hash": "",
-      "last_sent": 1794812167.1286607,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:our new blog for science": {
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "title": "Our new blog for science",
-      "normalized_title": "our new blog for science",
-      "content_hash": "",
-      "last_sent": 1794812167.1286607,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -1542,19 +1432,19 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,222 stars)",
+      "title": "codewhale-hq/Codewhale (41,218 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1795938534.5571833,
+      "last_sent": 1796028505.2573361,
       "digest_type": "morning",
       "score": 0.0
     },
     "title:codewhale hq codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,222 stars)",
+      "title": "codewhale-hq/Codewhale (41,218 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1795938534.5571833,
+      "last_sent": 1796028505.2573361,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2618,6 +2508,78 @@
       "content_hash": "",
       "last_sent": 1795985038.7465227,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2611.36545": {
+      "url": "https://huggingface.co/papers/2611.36545",
+      "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+      "normalized_title": "kvae 3 0",
+      "content_hash": "",
+      "last_sent": 1796028505.2573075,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:kvae 3 0": {
+      "url": "https://huggingface.co/papers/2611.36545",
+      "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+      "normalized_title": "kvae 3 0",
+      "content_hash": "",
+      "last_sent": 1796028505.2573075,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2611.35909": {
+      "url": "https://huggingface.co/papers/2611.35909",
+      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+      "normalized_title": "entity3r an end to end entity",
+      "content_hash": "",
+      "last_sent": 1796028505.257349,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:entity3r an end to end entity": {
+      "url": "https://huggingface.co/papers/2611.35909",
+      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+      "normalized_title": "entity3r an end to end entity",
+      "content_hash": "",
+      "last_sent": 1796028505.257349,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "normalized_title": "lenny s podcast coding is solved now what do we do",
+      "content_hash": "",
+      "last_sent": 1796028505.2573614,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:lenny s podcast coding is solved now what do we do": {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "normalized_title": "lenny s podcast coding is solved now what do we do",
+      "content_hash": "",
+      "last_sent": 1796028505.2573614,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils": {
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "title": "sqlite-utils 4.2.2",
+      "normalized_title": "sqlite",
+      "content_hash": "",
+      "last_sent": 1796028505.2573824,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:sqlite": {
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "title": "sqlite-utils 4.2.2",
+      "normalized_title": "sqlite",
+      "content_hash": "",
+      "last_sent": 1796028505.2573824,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
