@@ -4,15 +4,9 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": 1794867784.599349,
     "https://simonwillison.net/2026/Nov/15/datasette": 1794903307.5641618,
     "https://huggingface.co/blog/openrouter": 1794949789.7922697,
     "https://latent.space/p/bfl": 1794949789.7923546,
-    "https://simonwillison.net/2026/Nov/15/datasette-apps": 1794867784.599271,
-    "https://devin.ai/blog/cognition-mckinsey-alliance": 1794867784.5992858,
-    "https://huggingface.co/papers/2611.18550": 1794867784.5993013,
-    "https://blogs.nvidia.com/blog/lambda-photonics": 1794867784.5993145,
-    "https://openai.com/index/strengthening-online-child-safety": 1794867784.599328,
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers": 1794949789.7923903,
     "https://openai.com/index/science-at-the-frontier": 1794949789.792399,
     "https://huggingface.co/papers/2611.21218": 1794903307.564151,
@@ -138,7 +132,16 @@
     "https://huggingface.co/papers/2611.36545": 1796028505.257327,
     "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
     "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796028505.2573745,
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796028505.2573855
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796028505.2573855,
+    "https://latent.space/p/canva": 1796093134.77081,
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": 1796093134.7708306,
+    "https://huggingface.co/blog/allenai/olmicro": 1796093134.7708485,
+    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": 1796093134.770864,
+    "https://openai.com/business/customer-stories/netomi-2026": 1796093134.7708774,
+    "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": 1796093134.770906,
+    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": 1796093134.7709343,
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": 1796093134.7709644,
+    "https://simonwillison.net/2026/Nov/30/week-progress": 1796093134.7709816
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -215,24 +218,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
-      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "normalized_title": "understanding positional embeddings in modern llms",
-      "content_hash": "",
-      "last_sent": 1794867784.5993416,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:understanding positional embeddings in modern llms": {
-      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "normalized_title": "understanding positional embeddings in modern llms",
-      "content_hash": "",
-      "last_sent": 1794867784.5993416,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/15/datasette": {
       "url": "https://simonwillison.net/2026/Nov/15/datasette",
       "title": "datasette 1.0a43",
@@ -284,87 +269,6 @@
       "normalized_title": "building visual intelligence andreas blattmann dustin podell black forest labs",
       "content_hash": "",
       "last_sent": 1794949789.792341,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/15/datasette-apps": {
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-apps",
-      "title": "datasette-apps 0.4a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1794867784.5992668,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/cognition-mckinsey-alliance": {
-      "url": "https://devin.ai/blog/cognition-mckinsey-alliance",
-      "title": "Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering",
-      "normalized_title": "cognition and mckinsey form an alliance to help enterprises prove the value of ai in software engineering",
-      "content_hash": "",
-      "last_sent": 1794867784.5992765,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:cognition and mckinsey form an alliance to help enterprises prove the value of ai in software engineering": {
-      "url": "https://devin.ai/blog/cognition-mckinsey-alliance",
-      "title": "Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering",
-      "normalized_title": "cognition and mckinsey form an alliance to help enterprises prove the value of ai in software engineering",
-      "content_hash": "",
-      "last_sent": 1794867784.5992765,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.18550": {
-      "url": "https://huggingface.co/papers/2611.18550",
-      "title": "Restoring Diversity in Distilled Image and Video Generators by Probing Activations",
-      "normalized_title": "restoring diversity in distilled image and video generators by probing activations",
-      "content_hash": "",
-      "last_sent": 1794867784.5992944,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:restoring diversity in distilled image and video generators by probing activations": {
-      "url": "https://huggingface.co/papers/2611.18550",
-      "title": "Restoring Diversity in Distilled Image and Video Generators by Probing Activations",
-      "normalized_title": "restoring diversity in distilled image and video generators by probing activations",
-      "content_hash": "",
-      "last_sent": 1794867784.5992944,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/lambda-photonics": {
-      "url": "https://blogs.nvidia.com/blog/lambda-photonics",
-      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "normalized_title": "lambda boosts ai factory resiliency and efficiency with nvidia photonics",
-      "content_hash": "",
-      "last_sent": 1794867784.5993083,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:lambda boosts ai factory resiliency and efficiency with nvidia photonics": {
-      "url": "https://blogs.nvidia.com/blog/lambda-photonics",
-      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "normalized_title": "lambda boosts ai factory resiliency and efficiency with nvidia photonics",
-      "content_hash": "",
-      "last_sent": 1794867784.5993083,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/strengthening-online-child-safety": {
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "normalized_title": "strengthening the fight against online child sexual abuse with new tools and support",
-      "content_hash": "",
-      "last_sent": 1794867784.5993211,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:strengthening the fight against online child sexual abuse with new tools and support": {
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "normalized_title": "strengthening the fight against online child sexual abuse with new tools and support",
-      "content_hash": "",
-      "last_sent": 1794867784.5993211,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2579,6 +2483,168 @@
       "normalized_title": "sqlite",
       "content_hash": "",
       "last_sent": 1796028505.2573824,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/canva": {
+      "url": "https://latent.space/p/canva",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "normalized_title": "how canva competes in the ai era models evals mcp",
+      "content_hash": "",
+      "last_sent": 1796093134.770785,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how canva competes in the ai era models evals mcp": {
+      "url": "https://latent.space/p/canva",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "normalized_title": "how canva competes in the ai era models evals mcp",
+      "content_hash": "",
+      "last_sent": 1796093134.770785,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "normalized_title": "state of open source on hugging face",
+      "content_hash": "",
+      "last_sent": 1796093134.7708228,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:state of open source on hugging face": {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "normalized_title": "state of open source on hugging face",
+      "content_hash": "",
+      "last_sent": 1796093134.7708228,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/olmicro": {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "normalized_title": "introducing olmicro small efficient hybrid models built in the open",
+      "content_hash": "",
+      "last_sent": 1796093134.7708383,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing olmicro small efficient hybrid models built in the open": {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "normalized_title": "introducing olmicro small efficient hybrid models built in the open",
+      "content_hash": "",
+      "last_sent": 1796093134.7708383,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "normalized_title": "bringing climate risk into focus with genfocal",
+      "content_hash": "",
+      "last_sent": 1796093134.7708576,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:bringing climate risk into focus with genfocal": {
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "normalized_title": "bringing climate risk into focus with genfocal",
+      "content_hash": "",
+      "last_sent": 1796093134.7708576,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/business/customer-stories/netomi-2026": {
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "normalized_title": "netomi unlocks the agentic web for the enterprise",
+      "content_hash": "",
+      "last_sent": 1796093134.7708704,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:netomi unlocks the agentic web for the enterprise": {
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "normalized_title": "netomi unlocks the agentic web for the enterprise",
+      "content_hash": "",
+      "last_sent": 1796093134.7708704,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": {
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "normalized_title": "your brain is not ram your personality is in the wetware viren jain google research",
+      "content_hash": "",
+      "last_sent": 1796093134.7708843,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:your brain is not ram your personality is in the wetware viren jain google research": {
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "normalized_title": "your brain is not ram your personality is in the wetware viren jain google research",
+      "content_hash": "",
+      "last_sent": 1796093134.7708843,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "normalized_title": "situational awareness 2 years in to the decade ahead",
+      "content_hash": "",
+      "last_sent": 1796093134.7709227,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:situational awareness 2 years in to the decade ahead": {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "normalized_title": "situational awareness 2 years in to the decade ahead",
+      "content_hash": "",
+      "last_sent": 1796093134.7709227,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "normalized_title": "granite docling v2 compact vision language models for end to",
+      "content_hash": "",
+      "last_sent": 1796093134.7709515,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:granite docling v2 compact vision language models for end to": {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "normalized_title": "granite docling v2 compact vision language models for end to",
+      "content_hash": "",
+      "last_sent": 1796093134.7709515,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Nov/30/week-progress": {
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "title": "Week Progress",
+      "normalized_title": "week progress",
+      "content_hash": "",
+      "last_sent": 1796093134.770976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:week progress": {
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "title": "Week Progress",
+      "normalized_title": "week progress",
+      "content_hash": "",
+      "last_sent": 1796093134.770976,
       "digest_type": "morning",
       "score": 0.0
     }
