@@ -4,17 +4,12 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://simonwillison.net/2026/Nov/15/datasette": 1794903307.5641618,
     "https://huggingface.co/blog/openrouter": 1794949789.7922697,
     "https://latent.space/p/bfl": 1794949789.7923546,
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers": 1794949789.7923903,
     "https://openai.com/index/science-at-the-frontier": 1794949789.792399,
-    "https://huggingface.co/papers/2611.21218": 1794903307.564151,
     "https://simonwillison.net/2026/Nov/17/go-proverbs": 1794988056.1827726,
-    "https://simonwillison.net/2026/Nov/16/llm": 1794903307.5641766,
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": 1794988056.1827888,
-    "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain": 1794903307.5641992,
-    "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26": 1794903307.5642097,
     "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026": 1795034784.8058221,
     "https://devin.ai/blog/introducing-devin-bots": 1795034784.8058696,
     "https://latent.space/p/cloudflare": 1795034784.8058822,
@@ -68,7 +63,7 @@
     "https://simonwillison.net/2026/Nov/20/llm-gemini": 1795289569.8463142,
     "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
     "https://openai.com/index/perplexity-and-intelligence": 1795377179.978344,
-    "https://github.com/codewhale-hq/Codewhale": 1796028505.257343,
+    "https://github.com/codewhale-hq/Codewhale": 1796142157.9031193,
     "https://huggingface.co/papers/2611.25604": 1795377179.9783816,
     "https://huggingface.co/papers/2611.27973": 1795420706.77129,
     "https://huggingface.co/papers/2611.27915": 1795420706.7713053,
@@ -131,8 +126,8 @@
     "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795985038.7465258,
     "https://huggingface.co/papers/2611.36545": 1796028505.257327,
     "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
-    "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796028505.2573745,
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796028505.2573855,
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796142157.9031389,
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796142157.9031737,
     "https://latent.space/p/canva": 1796093134.77081,
     "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": 1796093134.7708306,
     "https://huggingface.co/blog/allenai/olmicro": 1796093134.7708485,
@@ -141,7 +136,12 @@
     "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": 1796093134.770906,
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": 1796093134.7709343,
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": 1796093134.7709644,
-    "https://simonwillison.net/2026/Nov/30/week-progress": 1796093134.7709816
+    "https://simonwillison.net/2026/Nov/30/week-progress": 1796093134.7709816,
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": 1796142157.9030848,
+    "https://huggingface.co/blog/allenai/dr-tulu2": 1796142157.9030993,
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": 1796142157.903109,
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": 1796142157.9031527,
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville": 1796142157.9031603
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -218,24 +218,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Nov/15/datasette": {
-      "url": "https://simonwillison.net/2026/Nov/15/datasette",
-      "title": "datasette 1.0a43",
-      "normalized_title": "datasette 1 0a43",
-      "content_hash": "",
-      "last_sent": 1794903307.564156,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette 1 0a43": {
-      "url": "https://simonwillison.net/2026/Nov/15/datasette",
-      "title": "datasette 1.0a43",
-      "normalized_title": "datasette 1 0a43",
-      "content_hash": "",
-      "last_sent": 1794903307.564156,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/blog/openrouter": {
       "url": "https://huggingface.co/blog/openrouter",
       "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
@@ -308,24 +290,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2611.21218": {
-      "url": "https://huggingface.co/papers/2611.21218",
-      "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare (13 upvotes)",
-      "normalized_title": "inclusionmed",
-      "content_hash": "",
-      "last_sent": 1794903307.564131,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:inclusionmed": {
-      "url": "https://huggingface.co/papers/2611.21218",
-      "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare (13 upvotes)",
-      "normalized_title": "inclusionmed",
-      "content_hash": "",
-      "last_sent": 1794903307.564131,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/17/go-proverbs": {
       "url": "https://simonwillison.net/2026/Nov/17/go-proverbs",
       "title": "Quoting Go Proverbs",
@@ -344,24 +308,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Nov/16/llm": {
-      "url": "https://simonwillison.net/2026/Nov/16/llm",
-      "title": "llm 0.37.3",
-      "normalized_title": "llm 0 37 3",
-      "content_hash": "",
-      "last_sent": 1794903307.5641732,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:llm 0 37 3": {
-      "url": "https://simonwillison.net/2026/Nov/16/llm",
-      "title": "llm 0.37.3",
-      "normalized_title": "llm 0 37 3",
-      "content_hash": "",
-      "last_sent": 1794903307.5641732,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
       "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
       "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -377,42 +323,6 @@
       "normalized_title": "strengthening nato and allied cyber defenses with ai",
       "content_hash": "",
       "last_sent": 1794988056.1827831,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain": {
-      "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain",
-      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-      "normalized_title": "how the world s most advanced ai infrastructure supply chain invents the future",
-      "content_hash": "",
-      "last_sent": 1794903307.5641887,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how the world s most advanced ai infrastructure supply chain invents the future": {
-      "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain",
-      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-      "normalized_title": "how the world s most advanced ai infrastructure supply chain invents the future",
-      "content_hash": "",
-      "last_sent": 1794903307.5641887,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26": {
-      "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26",
-      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-      "normalized_title": "nvidia dgx spark developer kit turns a desk into a supercomputing lab",
-      "content_hash": "",
-      "last_sent": 1794903307.5642052,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:nvidia dgx spark developer kit turns a desk into a supercomputing lab": {
-      "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26",
-      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-      "normalized_title": "nvidia dgx spark developer kit turns a desk into a supercomputing lab",
-      "content_hash": "",
-      "last_sent": 1794903307.5642052,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -1336,20 +1246,20 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,218 stars)",
+      "title": "codewhale-hq/Codewhale (41,215 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1796028505.2573361,
-      "digest_type": "morning",
+      "last_sent": 1796142157.9031134,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:codewhale hq codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,218 stars)",
+      "title": "codewhale-hq/Codewhale (41,215 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1796028505.2573361,
-      "digest_type": "morning",
+      "last_sent": 1796142157.9031134,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:hkuds vibe": {
@@ -2455,8 +2365,8 @@
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "normalized_title": "lenny s podcast coding is solved now what do we do",
       "content_hash": "",
-      "last_sent": 1796028505.2573614,
-      "digest_type": "morning",
+      "last_sent": 1796142157.903125,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:lenny s podcast coding is solved now what do we do": {
@@ -2464,8 +2374,8 @@
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "normalized_title": "lenny s podcast coding is solved now what do we do",
       "content_hash": "",
-      "last_sent": 1796028505.2573614,
-      "digest_type": "morning",
+      "last_sent": 1796142157.903125,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/29/sqlite-utils": {
@@ -2473,8 +2383,8 @@
       "title": "sqlite-utils 4.2.2",
       "normalized_title": "sqlite",
       "content_hash": "",
-      "last_sent": 1796028505.2573824,
-      "digest_type": "morning",
+      "last_sent": 1796142157.9031694,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:sqlite": {
@@ -2482,8 +2392,8 @@
       "title": "sqlite-utils 4.2.2",
       "normalized_title": "sqlite",
       "content_hash": "",
-      "last_sent": 1796028505.2573824,
-      "digest_type": "morning",
+      "last_sent": 1796142157.9031694,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/canva": {
@@ -2646,6 +2556,96 @@
       "content_hash": "",
       "last_sent": 1796093134.770976,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "normalized_title": "harness engineering through configuration",
+      "content_hash": "",
+      "last_sent": 1796142157.9030657,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:harness engineering through configuration": {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "normalized_title": "harness engineering through configuration",
+      "content_hash": "",
+      "last_sent": 1796142157.9030657,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/dr-tulu2": {
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "normalized_title": "introducing dr tulu 2",
+      "content_hash": "",
+      "last_sent": 1796142157.9030945,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:introducing dr tulu 2": {
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "normalized_title": "introducing dr tulu 2",
+      "content_hash": "",
+      "last_sent": 1796142157.9030945,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "normalized_title": "people must remain in control of the future",
+      "content_hash": "",
+      "last_sent": 1796142157.903105,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:people must remain in control of the future": {
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "normalized_title": "people must remain in control of the future",
+      "content_hash": "",
+      "last_sent": 1796142157.903105,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "normalized_title": "nvidia advances wireless networks as platforms for physical ai",
+      "content_hash": "",
+      "last_sent": 1796142157.9031477,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:nvidia advances wireless networks as platforms for physical ai": {
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "normalized_title": "nvidia advances wireless networks as platforms for physical ai",
+      "content_hash": "",
+      "last_sent": 1796142157.9031477,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville": {
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "title": "Quoting Josh Dunsterville",
+      "normalized_title": "quoting josh dunsterville",
+      "content_hash": "",
+      "last_sent": 1796142157.9031575,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting josh dunsterville": {
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "title": "Quoting Josh Dunsterville",
+      "normalized_title": "quoting josh dunsterville",
+      "content_hash": "",
+      "last_sent": 1796142157.9031575,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
