@@ -4,15 +4,11 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026": 1795034784.8058221,
-    "https://devin.ai/blog/introducing-devin-bots": 1795034784.8058696,
-    "https://latent.space/p/cloudflare": 1795034784.8058822,
     "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": 1795121535.3239756,
     "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": 1795121535.323987,
     "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol": 1795121535.3240266,
     "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": 1795121535.3240385,
     "https://deepmind.google/blog/genie-4-is-now-available": 1795160175.2490745,
-    "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser": 1795034784.8059556,
     "https://simonwillison.net/2026/Nov/18/daniel-stenberg": 1795121535.3240519,
     "https://openai.com/index/advancing-chip-design-with-our-models": 1795121535.3240597,
     "https://deepmind.google/blog/introducing-gemini-4-neon": 1795160175.2490566,
@@ -132,7 +128,15 @@
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": 1796209259.6208537,
     "https://simonwillison.net/2026/Dec/1/ty": 1796209259.6208675,
     "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": 1796209259.620873,
-    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796209259.6208794
+    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796209259.6208794,
+    "https://huggingface.co/blog/allenai/molmoweb2": 1796248133.8647652,
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796248133.8647783,
+    "https://openai.com/index/the-demand-for-frontier-intelligence": 1796248133.8647878,
+    "https://huggingface.co/papers/2611.36290": 1796248133.8647962,
+    "https://devin.ai/blog/devin-gets-a-gpu": 1796248133.864803,
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": 1796248133.864811,
+    "https://openai.com/index/expanding-our-salesforce-partnership": 1796248133.8648202,
+    "https://simonwillison.net/2026/Dec/1/datasette-2": 1796248133.864837
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -206,60 +210,6 @@
       "normalized_title": "llm",
       "content_hash": "",
       "last_sent": 1795289569.846311,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026": {
-      "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026",
-      "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-      "normalized_title": "perplexity hits a 1b revenue run rate up 4x in 2026",
-      "content_hash": "",
-      "last_sent": 1795034784.8057976,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:perplexity hits a 1b revenue run rate up 4x in 2026": {
-      "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026",
-      "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-      "normalized_title": "perplexity hits a 1b revenue run rate up 4x in 2026",
-      "content_hash": "",
-      "last_sent": 1795034784.8057976,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/introducing-devin-bots": {
-      "url": "https://devin.ai/blog/introducing-devin-bots",
-      "title": "Introducing Devin Bots: from tasks to outcomes",
-      "normalized_title": "introducing devin bots",
-      "content_hash": "",
-      "last_sent": 1795034784.805864,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing devin bots": {
-      "url": "https://devin.ai/blog/introducing-devin-bots",
-      "title": "Introducing Devin Bots: from tasks to outcomes",
-      "normalized_title": "introducing devin bots",
-      "content_hash": "",
-      "last_sent": 1795034784.805864,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/cloudflare": {
-      "url": "https://latent.space/p/cloudflare",
-      "title": "Cloudflare Joins the Jevolution and Labels Itself a Neolab",
-      "normalized_title": "cloudflare joins the jevolution and labels itself a neolab",
-      "content_hash": "",
-      "last_sent": 1795034784.8058755,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:cloudflare joins the jevolution and labels itself a neolab": {
-      "url": "https://latent.space/p/cloudflare",
-      "title": "Cloudflare Joins the Jevolution and Labels Itself a Neolab",
-      "normalized_title": "cloudflare joins the jevolution and labels itself a neolab",
-      "content_hash": "",
-      "last_sent": 1795034784.8058755,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -351,24 +301,6 @@
       "content_hash": "",
       "last_sent": 1795160175.2490652,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser": {
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser",
-      "title": "The PSF end-of-year fundraiser",
-      "normalized_title": "the psf end of",
-      "content_hash": "",
-      "last_sent": 1795034784.8059504,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:the psf end of": {
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser",
-      "title": "The PSF end-of-year fundraiser",
-      "normalized_title": "the psf end of",
-      "content_hash": "",
-      "last_sent": 1795034784.8059504,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/18/daniel-stenberg": {
@@ -2484,6 +2416,150 @@
       "content_hash": "",
       "last_sent": 1796209259.6208756,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/molmoweb2": {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "normalized_title": "introducing molmoweb 2",
+      "content_hash": "",
+      "last_sent": 1796248133.8647406,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing molmoweb 2": {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "normalized_title": "introducing molmoweb 2",
+      "content_hash": "",
+      "last_sent": 1796248133.8647406,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "normalized_title": "eva bench goes multilingual what english scores don t tell you",
+      "content_hash": "",
+      "last_sent": 1796248133.8647716,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:eva bench goes multilingual what english scores don t tell you": {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "normalized_title": "eva bench goes multilingual what english scores don t tell you",
+      "content_hash": "",
+      "last_sent": 1796248133.8647716,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/the-demand-for-frontier-intelligence": {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "normalized_title": "the demand for frontier intelligence",
+      "content_hash": "",
+      "last_sent": 1796248133.8647842,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the demand for frontier intelligence": {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "normalized_title": "the demand for frontier intelligence",
+      "content_hash": "",
+      "last_sent": 1796248133.8647842,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2611.36290": {
+      "url": "https://huggingface.co/papers/2611.36290",
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "normalized_title": "specgui co designing phase",
+      "content_hash": "",
+      "last_sent": 1796248133.8647912,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:specgui co designing phase": {
+      "url": "https://huggingface.co/papers/2611.36290",
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "normalized_title": "specgui co designing phase",
+      "content_hash": "",
+      "last_sent": 1796248133.8647912,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/devin-gets-a-gpu": {
+      "url": "https://devin.ai/blog/devin-gets-a-gpu",
+      "title": "Devin Gets a GPU",
+      "normalized_title": "devin gets a gpu",
+      "content_hash": "",
+      "last_sent": 1796248133.8648005,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:devin gets a gpu": {
+      "url": "https://devin.ai/blog/devin-gets-a-gpu",
+      "title": "Devin Gets a GPU",
+      "normalized_title": "devin gets a gpu",
+      "content_hash": "",
+      "last_sent": 1796248133.8648005,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "normalized_title": "accurate scientific data curation and citation verification with google antigravity",
+      "content_hash": "",
+      "last_sent": 1796248133.8648064,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:accurate scientific data curation and citation verification with google antigravity": {
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "normalized_title": "accurate scientific data curation and citation verification with google antigravity",
+      "content_hash": "",
+      "last_sent": 1796248133.8648064,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/expanding-our-salesforce-partnership": {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "normalized_title": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
+      "content_hash": "",
+      "last_sent": 1796248133.8648157,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots": {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "normalized_title": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
+      "content_hash": "",
+      "last_sent": 1796248133.8648157,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/1/datasette-2": {
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+      "title": "datasette 1.0a46",
+      "normalized_title": "datasette 1 0a46",
+      "content_hash": "",
+      "last_sent": 1796248133.8648329,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette 1 0a46": {
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+      "title": "datasette 1.0a46",
+      "normalized_title": "datasette 1 0a46",
+      "content_hash": "",
+      "last_sent": 1796248133.8648329,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
