@@ -12,12 +12,8 @@
     "https://simonwillison.net/2026/Nov/18/daniel-stenberg": 1795121535.3240519,
     "https://openai.com/index/advancing-chip-design-with-our-models": 1795121535.3240597,
     "https://deepmind.google/blog/introducing-gemini-4-neon": 1795160175.2490566,
-    "https://huggingface.co/papers/2611.24669": 1795074257.31259,
     "https://openai.com/index/research-acceleration-jagged-frontier": 1795160175.2491386,
-    "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now": 1795074257.3126147,
     "https://simonwillison.net/2026/Nov/18/llm-gemini": 1795160175.2491736,
-    "https://openai.com/index/the-silent-consensus": 1795074257.3126316,
-    "https://openai.com/business/customer-stories/sumitomo-life": 1795074257.3126452,
     "https://simonwillison.net/2026/Nov/18/datasette-arrows": 1795160175.2491827,
     "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": 1795289569.8462462,
     "https://devin.ai/blog/devin-for-databricks-migrations": 1795206920.754348,
@@ -122,13 +118,13 @@
     "https://openai.com/index/people-must-remain-in-control-of-the-future": 1796142157.903109,
     "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": 1796142157.9031527,
     "https://simonwillison.net/2026/Dec/1/josh-dunsterville": 1796142157.9031603,
-    "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga": 1796209259.620763,
+    "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga": 1796310641.6271544,
     "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero": 1796209259.6208093,
-    "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": 1796209259.620838,
-    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": 1796209259.6208537,
+    "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": 1796310641.627248,
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": 1796310641.6271996,
     "https://simonwillison.net/2026/Dec/1/ty": 1796209259.6208675,
     "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": 1796209259.620873,
-    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796209259.6208794,
+    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796310641.6273282,
     "https://huggingface.co/blog/allenai/molmoweb2": 1796248133.8647652,
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796248133.8647783,
     "https://openai.com/index/the-demand-for-frontier-intelligence": 1796248133.8647878,
@@ -136,7 +132,16 @@
     "https://devin.ai/blog/devin-gets-a-gpu": 1796248133.864803,
     "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": 1796248133.864811,
     "https://openai.com/index/expanding-our-salesforce-partnership": 1796248133.8648202,
-    "https://simonwillison.net/2026/Dec/1/datasette-2": 1796248133.864837
+    "https://simonwillison.net/2026/Dec/1/datasette-2": 1796248133.864837,
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": 1796310641.6271312,
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796310641.6271732,
+    "https://devin.ai/blog/devin-in-aws-transform": 1796310641.6271873,
+    "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": 1796310641.6272242,
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": 1796310641.6272862,
+    "https://anthropic.com/news/joint-statement-post-quantum-cryptography": 1796310641.6273062,
+    "https://simonwillison.net/2026/Dec/2/datasette": 1796310641.6273174,
+    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796310641.6273396,
+    "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796310641.6273496
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -357,24 +362,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2611.24669": {
-      "url": "https://huggingface.co/papers/2611.24669",
-      "title": "Movie2Game-Bench: Holistic Evaluation of Film-to-Game Adaptation Beyond Playability (3 upvotes)",
-      "normalized_title": "movie2game bench holistic evaluation of film to",
-      "content_hash": "",
-      "last_sent": 1795074257.3125792,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:movie2game bench holistic evaluation of film to": {
-      "url": "https://huggingface.co/papers/2611.24669",
-      "title": "Movie2Game-Bench: Holistic Evaluation of Film-to-Game Adaptation Beyond Playability (3 upvotes)",
-      "normalized_title": "movie2game bench holistic evaluation of film to",
-      "content_hash": "",
-      "last_sent": 1795074257.3125792,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://openai.com/index/research-acceleration-jagged-frontier": {
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "title": "Research acceleration: The jagged frontier",
@@ -393,66 +380,12 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now": {
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "normalized_title": "nvidia rtx spark compact desktops out now",
-      "content_hash": "",
-      "last_sent": 1795074257.312609,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:nvidia rtx spark compact desktops out now": {
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "normalized_title": "nvidia rtx spark compact desktops out now",
-      "content_hash": "",
-      "last_sent": 1795074257.312609,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/18/llm-gemini": {
       "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
       "title": "llm-gemini 0.38",
       "normalized_title": "llm",
       "content_hash": "",
       "last_sent": 1795160175.2491696,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/the-silent-consensus": {
-      "url": "https://openai.com/index/the-silent-consensus",
-      "title": "The Silent Consensus",
-      "normalized_title": "the silent consensus",
-      "content_hash": "",
-      "last_sent": 1795074257.3126273,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the silent consensus": {
-      "url": "https://openai.com/index/the-silent-consensus",
-      "title": "The Silent Consensus",
-      "normalized_title": "the silent consensus",
-      "content_hash": "",
-      "last_sent": 1795074257.3126273,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/sumitomo-life": {
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "normalized_title": "how sumitomo life s leaders helped teams adopt chatgpt enterprise",
-      "content_hash": "",
-      "last_sent": 1795074257.3126354,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how sumitomo life s leaders helped teams adopt chatgpt enterprise": {
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "normalized_title": "how sumitomo life s leaders helped teams adopt chatgpt enterprise",
-      "content_hash": "",
-      "last_sent": 1795074257.3126354,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -1951,12 +1884,12 @@
       "score": 0.0
     },
     "title:datasette charts": {
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "title": "Datasette Charts: Datasette Advent Day 2",
       "normalized_title": "datasette charts",
       "content_hash": "",
-      "last_sent": 1795938534.557175,
-      "digest_type": "morning",
+      "last_sent": 1796310641.627345,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/27/datasette-charts": {
@@ -2297,7 +2230,7 @@
       "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
       "normalized_title": "engineering durable ai agents for production",
       "content_hash": "",
-      "last_sent": 1796209259.620744,
+      "last_sent": 1796310641.6271436,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2306,7 +2239,7 @@
       "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
       "normalized_title": "engineering durable ai agents for production",
       "content_hash": "",
-      "last_sent": 1796209259.620744,
+      "last_sent": 1796310641.6271436,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2333,7 +2266,7 @@
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
       "normalized_title": "amazon ergo 1 1t a55b new us open weights leader beating thinky",
       "content_hash": "",
-      "last_sent": 1796209259.62083,
+      "last_sent": 1796310641.627236,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2342,7 +2275,7 @@
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
       "normalized_title": "amazon ergo 1 1t a55b new us open weights leader beating thinky",
       "content_hash": "",
-      "last_sent": 1796209259.62083,
+      "last_sent": 1796310641.627236,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2351,7 +2284,7 @@
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "normalized_title": "cellgemma",
       "content_hash": "",
-      "last_sent": 1796209259.62085,
+      "last_sent": 1796310641.6271935,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2360,7 +2293,7 @@
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "normalized_title": "cellgemma",
       "content_hash": "",
-      "last_sent": 1796209259.62085,
+      "last_sent": 1796310641.6271935,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2405,7 +2338,7 @@
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "normalized_title": "large csv imports in datasette",
       "content_hash": "",
-      "last_sent": 1796209259.6208756,
+      "last_sent": 1796310641.6273215,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2414,7 +2347,7 @@
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "normalized_title": "large csv imports in datasette",
       "content_hash": "",
-      "last_sent": 1796209259.6208756,
+      "last_sent": 1796310641.6273215,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2560,6 +2493,159 @@
       "content_hash": "",
       "last_sent": 1796248133.8648329,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "normalized_title": "nsa frontier labs and hyperscalers raise highest alert to move to post",
+      "content_hash": "",
+      "last_sent": 1796310641.6270971,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:nsa frontier labs and hyperscalers raise highest alert to move to post": {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "normalized_title": "nsa frontier labs and hyperscalers raise highest alert to move to post",
+      "content_hash": "",
+      "last_sent": 1796310641.6270971,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "normalized_title": "visionpsy2 pushing the sub 1b frontier for on",
+      "content_hash": "",
+      "last_sent": 1796310641.6271644,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:visionpsy2 pushing the sub 1b frontier for on": {
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "normalized_title": "visionpsy2 pushing the sub 1b frontier for on",
+      "content_hash": "",
+      "last_sent": 1796310641.6271644,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/devin-in-aws-transform": {
+      "url": "https://devin.ai/blog/devin-in-aws-transform",
+      "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+      "normalized_title": "introducing devin in aws transform",
+      "content_hash": "",
+      "last_sent": 1796310641.627181,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:introducing devin in aws transform": {
+      "url": "https://devin.ai/blog/devin-in-aws-transform",
+      "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+      "normalized_title": "introducing devin in aws transform",
+      "content_hash": "",
+      "last_sent": 1796310641.627181,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "normalized_title": "why llms may get the scientific method before they get biology sri kosuri octant",
+      "content_hash": "",
+      "last_sent": 1796310641.6272056,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:why llms may get the scientific method before they get biology sri kosuri octant": {
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "normalized_title": "why llms may get the scientific method before they get biology sri kosuri octant",
+      "content_hash": "",
+      "last_sent": 1796310641.6272056,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "normalized_title": "nvidia s kari briski open models are driving a fundamental shift in developing and building software",
+      "content_hash": "",
+      "last_sent": 1796310641.6272674,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:nvidia s kari briski open models are driving a fundamental shift in developing and building software": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "normalized_title": "nvidia s kari briski open models are driving a fundamental shift in developing and building software",
+      "content_hash": "",
+      "last_sent": 1796310641.6272674,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/joint-statement-post-quantum-cryptography": {
+      "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "normalized_title": "joint statement on transition to post",
+      "content_hash": "",
+      "last_sent": 1796310641.6273,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:joint statement on transition to post": {
+      "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "normalized_title": "joint statement on transition to post",
+      "content_hash": "",
+      "last_sent": 1796310641.6273,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/2/datasette": {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "title": "datasette 1.0a47",
+      "normalized_title": "datasette 1 0a47",
+      "content_hash": "",
+      "last_sent": 1796310641.6273127,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette 1 0a47": {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "title": "datasette 1.0a47",
+      "normalized_title": "datasette 1 0a47",
+      "content_hash": "",
+      "last_sent": 1796310641.6273127,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/3/matthew-prince": {
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "title": "Quoting Matthew Prince",
+      "normalized_title": "quoting matthew prince",
+      "content_hash": "",
+      "last_sent": 1796310641.6273353,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting matthew prince": {
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "title": "Quoting Matthew Prince",
+      "normalized_title": "quoting matthew prince",
+      "content_hash": "",
+      "last_sent": 1796310641.6273353,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/2/datasette-charts": {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "normalized_title": "datasette charts",
+      "content_hash": "",
+      "last_sent": 1796310641.627345,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
