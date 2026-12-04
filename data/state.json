@@ -4,13 +4,7 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": 1795121535.3239756,
-    "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": 1795121535.323987,
-    "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol": 1795121535.3240266,
-    "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": 1795121535.3240385,
     "https://deepmind.google/blog/genie-4-is-now-available": 1795160175.2490745,
-    "https://simonwillison.net/2026/Nov/18/daniel-stenberg": 1795121535.3240519,
-    "https://openai.com/index/advancing-chip-design-with-our-models": 1795121535.3240597,
     "https://deepmind.google/blog/introducing-gemini-4-neon": 1795160175.2490566,
     "https://openai.com/index/research-acceleration-jagged-frontier": 1795160175.2491386,
     "https://simonwillison.net/2026/Nov/18/llm-gemini": 1795160175.2491736,
@@ -126,8 +120,8 @@
     "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": 1796209259.620873,
     "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796310641.6273282,
     "https://huggingface.co/blog/allenai/molmoweb2": 1796248133.8647652,
-    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796248133.8647783,
-    "https://openai.com/index/the-demand-for-frontier-intelligence": 1796248133.8647878,
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796347124.784325,
+    "https://openai.com/index/the-demand-for-frontier-intelligence": 1796347124.784359,
     "https://huggingface.co/papers/2611.36290": 1796248133.8647962,
     "https://devin.ai/blog/devin-gets-a-gpu": 1796248133.864803,
     "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": 1796248133.864811,
@@ -141,7 +135,13 @@
     "https://anthropic.com/news/joint-statement-post-quantum-cryptography": 1796310641.6273062,
     "https://simonwillison.net/2026/Dec/2/datasette": 1796310641.6273174,
     "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796310641.6273396,
-    "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796310641.6273496
+    "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796310641.6273496,
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796347124.7842941,
+    "https://huggingface.co/blog/allenai/molmo3": 1796347124.7843087,
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": 1796347124.7843459,
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796347124.7843719,
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796347124.7843854,
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796347124.7844005
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -192,12 +192,12 @@
       "score": 0.0
     },
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "title": "datasette-graphql 3.1a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1795985038.7465227,
-      "digest_type": "evening",
+      "last_sent": 1796347124.784396,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://github.com/esengine/DeepSeek-Reasonix": {
@@ -218,78 +218,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "normalized_title": "daisyrose 27b pushing the frontier of post",
-      "content_hash": "",
-      "last_sent": 1795121535.3239467,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:daisyrose 27b pushing the frontier of post": {
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "normalized_title": "daisyrose 27b pushing the frontier of post",
-      "content_hash": "",
-      "last_sent": 1795121535.3239467,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "normalized_title": "why your fine",
-      "content_hash": "",
-      "last_sent": 1795121535.3239834,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:why your fine": {
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "normalized_title": "why your fine",
-      "content_hash": "",
-      "last_sent": 1795121535.3239834,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol": {
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol",
-      "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-      "normalized_title": "gpt 6 2 astra the 2 frontier model is better and 20 600 cheaper but has mixed reviews 6 2 sol likely main workhorse",
-      "content_hash": "",
-      "last_sent": 1795121535.324018,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:gpt 6 2 astra the 2 frontier model is better and 20 600 cheaper but has mixed reviews 6 2 sol likely main workhorse": {
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol",
-      "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-      "normalized_title": "gpt 6 2 astra the 2 frontier model is better and 20 600 cheaper but has mixed reviews 6 2 sol likely main workhorse",
-      "content_hash": "",
-      "last_sent": 1795121535.324018,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "normalized_title": "time series models in the streamhouse",
-      "content_hash": "",
-      "last_sent": 1795121535.324034,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:time series models in the streamhouse": {
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "normalized_title": "time series models in the streamhouse",
-      "content_hash": "",
-      "last_sent": 1795121535.324034,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/genie-4-is-now-available": {
       "url": "https://deepmind.google/blog/genie-4-is-now-available",
       "title": "Genie 4 is now available",
@@ -306,42 +234,6 @@
       "content_hash": "",
       "last_sent": 1795160175.2490652,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/18/daniel-stenberg": {
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg",
-      "title": "Quoting Daniel Stenberg",
-      "normalized_title": "quoting daniel stenberg",
-      "content_hash": "",
-      "last_sent": 1795121535.3240483,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting daniel stenberg": {
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg",
-      "title": "Quoting Daniel Stenberg",
-      "normalized_title": "quoting daniel stenberg",
-      "content_hash": "",
-      "last_sent": 1795121535.3240483,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "title": "Advancing chip design with OpenAI models",
-      "normalized_title": "advancing chip design with openai models",
-      "content_hash": "",
-      "last_sent": 1795121535.3240561,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:advancing chip design with openai models": {
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "title": "Advancing chip design with OpenAI models",
-      "normalized_title": "advancing chip design with openai models",
-      "content_hash": "",
-      "last_sent": 1795121535.3240561,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://deepmind.google/blog/introducing-gemini-4-neon": {
@@ -2374,7 +2266,7 @@
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "normalized_title": "eva bench goes multilingual what english scores don t tell you",
       "content_hash": "",
-      "last_sent": 1796248133.8647716,
+      "last_sent": 1796347124.7843168,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2383,7 +2275,7 @@
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "normalized_title": "eva bench goes multilingual what english scores don t tell you",
       "content_hash": "",
-      "last_sent": 1796248133.8647716,
+      "last_sent": 1796347124.7843168,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2392,7 +2284,7 @@
       "title": "The demand for frontier intelligence",
       "normalized_title": "the demand for frontier intelligence",
       "content_hash": "",
-      "last_sent": 1796248133.8647842,
+      "last_sent": 1796347124.784355,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2401,7 +2293,7 @@
       "title": "The demand for frontier intelligence",
       "normalized_title": "the demand for frontier intelligence",
       "content_hash": "",
-      "last_sent": 1796248133.8647842,
+      "last_sent": 1796347124.784355,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2646,6 +2538,105 @@
       "content_hash": "",
       "last_sent": 1796310641.627345,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "normalized_title": "introducing medgemma 2",
+      "content_hash": "",
+      "last_sent": 1796347124.784274,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing medgemma 2": {
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "normalized_title": "introducing medgemma 2",
+      "content_hash": "",
+      "last_sent": 1796347124.784274,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/molmo3": {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
+      "content_hash": "",
+      "last_sent": 1796347124.7843003,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:molmo 3 bringing 3d understanding and grounding to an open vision": {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
+      "content_hash": "",
+      "last_sent": 1796347124.7843003,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
+      "content_hash": "",
+      "last_sent": 1796347124.7843325,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nvidia s sam stanwyck super intelligence simulation and error": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
+      "content_hash": "",
+      "last_sent": 1796347124.7843325,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
+      "content_hash": "",
+      "last_sent": 1796347124.7843633,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nvidia s gilad shainer the network connects racks of servers into one computer": {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
+      "content_hash": "",
+      "last_sent": 1796347124.7843633,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "normalized_title": "creating tables and data entry in datasette",
+      "content_hash": "",
+      "last_sent": 1796347124.7843802,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:creating tables and data entry in datasette": {
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "normalized_title": "creating tables and data entry in datasette",
+      "content_hash": "",
+      "last_sent": 1796347124.7843802,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql": {
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "title": "datasette-graphql 3.1a0",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1796347124.784396,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
