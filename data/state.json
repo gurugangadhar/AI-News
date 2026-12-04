@@ -4,17 +4,7 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://deepmind.google/blog/genie-4-is-now-available": 1795160175.2490745,
-    "https://deepmind.google/blog/introducing-gemini-4-neon": 1795160175.2490566,
-    "https://openai.com/index/research-acceleration-jagged-frontier": 1795160175.2491386,
-    "https://simonwillison.net/2026/Nov/18/llm-gemini": 1795160175.2491736,
-    "https://simonwillison.net/2026/Nov/18/datasette-arrows": 1795160175.2491827,
     "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": 1795289569.8462462,
-    "https://devin.ai/blog/devin-for-databricks-migrations": 1795206920.754348,
-    "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": 1795206920.754363,
-    "https://huggingface.co/papers/2611.26444": 1795160175.249104,
-    "https://huggingface.co/papers/2611.00911": 1795160175.2491202,
-    "https://openai.com/business/learn/deploying-daybreak-red": 1795160175.24913,
     "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad": 1795246227.5385394,
     "https://huggingface.co/blog/inkling2mini": 1795289569.8462229,
     "https://openai.com/index/combatting-adversarial-distillation": 1795289569.8462358,
@@ -134,14 +124,21 @@
     "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": 1796310641.6272862,
     "https://anthropic.com/news/joint-statement-post-quantum-cryptography": 1796310641.6273062,
     "https://simonwillison.net/2026/Dec/2/datasette": 1796310641.6273174,
-    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796310641.6273396,
+    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796418143.622064,
     "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796310641.6273496,
-    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796347124.7842941,
-    "https://huggingface.co/blog/allenai/molmo3": 1796347124.7843087,
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": 1796347124.7843459,
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796418143.6219187,
+    "https://huggingface.co/blog/allenai/molmo3": 1796418143.622001,
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": 1796418143.622022,
     "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796347124.7843719,
-    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796347124.7843854,
-    "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796347124.7844005
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796418143.6220462,
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796418143.622056,
+    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": 1796418143.621899,
+    "https://huggingface.co/blog/qwen4": 1796418143.621933,
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796418143.6219432,
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796418143.6219509,
+    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796418143.6219592,
+    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796418143.6219745,
+    "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -196,7 +193,7 @@
       "title": "datasette-graphql 3.1a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1796347124.784396,
+      "last_sent": 1796418143.6220524,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -218,78 +215,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://deepmind.google/blog/genie-4-is-now-available": {
-      "url": "https://deepmind.google/blog/genie-4-is-now-available",
-      "title": "Genie 4 is now available",
-      "normalized_title": "genie 4 is now available",
-      "content_hash": "",
-      "last_sent": 1795160175.2490652,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:genie 4 is now available": {
-      "url": "https://deepmind.google/blog/genie-4-is-now-available",
-      "title": "Genie 4 is now available",
-      "normalized_title": "genie 4 is now available",
-      "content_hash": "",
-      "last_sent": 1795160175.2490652,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/introducing-gemini-4-neon": {
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "title": "Introducing Gemini 4 Neon",
-      "normalized_title": "introducing gemini 4 neon",
-      "content_hash": "",
-      "last_sent": 1795160175.2490375,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing gemini 4 neon": {
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "title": "Introducing Gemini 4 Neon",
-      "normalized_title": "introducing gemini 4 neon",
-      "content_hash": "",
-      "last_sent": 1795160175.2490375,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/research-acceleration-jagged-frontier": {
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": "Research acceleration: The jagged frontier",
-      "normalized_title": "research acceleration",
-      "content_hash": "",
-      "last_sent": 1795160175.2491343,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:research acceleration": {
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": "Research acceleration: The jagged frontier",
-      "normalized_title": "research acceleration",
-      "content_hash": "",
-      "last_sent": 1795160175.2491343,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/18/llm-gemini": {
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
-      "title": "llm-gemini 0.38",
-      "normalized_title": "llm",
-      "content_hash": "",
-      "last_sent": 1795160175.2491696,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/18/datasette-arrows": {
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows",
-      "title": "datasette-arrows 0.1a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1795160175.249179,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": {
       "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs",
       "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
@@ -306,96 +231,6 @@
       "content_hash": "",
       "last_sent": 1795289569.8462403,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/devin-for-databricks-migrations": {
-      "url": "https://devin.ai/blog/devin-for-databricks-migrations",
-      "title": "Devin for Databricks Migrations: Less time migrating, more time building",
-      "normalized_title": "devin for databricks migrations less time migrating more time building",
-      "content_hash": "",
-      "last_sent": 1795206920.7543397,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:devin for databricks migrations less time migrating more time building": {
-      "url": "https://devin.ai/blog/devin-for-databricks-migrations",
-      "title": "Devin for Databricks Migrations: Less time migrating, more time building",
-      "normalized_title": "devin for databricks migrations less time migrating more time building",
-      "content_hash": "",
-      "last_sent": 1795206920.7543397,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": {
-      "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender",
-      "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-      "normalized_title": "gemini 4 neon gdm s opus sol contender",
-      "content_hash": "",
-      "last_sent": 1795206920.7543554,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:gemini 4 neon gdm s opus sol contender": {
-      "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender",
-      "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-      "normalized_title": "gemini 4 neon gdm s opus sol contender",
-      "content_hash": "",
-      "last_sent": 1795206920.7543554,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.26444": {
-      "url": "https://huggingface.co/papers/2611.26444",
-      "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation (23 upvotes)",
-      "normalized_title": "mind2act world a diagnostic benchmark for embodied mind physical action and mind",
-      "content_hash": "",
-      "last_sent": 1795160175.2490923,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:mind2act world a diagnostic benchmark for embodied mind physical action and mind": {
-      "url": "https://huggingface.co/papers/2611.26444",
-      "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation (23 upvotes)",
-      "normalized_title": "mind2act world a diagnostic benchmark for embodied mind physical action and mind",
-      "content_hash": "",
-      "last_sent": 1795160175.2490923,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.00911": {
-      "url": "https://huggingface.co/papers/2611.00911",
-      "title": "S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments",
-      "normalized_title": "s1cogbench",
-      "content_hash": "",
-      "last_sent": 1795160175.2491157,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:s1cogbench": {
-      "url": "https://huggingface.co/papers/2611.00911",
-      "title": "S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments",
-      "normalized_title": "s1cogbench",
-      "content_hash": "",
-      "last_sent": 1795160175.2491157,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/learn/deploying-daybreak-red": {
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "title": "Deploying Daybreak Red",
-      "normalized_title": "deploying daybreak red",
-      "content_hash": "",
-      "last_sent": 1795160175.2491262,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:deploying daybreak red": {
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "title": "Deploying Daybreak Red",
-      "normalized_title": "deploying daybreak red",
-      "content_hash": "",
-      "last_sent": 1795160175.2491262,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad": {
@@ -2518,8 +2353,8 @@
       "title": "Quoting Matthew Prince",
       "normalized_title": "quoting matthew prince",
       "content_hash": "",
-      "last_sent": 1796310641.6273353,
-      "digest_type": "evening",
+      "last_sent": 1796418143.62206,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:quoting matthew prince": {
@@ -2527,8 +2362,8 @@
       "title": "Quoting Matthew Prince",
       "normalized_title": "quoting matthew prince",
       "content_hash": "",
-      "last_sent": 1796310641.6273353,
-      "digest_type": "evening",
+      "last_sent": 1796418143.62206,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/2/datasette-charts": {
@@ -2545,7 +2380,7 @@
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "normalized_title": "introducing medgemma 2",
       "content_hash": "",
-      "last_sent": 1796347124.784274,
+      "last_sent": 1796418143.6219103,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2554,7 +2389,7 @@
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "normalized_title": "introducing medgemma 2",
       "content_hash": "",
-      "last_sent": 1796347124.784274,
+      "last_sent": 1796418143.6219103,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2563,7 +2398,7 @@
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
       "content_hash": "",
-      "last_sent": 1796347124.7843003,
+      "last_sent": 1796418143.6219904,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2572,7 +2407,7 @@
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
       "content_hash": "",
-      "last_sent": 1796347124.7843003,
+      "last_sent": 1796418143.6219904,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2581,7 +2416,7 @@
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
       "content_hash": "",
-      "last_sent": 1796347124.7843325,
+      "last_sent": 1796418143.6220095,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2590,7 +2425,7 @@
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
       "content_hash": "",
-      "last_sent": 1796347124.7843325,
+      "last_sent": 1796418143.6220095,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2617,7 +2452,7 @@
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "normalized_title": "creating tables and data entry in datasette",
       "content_hash": "",
-      "last_sent": 1796347124.7843802,
+      "last_sent": 1796418143.6220398,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2626,7 +2461,7 @@
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "normalized_title": "creating tables and data entry in datasette",
       "content_hash": "",
-      "last_sent": 1796347124.7843802,
+      "last_sent": 1796418143.6220398,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2635,7 +2470,133 @@
       "title": "datasette-graphql 3.1a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1796347124.784396,
+      "last_sent": 1796418143.6220524,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "normalized_title": "bots drive cognition to 78b baseten at 30b bots are hot",
+      "content_hash": "",
+      "last_sent": 1796418143.6218674,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:bots drive cognition to 78b baseten at 30b bots are hot": {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "normalized_title": "bots drive cognition to 78b baseten at 30b bots are hot",
+      "content_hash": "",
+      "last_sent": 1796418143.6218674,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/qwen4": {
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "normalized_title": "welcome qwen 4 cutting edge intelligence on",
+      "content_hash": "",
+      "last_sent": 1796418143.6219256,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:welcome qwen 4 cutting edge intelligence on": {
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "normalized_title": "welcome qwen 4 cutting edge intelligence on",
+      "content_hash": "",
+      "last_sent": 1796418143.6219256,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "normalized_title": "commitment tuning",
+      "content_hash": "",
+      "last_sent": 1796418143.6219387,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:commitment tuning": {
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "normalized_title": "commitment tuning",
+      "content_hash": "",
+      "last_sent": 1796418143.6219387,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "normalized_title": "ash",
+      "content_hash": "",
+      "last_sent": 1796418143.621947,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:ash": {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "normalized_title": "ash",
+      "content_hash": "",
+      "last_sent": 1796418143.621947,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "normalized_title": "inside artificial analysis v5",
+      "content_hash": "",
+      "last_sent": 1796418143.621955,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:inside artificial analysis v5": {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "normalized_title": "inside artificial analysis v5",
+      "content_hash": "",
+      "last_sent": 1796418143.621955,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
+      "content_hash": "",
+      "last_sent": 1796418143.6219637,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly": {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
+      "content_hash": "",
+      "last_sent": 1796418143.6219637,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/4/november": {
+      "url": "https://simonwillison.net/2026/Dec/4/november",
+      "title": "November sponsors-only newsletter",
+      "normalized_title": "november sponsors",
+      "content_hash": "",
+      "last_sent": 1796418143.6220322,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:november sponsors": {
+      "url": "https://simonwillison.net/2026/Dec/4/november",
+      "title": "November sponsors-only newsletter",
+      "normalized_title": "november sponsors",
+      "content_hash": "",
+      "last_sent": 1796418143.6220322,
       "digest_type": "morning",
       "score": 0.0
     }
