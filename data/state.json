@@ -2,10 +2,8 @@
   "seenArticles": {
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1795246227.5385,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": 1795289569.8462462,
-    "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad": 1795246227.5385394,
     "https://huggingface.co/blog/inkling2mini": 1795289569.8462229,
     "https://openai.com/index/combatting-adversarial-distillation": 1795289569.8462358,
     "https://huggingface.co/blog/harness-adapters-at-scale": 1795289569.8462682,
@@ -16,9 +14,6 @@
     "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": 1795331476.0746539,
     "https://huggingface.co/papers/2611.26239": 1795331476.0746694,
     "https://latent.space/p/formal-verification": 1795331476.0746975,
-    "https://openai.com/business/customer-stories/hebbia": 1795246227.5385616,
-    "https://anthropic.com/news/ipo-close": 1795246227.5385873,
-    "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026": 1795246227.5386062,
     "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t": 1795289569.8462813,
     "https://simonwillison.net/2026/Nov/20/llm-gemini": 1795289569.8463142,
     "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
@@ -129,7 +124,7 @@
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796418143.6219187,
     "https://huggingface.co/blog/allenai/molmo3": 1796418143.622001,
     "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": 1796418143.622022,
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796347124.7843719,
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796458324.648142,
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796418143.6220462,
     "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796418143.622056,
     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": 1796418143.621899,
@@ -138,7 +133,15 @@
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796418143.6219509,
     "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796418143.6219592,
     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796418143.6219745,
-    "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357
+    "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357,
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": 1796458324.648079,
+    "https://huggingface.co/papers/2610.10703": 1796458324.6480966,
+    "https://simonwillison.net/2026/Dec/4/talk-python": 1796458324.648111,
+    "https://simonwillison.net/2026/Dec/4/datasette-lite": 1796458324.6481223,
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796458324.6481588,
+    "https://openai.com/index/expanding-ai-access-california-government": 1796458324.6481698,
+    "https://blogs.nvidia.com/blog/grid-data-centers": 1796458324.6481912,
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796458324.648203
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -168,24 +171,6 @@
       "content_hash": "",
       "last_sent": 1795985038.746546,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "normalized_title": "into the omniverse",
-      "content_hash": "",
-      "last_sent": 1795246227.5384939,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:into the omniverse": {
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "normalized_title": "into the omniverse",
-      "content_hash": "",
-      "last_sent": 1795246227.5384939,
-      "digest_type": "morning",
       "score": 0.0
     },
     "title:datasette": {
@@ -231,24 +216,6 @@
       "content_hash": "",
       "last_sent": 1795289569.8462403,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad": {
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "normalized_title": "token fraud is here and it s bad",
-      "content_hash": "",
-      "last_sent": 1795246227.5385268,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:token fraud is here and it s bad": {
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "normalized_title": "token fraud is here and it s bad",
-      "content_hash": "",
-      "last_sent": 1795246227.5385268,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/inkling2mini": {
@@ -428,60 +395,6 @@
       "normalized_title": "the war against slop and an emerging weapon to fight it",
       "content_hash": "",
       "last_sent": 1795331476.0746899,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/hebbia": {
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "normalized_title": "hebbia sees improvements in financial research with gpt",
-      "content_hash": "",
-      "last_sent": 1795246227.5385566,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:hebbia sees improvements in financial research with gpt": {
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "normalized_title": "hebbia sees improvements in financial research with gpt",
-      "content_hash": "",
-      "last_sent": 1795246227.5385566,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/news/ipo-close": {
-      "url": "https://anthropic.com/news/ipo-close",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "normalized_title": "anthropic announces closing of initial public offering including full exercise of underwriters option to purchase additional shares and closing of concurrent private placement",
-      "content_hash": "",
-      "last_sent": 1795246227.5385728,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:anthropic announces closing of initial public offering including full exercise of underwriters option to purchase additional shares and closing of concurrent private placement": {
-      "url": "https://anthropic.com/news/ipo-close",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "normalized_title": "anthropic announces closing of initial public offering including full exercise of underwriters option to purchase additional shares and closing of concurrent private placement",
-      "content_hash": "",
-      "last_sent": 1795246227.5385728,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026": {
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026",
-      "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-      "normalized_title": "season s streamings and savings",
-      "content_hash": "",
-      "last_sent": 1795246227.5386004,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:season s streamings and savings": {
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026",
-      "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-      "normalized_title": "season s streamings and savings",
-      "content_hash": "",
-      "last_sent": 1795246227.5386004,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2434,7 +2347,7 @@
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
       "content_hash": "",
-      "last_sent": 1796347124.7843633,
+      "last_sent": 1796458324.648127,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2443,7 +2356,7 @@
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
       "content_hash": "",
-      "last_sent": 1796347124.7843633,
+      "last_sent": 1796458324.648127,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2597,6 +2510,150 @@
       "normalized_title": "november sponsors",
       "content_hash": "",
       "last_sent": 1796418143.6220322,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "normalized_title": "sierra completes 3 months of work in 2 days with codex",
+      "content_hash": "",
+      "last_sent": 1796458324.6480527,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:sierra completes 3 months of work in 2 days with codex": {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "normalized_title": "sierra completes 3 months of work in 2 days with codex",
+      "content_hash": "",
+      "last_sent": 1796458324.6480527,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2610.10703": {
+      "url": "https://huggingface.co/papers/2610.10703",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "normalized_title": "seeing through the glare a multi source benchmark and ocular",
+      "content_hash": "",
+      "last_sent": 1796458324.648087,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:seeing through the glare a multi source benchmark and ocular": {
+      "url": "https://huggingface.co/papers/2610.10703",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "normalized_title": "seeing through the glare a multi source benchmark and ocular",
+      "content_hash": "",
+      "last_sent": 1796458324.648087,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/4/talk-python": {
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "normalized_title": "talk python hello python 3 15 now we can use 3 11",
+      "content_hash": "",
+      "last_sent": 1796458324.6481044,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:talk python hello python 3 15 now we can use 3 11": {
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "normalized_title": "talk python hello python 3 15 now we can use 3 11",
+      "content_hash": "",
+      "last_sent": 1796458324.6481044,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/4/datasette-lite": {
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "normalized_title": "datasette in webassembly using datasette lite",
+      "content_hash": "",
+      "last_sent": 1796458324.6481168,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette in webassembly using datasette lite": {
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "normalized_title": "datasette in webassembly using datasette lite",
+      "content_hash": "",
+      "last_sent": 1796458324.6481168,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
+      "content_hash": "",
+      "last_sent": 1796458324.6481526,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:anthropic joins openai and mai to shows its pretraining curve": {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
+      "content_hash": "",
+      "last_sent": 1796458324.6481526,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "normalized_title": "expanding ai access for california s public servants",
+      "content_hash": "",
+      "last_sent": 1796458324.6481636,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:expanding ai access for california s public servants": {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "normalized_title": "expanding ai access for california s public servants",
+      "content_hash": "",
+      "last_sent": 1796458324.6481636,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/grid-data-centers": {
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "normalized_title": "light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid",
+      "content_hash": "",
+      "last_sent": 1796458324.6481802,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid": {
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "normalized_title": "light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid",
+      "content_hash": "",
+      "last_sent": 1796458324.6481802,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "title": "Quoting Lawrence Lessig",
+      "normalized_title": "quoting lawrence lessig",
+      "content_hash": "",
+      "last_sent": 1796458324.6481998,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting lawrence lessig": {
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "title": "Quoting Lawrence Lessig",
+      "normalized_title": "quoting lawrence lessig",
+      "content_hash": "",
+      "last_sent": 1796458324.6481998,
       "digest_type": "morning",
       "score": 0.0
     }
