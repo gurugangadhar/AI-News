@@ -3,19 +3,10 @@
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": 1795289569.8462462,
-    "https://huggingface.co/blog/inkling2mini": 1795289569.8462229,
-    "https://openai.com/index/combatting-adversarial-distillation": 1795289569.8462358,
-    "https://huggingface.co/blog/harness-adapters-at-scale": 1795289569.8462682,
-    "https://openai.com/index/introducing-medchembench": 1795289569.8462572,
-    "https://simonwillison.net/2026/Nov/20/ravi-vakil": 1795289569.8462908,
-    "https://simonwillison.net/2026/Nov/20/levent-alpoge": 1795289569.8463068,
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently": 1795331476.0746279,
     "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini": 1795331476.0746539,
     "https://huggingface.co/papers/2611.26239": 1795331476.0746694,
     "https://latent.space/p/formal-verification": 1795331476.0746975,
-    "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t": 1795289569.8462813,
-    "https://simonwillison.net/2026/Nov/20/llm-gemini": 1795289569.8463142,
     "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
     "https://openai.com/index/perplexity-and-intelligence": 1795377179.978344,
     "https://github.com/codewhale-hq/Codewhale": 1796142157.9031193,
@@ -128,11 +119,11 @@
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796418143.6220462,
     "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796418143.622056,
     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": 1796418143.621899,
-    "https://huggingface.co/blog/qwen4": 1796418143.621933,
-    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796418143.6219432,
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796418143.6219509,
-    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796418143.6219592,
-    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796418143.6219745,
+    "https://huggingface.co/blog/qwen4": 1796503511.3089283,
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796503511.3089497,
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796503511.3089807,
+    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796503511.3089585,
+    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796503511.3089712,
     "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357,
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex": 1796458324.648079,
     "https://huggingface.co/papers/2610.10703": 1796458324.6480966,
@@ -141,7 +132,8 @@
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796458324.6481588,
     "https://openai.com/index/expanding-ai-access-california-government": 1796458324.6481698,
     "https://blogs.nvidia.com/blog/grid-data-centers": 1796458324.6481912,
-    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796458324.648203
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796458324.648203,
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796503511.3089411
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -189,141 +181,6 @@
       "content_hash": "",
       "last_sent": 1795938534.5571938,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:llm": {
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini",
-      "title": "llm-gemini 0.38.1",
-      "normalized_title": "llm",
-      "content_hash": "",
-      "last_sent": 1795289569.846311,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": {
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs",
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "normalized_title": "nvidia and microsoft expand accelerated computing from azure to windows pcs",
-      "content_hash": "",
-      "last_sent": 1795289569.8462403,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:nvidia and microsoft expand accelerated computing from azure to windows pcs": {
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs",
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "normalized_title": "nvidia and microsoft expand accelerated computing from azure to windows pcs",
-      "content_hash": "",
-      "last_sent": 1795289569.8462403,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/inkling2mini": {
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "normalized_title": "welcome inkling 2 mini cutting",
-      "content_hash": "",
-      "last_sent": 1795289569.8461964,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:welcome inkling 2 mini cutting": {
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "normalized_title": "welcome inkling 2 mini cutting",
-      "content_hash": "",
-      "last_sent": 1795289569.8461964,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/combatting-adversarial-distillation": {
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "title": "Combatting adversarial distillation",
-      "normalized_title": "combatting adversarial distillation",
-      "content_hash": "",
-      "last_sent": 1795289569.8462315,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:combatting adversarial distillation": {
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "title": "Combatting adversarial distillation",
-      "normalized_title": "combatting adversarial distillation",
-      "content_hash": "",
-      "last_sent": 1795289569.8462315,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/harness-adapters-at-scale": {
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "normalized_title": "introducing harness adapters",
-      "content_hash": "",
-      "last_sent": 1795289569.8462627,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing harness adapters": {
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "normalized_title": "introducing harness adapters",
-      "content_hash": "",
-      "last_sent": 1795289569.8462627,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/introducing-medchembench": {
-      "url": "https://openai.com/index/introducing-medchembench",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "normalized_title": "can ai help scientists identify promising drug candidates",
-      "content_hash": "",
-      "last_sent": 1795289569.846252,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:can ai help scientists identify promising drug candidates": {
-      "url": "https://openai.com/index/introducing-medchembench",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "normalized_title": "can ai help scientists identify promising drug candidates",
-      "content_hash": "",
-      "last_sent": 1795289569.846252,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/20/ravi-vakil": {
-      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil",
-      "title": "Quoting Ravi Vakil",
-      "normalized_title": "quoting ravi vakil",
-      "content_hash": "",
-      "last_sent": 1795289569.8462882,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting ravi vakil": {
-      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil",
-      "title": "Quoting Ravi Vakil",
-      "normalized_title": "quoting ravi vakil",
-      "content_hash": "",
-      "last_sent": 1795289569.8462882,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/20/levent-alpoge": {
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge",
-      "title": "Quoting Levent Alpöge",
-      "normalized_title": "quoting levent alpöge",
-      "content_hash": "",
-      "last_sent": 1795289569.8463006,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting levent alpöge": {
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge",
-      "title": "Quoting Levent Alpöge",
-      "normalized_title": "quoting levent alpöge",
-      "content_hash": "",
-      "last_sent": 1795289569.8463006,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently": {
@@ -396,33 +253,6 @@
       "content_hash": "",
       "last_sent": 1795331476.0746899,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t": {
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t",
-      "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "normalized_title": "anthropic successfully completes largest ipo in history valued at 1 5t",
-      "content_hash": "",
-      "last_sent": 1795289569.846273,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:anthropic successfully completes largest ipo in history valued at 1 5t": {
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t",
-      "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "normalized_title": "anthropic successfully completes largest ipo in history valued at 1 5t",
-      "content_hash": "",
-      "last_sent": 1795289569.846273,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/20/llm-gemini": {
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini",
-      "title": "llm-gemini 0.38.1",
-      "normalized_title": "llm",
-      "content_hash": "",
-      "last_sent": 1795289569.846311,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/21/muru": {
@@ -2410,8 +2240,8 @@
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "normalized_title": "welcome qwen 4 cutting edge intelligence on",
       "content_hash": "",
-      "last_sent": 1796418143.6219256,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089018,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:welcome qwen 4 cutting edge intelligence on": {
@@ -2419,8 +2249,8 @@
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "normalized_title": "welcome qwen 4 cutting edge intelligence on",
       "content_hash": "",
-      "last_sent": 1796418143.6219256,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089018,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
@@ -2428,8 +2258,8 @@
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
       "normalized_title": "commitment tuning",
       "content_hash": "",
-      "last_sent": 1796418143.6219387,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089457,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:commitment tuning": {
@@ -2437,8 +2267,8 @@
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
       "normalized_title": "commitment tuning",
       "content_hash": "",
-      "last_sent": 1796418143.6219387,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089457,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
@@ -2446,8 +2276,8 @@
       "title": "Ash: a leading Physical AI model built for the edge",
       "normalized_title": "ash",
       "content_hash": "",
-      "last_sent": 1796418143.621947,
-      "digest_type": "morning",
+      "last_sent": 1796503511.308978,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:ash": {
@@ -2455,8 +2285,8 @@
       "title": "Ash: a leading Physical AI model built for the edge",
       "normalized_title": "ash",
       "content_hash": "",
-      "last_sent": 1796418143.621947,
-      "digest_type": "morning",
+      "last_sent": 1796503511.308978,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
@@ -2464,8 +2294,8 @@
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "normalized_title": "inside artificial analysis v5",
       "content_hash": "",
-      "last_sent": 1796418143.621955,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089545,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:inside artificial analysis v5": {
@@ -2473,8 +2303,8 @@
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "normalized_title": "inside artificial analysis v5",
       "content_hash": "",
-      "last_sent": 1796418143.621955,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089545,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
@@ -2482,8 +2312,8 @@
       "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
       "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
       "content_hash": "",
-      "last_sent": 1796418143.6219637,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089628,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly": {
@@ -2491,8 +2321,8 @@
       "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
       "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
       "content_hash": "",
-      "last_sent": 1796418143.6219637,
-      "digest_type": "morning",
+      "last_sent": 1796503511.3089628,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/4/november": {
@@ -2655,6 +2485,24 @@
       "content_hash": "",
       "last_sent": 1796458324.6481998,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "normalized_title": "quoting joint statement from openai and anthropic",
+      "content_hash": "",
+      "last_sent": 1796503511.3089364,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting joint statement from openai and anthropic": {
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "normalized_title": "quoting joint statement from openai and anthropic",
+      "content_hash": "",
+      "last_sent": 1796503511.3089364,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
