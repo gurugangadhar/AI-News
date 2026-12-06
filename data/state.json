@@ -4,9 +4,7 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
-    "https://openai.com/index/perplexity-and-intelligence": 1795377179.978344,
     "https://github.com/codewhale-hq/Codewhale": 1796543751.289993,
-    "https://huggingface.co/papers/2611.25604": 1795377179.9783816,
     "https://huggingface.co/papers/2611.27973": 1795420706.77129,
     "https://huggingface.co/papers/2611.27915": 1795420706.7713053,
     "https://simonwillison.net/2026/Nov/22/select-styling": 1795420706.7713196,
@@ -122,19 +120,21 @@
     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796503511.3089712,
     "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357,
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex": 1796458324.648079,
-    "https://huggingface.co/papers/2610.10703": 1796458324.6480966,
+    "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
     "https://simonwillison.net/2026/Dec/4/talk-python": 1796458324.648111,
     "https://simonwillison.net/2026/Dec/4/datasette-lite": 1796458324.6481223,
-    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796543751.2899818,
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796589973.4064057,
     "https://openai.com/index/expanding-ai-access-california-government": 1796543751.290018,
     "https://blogs.nvidia.com/blog/grid-data-centers": 1796458324.6481912,
-    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796458324.648203,
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796503511.3089411,
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796589973.4064226,
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796589973.4063742,
     "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": 1796543751.2899582,
     "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796543751.28997,
     "https://huggingface.co/papers/2612.04936": 1796543751.290001,
     "https://huggingface.co/papers/2612.02599": 1796543751.2900088,
-    "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796543751.290032
+    "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796543751.290032,
+    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796589973.4063582,
+    "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -167,12 +167,12 @@
       "score": 0.0
     },
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
-      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "title": "datasette-llm 0.2a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1796418143.6220524,
-      "digest_type": "morning",
+      "last_sent": 1796589973.4064121,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://github.com/esengine/DeepSeek-Reasonix": {
@@ -200,24 +200,6 @@
       "content_hash": "",
       "last_sent": 1795420706.7712514,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/perplexity-and-intelligence": {
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "title": "Perplexity and Intelligence",
-      "normalized_title": "perplexity and intelligence",
-      "content_hash": "",
-      "last_sent": 1795377179.978323,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:perplexity and intelligence": {
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "title": "Perplexity and Intelligence",
-      "normalized_title": "perplexity and intelligence",
-      "content_hash": "",
-      "last_sent": 1795377179.978323,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://github.com/codewhale-hq/Codewhale": {
@@ -254,24 +236,6 @@
       "content_hash": "",
       "last_sent": 1795938534.5571938,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.25604": {
-      "url": "https://huggingface.co/papers/2611.25604",
-      "title": "PAD: Policy-Aware Data Valuation for Autonomous Driving (4 upvotes)",
-      "normalized_title": "pad policy",
-      "content_hash": "",
-      "last_sent": 1795377179.9783778,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:pad policy": {
-      "url": "https://huggingface.co/papers/2611.25604",
-      "title": "PAD: Policy-Aware Data Valuation for Autonomous Driving (4 upvotes)",
-      "normalized_title": "pad policy",
-      "content_hash": "",
-      "last_sent": 1795377179.9783778,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/papers/2611.27973": {
@@ -2295,8 +2259,8 @@
       "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
       "normalized_title": "seeing through the glare a multi source benchmark and ocular",
       "content_hash": "",
-      "last_sent": 1796458324.648087,
-      "digest_type": "morning",
+      "last_sent": 1796589973.40638,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:seeing through the glare a multi source benchmark and ocular": {
@@ -2304,8 +2268,8 @@
       "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
       "normalized_title": "seeing through the glare a multi source benchmark and ocular",
       "content_hash": "",
-      "last_sent": 1796458324.648087,
-      "digest_type": "morning",
+      "last_sent": 1796589973.40638,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/4/talk-python": {
@@ -2346,11 +2310,11 @@
     },
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
       "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "title": "Anthropic Discloses Pretraining Curves: Decoupling Compute Scaling from Post-Training Gains",
-      "normalized_title": "anthropic discloses pretraining curves decoupling compute scaling from post",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
       "content_hash": "",
-      "last_sent": 1796543751.289975,
-      "digest_type": "morning",
+      "last_sent": 1796589973.4063988,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:anthropic joins openai and mai to shows its pretraining curve": {
@@ -2358,8 +2322,8 @@
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
       "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
       "content_hash": "",
-      "last_sent": 1796458324.6481526,
-      "digest_type": "morning",
+      "last_sent": 1796589973.4063988,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://openai.com/index/expanding-ai-access-california-government": {
@@ -2403,8 +2367,8 @@
       "title": "Quoting Lawrence Lessig",
       "normalized_title": "quoting lawrence lessig",
       "content_hash": "",
-      "last_sent": 1796458324.6481998,
-      "digest_type": "morning",
+      "last_sent": 1796589973.4064193,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:quoting lawrence lessig": {
@@ -2412,8 +2376,8 @@
       "title": "Quoting Lawrence Lessig",
       "normalized_title": "quoting lawrence lessig",
       "content_hash": "",
-      "last_sent": 1796458324.6481998,
-      "digest_type": "morning",
+      "last_sent": 1796589973.4064193,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
@@ -2421,7 +2385,7 @@
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "normalized_title": "quoting joint statement from openai and anthropic",
       "content_hash": "",
-      "last_sent": 1796503511.3089364,
+      "last_sent": 1796589973.406367,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2430,7 +2394,7 @@
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "normalized_title": "quoting joint statement from openai and anthropic",
       "content_hash": "",
-      "last_sent": 1796503511.3089364,
+      "last_sent": 1796589973.406367,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2549,6 +2513,33 @@
       "content_hash": "",
       "last_sent": 1796543751.2900279,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
+      "content_hash": "",
+      "last_sent": 1796589973.4063337,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:neurips 2026 preview alphaxiv s top 100 papers of 2026": {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
+      "content_hash": "",
+      "last_sent": 1796589973.4063337,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/5/datasette-llm": {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "title": "datasette-llm 0.2a0",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1796589973.4064121,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
