@@ -3,13 +3,7 @@
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://simonwillison.net/2026/Nov/21/muru": 1795420706.7712753,
-    "https://github.com/codewhale-hq/Codewhale": 1796543751.289993,
-    "https://huggingface.co/papers/2611.27973": 1795420706.77129,
-    "https://huggingface.co/papers/2611.27915": 1795420706.7713053,
-    "https://simonwillison.net/2026/Nov/22/select-styling": 1795420706.7713196,
-    "https://huggingface.co/papers/2611.26613": 1795420706.771331,
-    "https://eugeneyan.com/writing/public-evals": 1795420706.7713456,
+    "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
     "https://simonwillison.net/2026/Nov/23/ladybird": 1795478895.5828185,
     "https://huggingface.co/blog/allenai/robotrack": 1795560001.1145244,
     "https://simonwillison.net/2026/Nov/23/glm-54": 1795560001.114562,
@@ -129,12 +123,16 @@
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796589973.4064226,
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796589973.4063742,
     "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": 1796543751.2899582,
-    "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796543751.28997,
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796633016.775168,
     "https://huggingface.co/papers/2612.04936": 1796543751.290001,
     "https://huggingface.co/papers/2612.02599": 1796543751.2900088,
-    "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796543751.290032,
+    "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
     "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796589973.4063582,
-    "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415
+    "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415,
+    "https://latent.space/p/aisys": 1796633016.7751162,
+    "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796633016.775159,
+    "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -184,40 +182,22 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Nov/21/muru": {
-      "url": "https://simonwillison.net/2026/Nov/21/muru",
-      "title": "Muru",
-      "normalized_title": "muru",
-      "content_hash": "",
-      "last_sent": 1795420706.7712514,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:muru": {
-      "url": "https://simonwillison.net/2026/Nov/21/muru",
-      "title": "Muru",
-      "normalized_title": "muru",
-      "content_hash": "",
-      "last_sent": 1795420706.7712514,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Open-Source Rust Coding Agent with OS Sandboxing and Multi-Agent Orchestration",
-      "normalized_title": "codewhale open source rust coding agent with os sandboxing and multi",
+      "title": "codewhale-hq/Codewhale (41,219 stars)",
+      "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1796543751.2899868,
+      "last_sent": 1796633016.7751472,
       "digest_type": "morning",
       "score": 0.0
     },
     "title:codewhale hq codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,215 stars)",
+      "title": "codewhale-hq/Codewhale (41,219 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1796142157.9031134,
-      "digest_type": "evening",
+      "last_sent": 1796633016.7751472,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:hkuds vibe": {
@@ -235,96 +215,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.27973": {
-      "url": "https://huggingface.co/papers/2611.27973",
-      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models (10 upvotes)",
-      "normalized_title": "memonce",
-      "content_hash": "",
-      "last_sent": 1795420706.7712822,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:memonce": {
-      "url": "https://huggingface.co/papers/2611.27973",
-      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models (10 upvotes)",
-      "normalized_title": "memonce",
-      "content_hash": "",
-      "last_sent": 1795420706.7712822,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.27915": {
-      "url": "https://huggingface.co/papers/2611.27915",
-      "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning (4 upvotes)",
-      "normalized_title": "stereovlm binocular vision",
-      "content_hash": "",
-      "last_sent": 1795420706.7712965,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:stereovlm binocular vision": {
-      "url": "https://huggingface.co/papers/2611.27915",
-      "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning (4 upvotes)",
-      "normalized_title": "stereovlm binocular vision",
-      "content_hash": "",
-      "last_sent": 1795420706.7712965,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/22/select-styling": {
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling",
-      "title": "Select Styling Specimens",
-      "normalized_title": "select styling specimens",
-      "content_hash": "",
-      "last_sent": 1795420706.7713141,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:select styling specimens": {
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling",
-      "title": "Select Styling Specimens",
-      "normalized_title": "select styling specimens",
-      "content_hash": "",
-      "last_sent": 1795420706.7713141,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.26613": {
-      "url": "https://huggingface.co/papers/2611.26613",
-      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control (3 upvotes)",
-      "normalized_title": "agentrobocritic",
-      "content_hash": "",
-      "last_sent": 1795420706.7713246,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:agentrobocritic": {
-      "url": "https://huggingface.co/papers/2611.26613",
-      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control (3 upvotes)",
-      "normalized_title": "agentrobocritic",
-      "content_hash": "",
-      "last_sent": 1795420706.7713246,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://eugeneyan.com/writing/public-evals": {
-      "url": "https://eugeneyan.com/writing/public-evals",
-      "title": "How Public Evals Work, Where They Break, and What Should Change",
-      "normalized_title": "how public evals work where they break and what should change",
-      "content_hash": "",
-      "last_sent": 1795420706.771337,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how public evals work where they break and what should change": {
-      "url": "https://eugeneyan.com/writing/public-evals",
-      "title": "How Public Evals Work, Where They Break, and What Should Change",
-      "normalized_title": "how public evals work where they break and what should change",
-      "content_hash": "",
-      "last_sent": 1795420706.771337,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2418,10 +2308,10 @@
     },
     "https://openai.com/index/joint-statement-recent-advances-cryptography": {
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "OpenAI and Anthropic Issue Joint Warning on Cryptographic Weaknesses Found by Advanced Models",
-      "normalized_title": "openai and anthropic issue joint warning on cryptographic weaknesses found by advanced models",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "normalized_title": "joint statement from openai and anthropic on recent advances in cryptography",
       "content_hash": "",
-      "last_sent": 1796543751.289965,
+      "last_sent": 1796633016.7751632,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2499,19 +2389,19 @@
     },
     "https://simonwillison.net/2026/Dec/5/datasette-agent": {
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "title": "Datasette Agent: SQLite Data Exploration and Visualization via Natural Language Agent",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "normalized_title": "datasette agent",
       "content_hash": "",
-      "last_sent": 1796543751.2900279,
+      "last_sent": 1796633016.7751389,
       "digest_type": "morning",
       "score": 0.0
     },
     "title:datasette agent": {
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "title": "Datasette Agent: SQLite Data Exploration and Visualization via Natural Language Agent",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "normalized_title": "datasette agent",
       "content_hash": "",
-      "last_sent": 1796543751.2900279,
+      "last_sent": 1796633016.7751389,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2540,6 +2430,87 @@
       "content_hash": "",
       "last_sent": 1796589973.4064121,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/aisys": {
+      "url": "https://latent.space/p/aisys",
+      "title": "The Case for AI Systems Engineering",
+      "normalized_title": "the case for ai systems engineering",
+      "content_hash": "",
+      "last_sent": 1796633016.7750976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the case for ai systems engineering": {
+      "url": "https://latent.space/p/aisys",
+      "title": "The Case for AI Systems Engineering",
+      "normalized_title": "the case for ai systems engineering",
+      "content_hash": "",
+      "last_sent": 1796633016.7750976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.02298": {
+      "url": "https://huggingface.co/papers/2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents (11 upvotes)",
+      "normalized_title": "webrelay plan first synthesis of verifiable long",
+      "content_hash": "",
+      "last_sent": 1796633016.7751215,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:webrelay plan first synthesis of verifiable long": {
+      "url": "https://huggingface.co/papers/2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents (11 upvotes)",
+      "normalized_title": "webrelay plan first synthesis of verifiable long",
+      "content_hash": "",
+      "last_sent": 1796633016.7751215,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "normalized_title": "llm ui smells how to avoid them",
+      "content_hash": "",
+      "last_sent": 1796633016.7751553,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:llm ui smells how to avoid them": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "normalized_title": "llm ui smells how to avoid them",
+      "content_hash": "",
+      "last_sent": 1796633016.7751553,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:joint statement from openai and anthropic on recent advances in cryptography": {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "normalized_title": "joint statement from openai and anthropic on recent advances in cryptography",
+      "content_hash": "",
+      "last_sent": 1796633016.7751632,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/6/datasette-apps": {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "normalized_title": "datasette apps build custom html js apps against your data in datasette",
+      "content_hash": "",
+      "last_sent": 1796633016.7751727,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette apps build custom html js apps against your data in datasette": {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "normalized_title": "datasette apps build custom html js apps against your data in datasette",
+      "content_hash": "",
+      "last_sent": 1796633016.7751727,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
