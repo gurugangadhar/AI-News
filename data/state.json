@@ -4,14 +4,10 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://huggingface.co/blog/allenai/robotrack": 1795560001.1145244,
-    "https://simonwillison.net/2026/Nov/23/glm-54": 1795560001.114562,
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": 1795596988.8882833,
     "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft": 1795596988.8882043,
     "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": 1795596988.888299,
     "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795643585.531906,
-    "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": 1795560001.11455,
-    "https://huggingface.co/papers/2611.28167": 1795560001.114579,
     "https://openai.com/index/searching-for-distant-planets-with-astra": 1795643585.5319479,
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795643585.5319676,
     "https://simonwillison.net/2026/Nov/24/astra-historical-mystery": 1795643585.5319815,
@@ -123,19 +119,26 @@
     "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
     "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784,
-    "https://huggingface.co/blog/harness-adapters-for-all": 1796696594.613854,
+    "https://huggingface.co/blog/harness-adapters-for-all": 1796773234.825405,
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796696594.6138682,
     "https://huggingface.co/papers/2612.07612": 1796696594.6138852,
     "https://latent.space/p/multiply": 1796696594.6139097,
     "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796696594.61393,
-    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796696594.613945,
-    "https://simonwillison.net/2026/Dec/7/llm": 1796696594.613969,
+    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796773234.8254797,
+    "https://simonwillison.net/2026/Dec/7/llm": 1796773234.825492,
     "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983,
     "https://huggingface.co/papers/2612.07500": 1796727986.3416765,
     "https://devin.ai/blog/red-teaming": 1796727986.341685,
     "https://huggingface.co/blog/ssh-post-quantum": 1796727986.341703,
     "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796727986.3417115,
-    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": 1796727986.341726
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": 1796727986.341726,
+    "https://huggingface.co/blog/allenai/specter3": 1796773234.825394,
+    "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796773234.8254144,
+    "https://latent.space/p/apify": 1796773234.8254313,
+    "https://latent.space/p/time-travel": 1796773234.8254426,
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796773234.8254526,
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": 1796773234.8254628,
+    "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -221,42 +224,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/blog/allenai/robotrack": {
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "normalized_title": "robotrack point tracking for real",
-      "content_hash": "",
-      "last_sent": 1795560001.1145022,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:robotrack point tracking for real": {
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "normalized_title": "robotrack point tracking for real",
-      "content_hash": "",
-      "last_sent": 1795560001.1145022,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/23/glm-54": {
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "normalized_title": "glm 5 4",
-      "content_hash": "",
-      "last_sent": 1795560001.114556,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:glm 5 4": {
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "normalized_title": "glm 5 4",
-      "content_hash": "",
-      "last_sent": 1795560001.114556,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
       "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -317,42 +284,6 @@
       "normalized_title": "datasette",
       "content_hash": "",
       "last_sent": 1795643585.5319002,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "normalized_title": "microduck obstacle avoidance",
-      "content_hash": "",
-      "last_sent": 1795560001.1145444,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:microduck obstacle avoidance": {
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "normalized_title": "microduck obstacle avoidance",
-      "content_hash": "",
-      "last_sent": 1795560001.1145444,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.28167": {
-      "url": "https://huggingface.co/papers/2611.28167",
-      "title": "VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding (2 upvotes)",
-      "normalized_title": "videojson a minimal harness beats purpose built memory for ultra",
-      "content_hash": "",
-      "last_sent": 1795560001.114568,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:videojson a minimal harness beats purpose built memory for ultra": {
-      "url": "https://huggingface.co/papers/2611.28167",
-      "title": "VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding (2 upvotes)",
-      "normalized_title": "videojson a minimal harness beats purpose built memory for ultra",
-      "content_hash": "",
-      "last_sent": 1795560001.114568,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2350,7 +2281,7 @@
       "title": "Harness Adapters for All, Now!",
       "normalized_title": "harness adapters for all now",
       "content_hash": "",
-      "last_sent": 1796696594.6138475,
+      "last_sent": 1796773234.8253987,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2359,7 +2290,7 @@
       "title": "Harness Adapters for All, Now!",
       "normalized_title": "harness adapters for all now",
       "content_hash": "",
-      "last_sent": 1796696594.6138475,
+      "last_sent": 1796773234.8253987,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2440,7 +2371,7 @@
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "normalized_title": "a web app for running live transcription through cohere transcribe 2",
       "content_hash": "",
-      "last_sent": 1796696594.6139379,
+      "last_sent": 1796773234.825473,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2449,7 +2380,7 @@
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "normalized_title": "a web app for running live transcription through cohere transcribe 2",
       "content_hash": "",
-      "last_sent": 1796696594.6139379,
+      "last_sent": 1796773234.825473,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2458,7 +2389,7 @@
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
       "content_hash": "",
-      "last_sent": 1796696594.6139581,
+      "last_sent": 1796773234.8254848,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2467,7 +2398,7 @@
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
       "content_hash": "",
-      "last_sent": 1796696594.6139581,
+      "last_sent": 1796773234.8254848,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2568,6 +2499,132 @@
       "content_hash": "",
       "last_sent": 1796727986.3417163,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/specter3": {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "normalized_title": "specter3",
+      "content_hash": "",
+      "last_sent": 1796773234.8253727,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:specter3": {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "normalized_title": "specter3",
+      "content_hash": "",
+      "last_sent": 1796773234.8253727,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": {
+      "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate",
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "normalized_title": "a2a agent for net reaches release candidate",
+      "content_hash": "",
+      "last_sent": 1796773234.8254101,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:a2a agent for net reaches release candidate": {
+      "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate",
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "normalized_title": "a2a agent for net reaches release candidate",
+      "content_hash": "",
+      "last_sent": 1796773234.8254101,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/apify": {
+      "url": "https://latent.space/p/apify",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "normalized_title": "the state of agentic commerce jan čurn ceo of apify",
+      "content_hash": "",
+      "last_sent": 1796773234.825418,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the state of agentic commerce jan čurn ceo of apify": {
+      "url": "https://latent.space/p/apify",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "normalized_title": "the state of agentic commerce jan čurn ceo of apify",
+      "content_hash": "",
+      "last_sent": 1796773234.825418,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/time-travel": {
+      "url": "https://latent.space/p/time-travel",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "normalized_title": "how web time travel helps post",
+      "content_hash": "",
+      "last_sent": 1796773234.8254383,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how web time travel helps post": {
+      "url": "https://latent.space/p/time-travel",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "normalized_title": "how web time travel helps post",
+      "content_hash": "",
+      "last_sent": 1796773234.8254383,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "normalized_title": "perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia",
+      "content_hash": "",
+      "last_sent": 1796773234.8254468,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia": {
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "normalized_title": "perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia",
+      "content_hash": "",
+      "last_sent": 1796773234.8254468,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "normalized_title": "nano banana 3 brings precise creative control to your images",
+      "content_hash": "",
+      "last_sent": 1796773234.8254583,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nano banana 3 brings precise creative control to your images": {
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "normalized_title": "nano banana 3 brings precise creative control to your images",
+      "content_hash": "",
+      "last_sent": 1796773234.8254583,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/8/earshot": {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "title": "Earshot: speech to text that stays on your device",
+      "normalized_title": "earshot",
+      "content_hash": "",
+      "last_sent": 1796773234.8254976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:earshot": {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "title": "Earshot: speech to text that stays on your device",
+      "normalized_title": "earshot",
+      "content_hash": "",
+      "last_sent": 1796773234.8254976,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
