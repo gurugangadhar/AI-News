@@ -4,13 +4,9 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://simonwillison.net/2026/Nov/23/ladybird": 1795478895.5828185,
     "https://huggingface.co/blog/allenai/robotrack": 1795560001.1145244,
     "https://simonwillison.net/2026/Nov/23/glm-54": 1795560001.114562,
-    "https://openai.com/index/introducing-shirudo": 1795478895.5828447,
-    "https://simonwillison.net/2026/Nov/23/datasette-charts": 1795478895.5828505,
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": 1795596988.8882833,
-    "https://openai.com/business/customer-stories/richpanel-ai-customer-support": 1795478895.5828667,
     "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft": 1795596988.8882043,
     "https://huggingface.co/papers/2611.18639": 1795515159.8966277,
     "https://huggingface.co/papers/2611.12164": 1795515159.8966444,
@@ -127,12 +123,20 @@
     "https://huggingface.co/papers/2612.04936": 1796543751.290001,
     "https://huggingface.co/papers/2612.02599": 1796543751.2900088,
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
-    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796589973.4063582,
+    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415,
     "https://latent.space/p/aisys": 1796633016.7751162,
     "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796633016.775159,
-    "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784
+    "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784,
+    "https://huggingface.co/blog/harness-adapters-for-all": 1796696594.613854,
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796696594.6138682,
+    "https://huggingface.co/papers/2612.07612": 1796696594.6138852,
+    "https://latent.space/p/multiply": 1796696594.6139097,
+    "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796696594.61393,
+    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796696594.613945,
+    "https://simonwillison.net/2026/Dec/7/llm": 1796696594.613969,
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -165,12 +169,12 @@
       "score": 0.0
     },
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "title": "datasette-llm 0.3a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1796589973.4064121,
-      "digest_type": "evening",
+      "last_sent": 1796696594.6139786,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://github.com/esengine/DeepSeek-Reasonix": {
@@ -218,24 +222,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Nov/23/ladybird": {
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird",
-      "title": "Ladybird's first alpha release",
-      "normalized_title": "ladybird s first alpha release",
-      "content_hash": "",
-      "last_sent": 1795478895.582798,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:ladybird s first alpha release": {
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird",
-      "title": "Ladybird's first alpha release",
-      "normalized_title": "ladybird s first alpha release",
-      "content_hash": "",
-      "last_sent": 1795478895.582798,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/blog/allenai/robotrack": {
       "url": "https://huggingface.co/blog/allenai/robotrack",
       "title": "RoboTrack: Point tracking for real-world robotic manipulation",
@@ -272,33 +258,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://openai.com/index/introducing-shirudo": {
-      "url": "https://openai.com/index/introducing-shirudo",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "normalized_title": "openai and cisco introduce shirudo",
-      "content_hash": "",
-      "last_sent": 1795478895.5828416,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:openai and cisco introduce shirudo": {
-      "url": "https://openai.com/index/introducing-shirudo",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "normalized_title": "openai and cisco introduce shirudo",
-      "content_hash": "",
-      "last_sent": 1795478895.5828416,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/23/datasette-charts": {
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts",
-      "title": "datasette-charts 0.1a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1795478895.582848,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
       "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -314,24 +273,6 @@
       "normalized_title": "finding faster quantum algorithms with agents and formal verification",
       "content_hash": "",
       "last_sent": 1795596988.8882744,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "normalized_title": "richpanel helps companies automate 50 of support in 30 days",
-      "content_hash": "",
-      "last_sent": 1795478895.5828626,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:richpanel helps companies automate 50 of support in 30 days": {
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "normalized_title": "richpanel helps companies automate 50 of support in 30 days",
-      "content_hash": "",
-      "last_sent": 1795478895.5828626,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2410,8 +2351,8 @@
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
       "content_hash": "",
-      "last_sent": 1796589973.4063337,
-      "digest_type": "evening",
+      "last_sent": 1796696594.6138027,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:neurips 2026 preview alphaxiv s top 100 papers of 2026": {
@@ -2419,8 +2360,8 @@
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
       "content_hash": "",
-      "last_sent": 1796589973.4063337,
-      "digest_type": "evening",
+      "last_sent": 1796696594.6138027,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/5/datasette-llm": {
@@ -2510,6 +2451,141 @@
       "normalized_title": "datasette apps build custom html js apps against your data in datasette",
       "content_hash": "",
       "last_sent": 1796633016.7751727,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/harness-adapters-for-all": {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "normalized_title": "harness adapters for all now",
+      "content_hash": "",
+      "last_sent": 1796696594.6138475,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:harness adapters for all now": {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "normalized_title": "harness adapters for all now",
+      "content_hash": "",
+      "last_sent": 1796696594.6138475,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "normalized_title": "copilot fusion 1 among coding agents at one",
+      "content_hash": "",
+      "last_sent": 1796696594.6138601,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:copilot fusion 1 among coding agents at one": {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "normalized_title": "copilot fusion 1 among coding agents at one",
+      "content_hash": "",
+      "last_sent": 1796696594.6138601,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.07612": {
+      "url": "https://huggingface.co/papers/2612.07612",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance (1 upvotes)",
+      "normalized_title": "blip live jev learning jev",
+      "content_hash": "",
+      "last_sent": 1796696594.6138763,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:blip live jev learning jev": {
+      "url": "https://huggingface.co/papers/2612.07612",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance (1 upvotes)",
+      "normalized_title": "blip live jev learning jev",
+      "content_hash": "",
+      "last_sent": 1796696594.6138763,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/multiply": {
+      "url": "https://latent.space/p/multiply",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "normalized_title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
+      "content_hash": "",
+      "last_sent": 1796696594.613894,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:robotics for personal cell therapy with batch size 1 fred parietti multiply labs": {
+      "url": "https://latent.space/p/multiply",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "normalized_title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
+      "content_hash": "",
+      "last_sent": 1796696594.613894,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/neurips-open-models-research": {
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "normalized_title": "nvidia open models invite researchers to break ground across fields",
+      "content_hash": "",
+      "last_sent": 1796696594.6139228,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nvidia open models invite researchers to break ground across fields": {
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "normalized_title": "nvidia open models invite researchers to break ground across fields",
+      "content_hash": "",
+      "last_sent": 1796696594.6139228,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/7/transcribe-2": {
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "normalized_title": "a web app for running live transcription through cohere transcribe 2",
+      "content_hash": "",
+      "last_sent": 1796696594.6139379,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:a web app for running live transcription through cohere transcribe 2": {
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "normalized_title": "a web app for running live transcription through cohere transcribe 2",
+      "content_hash": "",
+      "last_sent": 1796696594.6139379,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/7/llm": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
+      "content_hash": "",
+      "last_sent": 1796696594.6139581,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the llm cli tool with reasoning openai endpoints and integration with datasette": {
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
+      "content_hash": "",
+      "last_sent": 1796696594.6139581,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "title": "datasette-llm 0.3a0",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1796696594.6139786,
       "digest_type": "morning",
       "score": 0.0
     }
