@@ -8,12 +8,6 @@
     "https://simonwillison.net/2026/Nov/23/glm-54": 1795560001.114562,
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": 1795596988.8882833,
     "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft": 1795596988.8882043,
-    "https://huggingface.co/papers/2611.18639": 1795515159.8966277,
-    "https://huggingface.co/papers/2611.12164": 1795515159.8966444,
-    "https://research.google/blog/supercharging-transformer-residual-connections": 1795515159.8966603,
-    "https://huggingface.co/papers/2611.28489": 1795515159.8966722,
-    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": 1795515159.8966832,
-    "https://huggingface.co/blog/agentic-evals": 1795515159.8966937,
     "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": 1795596988.888299,
     "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795643585.531906,
     "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": 1795560001.11455,
@@ -125,9 +119,9 @@
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
     "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415,
-    "https://latent.space/p/aisys": 1796633016.7751162,
+    "https://latent.space/p/aisys": 1796727986.3416457,
     "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
-    "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796633016.775159,
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
     "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784,
     "https://huggingface.co/blog/harness-adapters-for-all": 1796696594.613854,
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796696594.6138682,
@@ -136,7 +130,12 @@
     "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796696594.61393,
     "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796696594.613945,
     "https://simonwillison.net/2026/Dec/7/llm": 1796696594.613969,
-    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983,
+    "https://huggingface.co/papers/2612.07500": 1796727986.3416765,
+    "https://devin.ai/blog/red-teaming": 1796727986.341685,
+    "https://huggingface.co/blog/ssh-post-quantum": 1796727986.341703,
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796727986.3417115,
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": 1796727986.341726
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -292,114 +291,6 @@
       "content_hash": "",
       "last_sent": 1795596988.8881838,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.18639": {
-      "url": "https://huggingface.co/papers/2611.18639",
-      "title": "SynthDCB: World Distillation for Scalable Device Control Benchmarking (23 upvotes)",
-      "normalized_title": "synthdcb",
-      "content_hash": "",
-      "last_sent": 1795515159.8966215,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:synthdcb": {
-      "url": "https://huggingface.co/papers/2611.18639",
-      "title": "SynthDCB: World Distillation for Scalable Device Control Benchmarking (23 upvotes)",
-      "normalized_title": "synthdcb",
-      "content_hash": "",
-      "last_sent": 1795515159.8966215,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.12164": {
-      "url": "https://huggingface.co/papers/2611.12164",
-      "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood (10 upvotes)",
-      "normalized_title": "let the fixer decide training a code localizer from the fixer s likelihood",
-      "content_hash": "",
-      "last_sent": 1795515159.8966336,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:let the fixer decide training a code localizer from the fixer s likelihood": {
-      "url": "https://huggingface.co/papers/2611.12164",
-      "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood (10 upvotes)",
-      "normalized_title": "let the fixer decide training a code localizer from the fixer s likelihood",
-      "content_hash": "",
-      "last_sent": 1795515159.8966336,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://research.google/blog/supercharging-transformer-residual-connections": {
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections",
-      "title": "Supercharging transformer residual connections",
-      "normalized_title": "supercharging transformer residual connections",
-      "content_hash": "",
-      "last_sent": 1795515159.8966546,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:supercharging transformer residual connections": {
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections",
-      "title": "Supercharging transformer residual connections",
-      "normalized_title": "supercharging transformer residual connections",
-      "content_hash": "",
-      "last_sent": 1795515159.8966546,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.28489": {
-      "url": "https://huggingface.co/papers/2611.28489",
-      "title": "Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space (10 upvotes)",
-      "normalized_title": "open vision banana",
-      "content_hash": "",
-      "last_sent": 1795515159.8966663,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:open vision banana": {
-      "url": "https://huggingface.co/papers/2611.28489",
-      "title": "Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space (10 upvotes)",
-      "normalized_title": "open vision banana",
-      "content_hash": "",
-      "last_sent": 1795515159.8966663,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "title": "Connected intelligence for in-house legal",
-      "normalized_title": "connected intelligence for in",
-      "content_hash": "",
-      "last_sent": 1795515159.8966784,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:connected intelligence for in": {
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "title": "Connected intelligence for in-house legal",
-      "normalized_title": "connected intelligence for in",
-      "content_hash": "",
-      "last_sent": 1795515159.8966784,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/agentic-evals": {
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "title": "How to build and maintain an agentic evaluation",
-      "normalized_title": "how to build and maintain an agentic evaluation",
-      "content_hash": "",
-      "last_sent": 1795515159.8966885,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:how to build and maintain an agentic evaluation": {
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "title": "How to build and maintain an agentic evaluation",
-      "normalized_title": "how to build and maintain an agentic evaluation",
-      "content_hash": "",
-      "last_sent": 1795515159.8966885,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": {
@@ -2378,8 +2269,8 @@
       "title": "The Case for AI Systems Engineering",
       "normalized_title": "the case for ai systems engineering",
       "content_hash": "",
-      "last_sent": 1796633016.7750976,
-      "digest_type": "morning",
+      "last_sent": 1796727986.3416255,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:the case for ai systems engineering": {
@@ -2387,8 +2278,8 @@
       "title": "The Case for AI Systems Engineering",
       "normalized_title": "the case for ai systems engineering",
       "content_hash": "",
-      "last_sent": 1796633016.7750976,
-      "digest_type": "morning",
+      "last_sent": 1796727986.3416255,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/papers/2612.02298": {
@@ -2414,8 +2305,8 @@
       "title": "LLM UI Smells & How to Avoid Them",
       "normalized_title": "llm ui smells how to avoid them",
       "content_hash": "",
-      "last_sent": 1796633016.7751553,
-      "digest_type": "morning",
+      "last_sent": 1796727986.3416889,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:llm ui smells how to avoid them": {
@@ -2423,8 +2314,8 @@
       "title": "LLM UI Smells & How to Avoid Them",
       "normalized_title": "llm ui smells how to avoid them",
       "content_hash": "",
-      "last_sent": 1796633016.7751553,
-      "digest_type": "morning",
+      "last_sent": 1796727986.3416889,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:joint statement from openai and anthropic on recent advances in cryptography": {
@@ -2587,6 +2478,96 @@
       "content_hash": "",
       "last_sent": 1796696594.6139786,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.07500": {
+      "url": "https://huggingface.co/papers/2612.07500",
+      "title": "Three Types of Cost-Aware LLM Routing (6 upvotes)",
+      "normalized_title": "three types of cost",
+      "content_hash": "",
+      "last_sent": 1796727986.341671,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:three types of cost": {
+      "url": "https://huggingface.co/papers/2612.07500",
+      "title": "Three Types of Cost-Aware LLM Routing (6 upvotes)",
+      "normalized_title": "three types of cost",
+      "content_hash": "",
+      "last_sent": 1796727986.341671,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/red-teaming": {
+      "url": "https://devin.ai/blog/red-teaming",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "normalized_title": "introducing devin red teaming",
+      "content_hash": "",
+      "last_sent": 1796727986.3416815,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:introducing devin red teaming": {
+      "url": "https://devin.ai/blog/red-teaming",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "normalized_title": "introducing devin red teaming",
+      "content_hash": "",
+      "last_sent": 1796727986.3416815,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ssh-post-quantum": {
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Post-quantum SSH on the Hub",
+      "normalized_title": "post",
+      "content_hash": "",
+      "last_sent": 1796727986.3416998,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:post": {
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Post-quantum SSH on the Hub",
+      "normalized_title": "post",
+      "content_hash": "",
+      "last_sent": 1796727986.3416998,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
+      "content_hash": "",
+      "last_sent": 1796727986.341706,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:top 100 papers of 2026 and neurips 2026 field report": {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
+      "content_hash": "",
+      "last_sent": 1796727986.341706,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": {
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "normalized_title": "american manufacturing needs you nvidia s suppliers say",
+      "content_hash": "",
+      "last_sent": 1796727986.3417163,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:american manufacturing needs you nvidia s suppliers say": {
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "normalized_title": "american manufacturing needs you nvidia s suppliers say",
+      "content_hash": "",
+      "last_sent": 1796727986.3417163,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
