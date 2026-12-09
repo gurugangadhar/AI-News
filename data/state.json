@@ -4,18 +4,12 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": 1795596988.8882833,
-    "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft": 1795596988.8882043,
-    "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": 1795596988.888299,
     "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795643585.531906,
     "https://openai.com/index/searching-for-distant-planets-with-astra": 1795643585.5319479,
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795643585.5319676,
     "https://simonwillison.net/2026/Nov/24/astra-historical-mystery": 1795643585.5319815,
     "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": 1795682565.579712,
-    "https://huggingface.co/papers/2611.32973": 1795596988.8882353,
     "https://simonwillison.net/2026/Nov/24/llm-inflection-points": 1795682565.5797675,
-    "https://huggingface.co/papers/2611.31442": 1795596988.8882625,
-    "https://openai.com/business/customer-stories/intentful-dots": 1795596988.8883207,
     "https://anthropic.com/research/migrating-api-to-rust": 1795729594.2529235,
     "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update": 1795729594.2529519,
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": 1795729594.2529607,
@@ -120,17 +114,17 @@
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
     "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784,
     "https://huggingface.co/blog/harness-adapters-for-all": 1796773234.825405,
-    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796696594.6138682,
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796816877.4757557,
     "https://huggingface.co/papers/2612.07612": 1796696594.6138852,
     "https://latent.space/p/multiply": 1796696594.6139097,
-    "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796696594.61393,
+    "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796816877.475844,
     "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796773234.8254797,
     "https://simonwillison.net/2026/Dec/7/llm": 1796773234.825492,
     "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983,
     "https://huggingface.co/papers/2612.07500": 1796727986.3416765,
     "https://devin.ai/blog/red-teaming": 1796727986.341685,
-    "https://huggingface.co/blog/ssh-post-quantum": 1796727986.341703,
-    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796727986.3417115,
+    "https://huggingface.co/blog/ssh-post-quantum": 1796816877.475852,
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796816877.4758193,
     "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": 1796727986.341726,
     "https://huggingface.co/blog/allenai/specter3": 1796773234.825394,
     "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796773234.8254144,
@@ -138,7 +132,16 @@
     "https://latent.space/p/time-travel": 1796773234.8254426,
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796773234.8254526,
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": 1796773234.8254628,
-    "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007
+    "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007,
+    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796816877.4757683,
+    "https://devin.ai/blog/opensysml": 1796816877.4757776,
+    "https://huggingface.co/papers/2610.37599": 1796816877.475786,
+    "https://simonwillison.net/2026/Dec/9/datasette": 1796816877.4757922,
+    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": 1796816877.4757996,
+    "https://openai.com/index/vulnerability-response-with-ai": 1796816877.4758348,
+    "https://openai.com/index/millennium-expands-openai-access": 1796816877.4758592,
+    "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796816877.4758666,
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796816877.475874
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -224,60 +227,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "normalized_title": "finding faster quantum algorithms with agents and formal verification",
-      "content_hash": "",
-      "last_sent": 1795596988.8882744,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:finding faster quantum algorithms with agents and formal verification": {
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "normalized_title": "finding faster quantum algorithms with agents and formal verification",
-      "content_hash": "",
-      "last_sent": 1795596988.8882744,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft": {
-      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "normalized_title": "jensen is back and openai shows its pretraining curve joined by microsoft",
-      "content_hash": "",
-      "last_sent": 1795596988.8881838,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:jensen is back and openai shows its pretraining curve joined by microsoft": {
-      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "normalized_title": "jensen is back and openai shows its pretraining curve joined by microsoft",
-      "content_hash": "",
-      "last_sent": 1795596988.8881838,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": {
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026",
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "normalized_title": "merry making play build and create with nvidia technologies this holiday season",
-      "content_hash": "",
-      "last_sent": 1795596988.8882902,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:merry making play build and create with nvidia technologies this holiday season": {
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026",
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "normalized_title": "merry making play build and create with nvidia technologies this holiday season",
-      "content_hash": "",
-      "last_sent": 1795596988.8882902,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/24/datasette-agent": {
       "url": "https://simonwillison.net/2026/Nov/24/datasette-agent",
       "title": "datasette-agent 0.7a1",
@@ -359,24 +308,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2611.32973": {
-      "url": "https://huggingface.co/papers/2611.32973",
-      "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers (2 upvotes)",
-      "normalized_title": "specengineeringbench",
-      "content_hash": "",
-      "last_sent": 1795596988.8882294,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:specengineeringbench": {
-      "url": "https://huggingface.co/papers/2611.32973",
-      "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers (2 upvotes)",
-      "normalized_title": "specengineeringbench",
-      "content_hash": "",
-      "last_sent": 1795596988.8882294,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Nov/24/llm-inflection-points": {
       "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
       "title": "Three LLM inflection points in twelve months",
@@ -392,42 +323,6 @@
       "normalized_title": "three llm inflection points in twelve months",
       "content_hash": "",
       "last_sent": 1795682565.5797625,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.31442": {
-      "url": "https://huggingface.co/papers/2611.31442",
-      "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
-      "normalized_title": "small learned projections for semantic reversal aware retrieval with spectral acceleration a four",
-      "content_hash": "",
-      "last_sent": 1795596988.888251,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:small learned projections for semantic reversal aware retrieval with spectral acceleration a four": {
-      "url": "https://huggingface.co/papers/2611.31442",
-      "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
-      "normalized_title": "small learned projections for semantic reversal aware retrieval with spectral acceleration a four",
-      "content_hash": "",
-      "last_sent": 1795596988.888251,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "title": "How Intentful uses dots to make more time for growth",
-      "normalized_title": "how intentful uses dots to make more time for growth",
-      "content_hash": "",
-      "last_sent": 1795596988.8883128,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how intentful uses dots to make more time for growth": {
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "title": "How Intentful uses dots to make more time for growth",
-      "normalized_title": "how intentful uses dots to make more time for growth",
-      "content_hash": "",
-      "last_sent": 1795596988.8883128,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2299,8 +2194,8 @@
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "normalized_title": "copilot fusion 1 among coding agents at one",
       "content_hash": "",
-      "last_sent": 1796696594.6138601,
-      "digest_type": "morning",
+      "last_sent": 1796816877.4757295,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:copilot fusion 1 among coding agents at one": {
@@ -2308,8 +2203,8 @@
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "normalized_title": "copilot fusion 1 among coding agents at one",
       "content_hash": "",
-      "last_sent": 1796696594.6138601,
-      "digest_type": "morning",
+      "last_sent": 1796816877.4757295,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/papers/2612.07612": {
@@ -2353,8 +2248,8 @@
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "normalized_title": "nvidia open models invite researchers to break ground across fields",
       "content_hash": "",
-      "last_sent": 1796696594.6139228,
-      "digest_type": "morning",
+      "last_sent": 1796816877.475839,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:nvidia open models invite researchers to break ground across fields": {
@@ -2362,8 +2257,8 @@
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "normalized_title": "nvidia open models invite researchers to break ground across fields",
       "content_hash": "",
-      "last_sent": 1796696594.6139228,
-      "digest_type": "morning",
+      "last_sent": 1796816877.475839,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/7/transcribe-2": {
@@ -2452,7 +2347,7 @@
       "title": "Post-quantum SSH on the Hub",
       "normalized_title": "post",
       "content_hash": "",
-      "last_sent": 1796727986.3416998,
+      "last_sent": 1796816877.4758482,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2461,7 +2356,7 @@
       "title": "Post-quantum SSH on the Hub",
       "normalized_title": "post",
       "content_hash": "",
-      "last_sent": 1796727986.3416998,
+      "last_sent": 1796816877.4758482,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2470,7 +2365,7 @@
       "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
       "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
       "content_hash": "",
-      "last_sent": 1796727986.341706,
+      "last_sent": 1796816877.4758132,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2479,7 +2374,7 @@
       "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
       "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
       "content_hash": "",
-      "last_sent": 1796727986.341706,
+      "last_sent": 1796816877.4758132,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2625,6 +2520,168 @@
       "content_hash": "",
       "last_sent": 1796773234.8254976,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": {
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "normalized_title": "global models local rivers",
+      "content_hash": "",
+      "last_sent": 1796816877.4757643,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:global models local rivers": {
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "normalized_title": "global models local rivers",
+      "content_hash": "",
+      "last_sent": 1796816877.4757643,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/opensysml": {
+      "url": "https://devin.ai/blog/opensysml",
+      "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
+      "normalized_title": "systems engineering at a new pace with openmbee nasa jpl devin",
+      "content_hash": "",
+      "last_sent": 1796816877.4757721,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:systems engineering at a new pace with openmbee nasa jpl devin": {
+      "url": "https://devin.ai/blog/opensysml",
+      "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
+      "normalized_title": "systems engineering at a new pace with openmbee nasa jpl devin",
+      "content_hash": "",
+      "last_sent": 1796816877.4757721,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2610.37599": {
+      "url": "https://huggingface.co/papers/2610.37599",
+      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+      "normalized_title": "moi bench",
+      "content_hash": "",
+      "last_sent": 1796816877.475782,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:moi bench": {
+      "url": "https://huggingface.co/papers/2610.37599",
+      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+      "normalized_title": "moi bench",
+      "content_hash": "",
+      "last_sent": 1796816877.475782,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/9/datasette": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "title": "datasette 1.0a48",
+      "normalized_title": "datasette 1 0a48",
+      "content_hash": "",
+      "last_sent": 1796816877.4757893,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette 1 0a48": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "title": "datasette 1.0a48",
+      "normalized_title": "datasette 1 0a48",
+      "content_hash": "",
+      "last_sent": 1796816877.4757893,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": {
+      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
+      "content_hash": "",
+      "last_sent": 1796816877.475795,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:upgrade your declarative workflows for safer more reliable outbound requests": {
+      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
+      "content_hash": "",
+      "last_sent": 1796816877.475795,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/vulnerability-response-with-ai": {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "normalized_title": "scaling a coordinated response to critical vulnerabilities",
+      "content_hash": "",
+      "last_sent": 1796816877.4758303,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:scaling a coordinated response to critical vulnerabilities": {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "normalized_title": "scaling a coordinated response to critical vulnerabilities",
+      "content_hash": "",
+      "last_sent": 1796816877.4758303,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/millennium-expands-openai-access": {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "normalized_title": "millennium expands access to openai models and expertise",
+      "content_hash": "",
+      "last_sent": 1796816877.4758558,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:millennium expands access to openai models and expertise": {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "normalized_title": "millennium expands access to openai models and expertise",
+      "content_hash": "",
+      "last_sent": 1796816877.4758558,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/9/dbshare-town": {
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "normalized_title": "dbshare town publishes sqlite databases via at protocol and bluesky",
+      "content_hash": "",
+      "last_sent": 1796816877.4758627,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:dbshare town publishes sqlite databases via at protocol and bluesky": {
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "normalized_title": "dbshare town publishes sqlite databases via at protocol and bluesky",
+      "content_hash": "",
+      "last_sent": 1796816877.4758627,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": {
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "normalized_title": "the datasette json api",
+      "content_hash": "",
+      "last_sent": 1796816877.475871,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the datasette json api": {
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "normalized_title": "the datasette json api",
+      "content_hash": "",
+      "last_sent": 1796816877.475871,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
