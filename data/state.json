@@ -4,17 +4,11 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795643585.531906,
-    "https://openai.com/index/searching-for-distant-planets-with-astra": 1795643585.5319479,
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795643585.5319676,
-    "https://simonwillison.net/2026/Nov/24/astra-historical-mystery": 1795643585.5319815,
     "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": 1795682565.579712,
     "https://simonwillison.net/2026/Nov/24/llm-inflection-points": 1795682565.5797675,
     "https://anthropic.com/research/migrating-api-to-rust": 1795729594.2529235,
     "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update": 1795729594.2529519,
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": 1795729594.2529607,
-    "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": 1795643585.531928,
-    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": 1795643585.5319378,
     "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": 1795769650.6716688,
     "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": 1795769650.6716857,
     "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": 1795769650.671699,
@@ -127,10 +121,10 @@
     "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796816877.4758193,
     "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": 1796727986.341726,
     "https://huggingface.co/blog/allenai/specter3": 1796773234.825394,
-    "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796773234.8254144,
-    "https://latent.space/p/apify": 1796773234.8254313,
-    "https://latent.space/p/time-travel": 1796773234.8254426,
-    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796773234.8254526,
+    "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796873067.6282654,
+    "https://latent.space/p/apify": 1796873067.628288,
+    "https://latent.space/p/time-travel": 1796873067.6283062,
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796873067.6283545,
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": 1796773234.8254628,
     "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007,
     "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796816877.4757683,
@@ -141,7 +135,13 @@
     "https://openai.com/index/vulnerability-response-with-ai": 1796816877.4758348,
     "https://openai.com/index/millennium-expands-openai-access": 1796816877.4758592,
     "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796816877.4758666,
-    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796816877.475874
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796816877.475874,
+    "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": 1796873067.62825,
+    "https://huggingface.co/blog/recall-eval": 1796873067.6283193,
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": 1796873067.6283374,
+    "https://openai.com/index/mazda-openai-automotive-design-astra": 1796873067.628376,
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": 1796873067.6283891,
+    "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796873067.6284032
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -224,69 +224,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/24/datasette-agent": {
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent",
-      "title": "datasette-agent 0.7a1",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1795643585.5319002,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/searching-for-distant-planets-with-astra": {
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "title": "Searching for distant planets with Astra",
-      "normalized_title": "searching for distant planets with astra",
-      "content_hash": "",
-      "last_sent": 1795643585.531942,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:searching for distant planets with astra": {
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "title": "Searching for distant planets with Astra",
-      "normalized_title": "searching for distant planets with astra",
-      "content_hash": "",
-      "last_sent": 1795643585.531942,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "normalized_title": "gpt 6 models demonstrate intrinsic protein",
-      "content_hash": "",
-      "last_sent": 1795643585.531959,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:gpt 6 models demonstrate intrinsic protein": {
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "normalized_title": "gpt 6 models demonstrate intrinsic protein",
-      "content_hash": "",
-      "last_sent": 1795643585.531959,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/24/astra-historical-mystery": {
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "normalized_title": "gpt 6 2 astra solves a historical mystery",
-      "content_hash": "",
-      "last_sent": 1795643585.5319757,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:gpt 6 2 astra solves a historical mystery": {
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "normalized_title": "gpt 6 2 astra solves a historical mystery",
-      "content_hash": "",
-      "last_sent": 1795643585.5319757,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -377,42 +314,6 @@
       "normalized_title": "verifiable social reasoning for llm assistants",
       "content_hash": "",
       "last_sent": 1795729594.2529564,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "title": "Where scientists draw the line on AI agents",
-      "normalized_title": "where scientists draw the line on ai agents",
-      "content_hash": "",
-      "last_sent": 1795643585.5319233,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:where scientists draw the line on ai agents": {
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "title": "Where scientists draw the line on AI agents",
-      "normalized_title": "where scientists draw the line on ai agents",
-      "content_hash": "",
-      "last_sent": 1795643585.5319233,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "normalized_title": "hill",
-      "content_hash": "",
-      "last_sent": 1795643585.5319335,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:hill": {
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "normalized_title": "hill",
-      "content_hash": "",
-      "last_sent": 1795643585.5319335,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2419,7 +2320,7 @@
       "title": "A2A Agent for .NET Reaches Release Candidate",
       "normalized_title": "a2a agent for net reaches release candidate",
       "content_hash": "",
-      "last_sent": 1796773234.8254101,
+      "last_sent": 1796873067.6282575,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2428,7 +2329,7 @@
       "title": "A2A Agent for .NET Reaches Release Candidate",
       "normalized_title": "a2a agent for net reaches release candidate",
       "content_hash": "",
-      "last_sent": 1796773234.8254101,
+      "last_sent": 1796873067.6282575,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2437,7 +2338,7 @@
       "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "normalized_title": "the state of agentic commerce jan čurn ceo of apify",
       "content_hash": "",
-      "last_sent": 1796773234.825418,
+      "last_sent": 1796873067.628273,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2446,7 +2347,7 @@
       "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "normalized_title": "the state of agentic commerce jan čurn ceo of apify",
       "content_hash": "",
-      "last_sent": 1796773234.825418,
+      "last_sent": 1796873067.628273,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2455,7 +2356,7 @@
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
       "normalized_title": "how web time travel helps post",
       "content_hash": "",
-      "last_sent": 1796773234.8254383,
+      "last_sent": 1796873067.6282997,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2464,7 +2365,7 @@
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
       "normalized_title": "how web time travel helps post",
       "content_hash": "",
-      "last_sent": 1796773234.8254383,
+      "last_sent": 1796873067.6282997,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2473,7 +2374,7 @@
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "normalized_title": "perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia",
       "content_hash": "",
-      "last_sent": 1796773234.8254468,
+      "last_sent": 1796873067.6283464,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2482,7 +2383,7 @@
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "normalized_title": "perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia",
       "content_hash": "",
-      "last_sent": 1796773234.8254468,
+      "last_sent": 1796873067.6283464,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2682,6 +2583,114 @@
       "content_hash": "",
       "last_sent": 1796816877.475871,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "normalized_title": "nano banana 3",
+      "content_hash": "",
+      "last_sent": 1796873067.628229,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nano banana 3": {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "normalized_title": "nano banana 3",
+      "content_hash": "",
+      "last_sent": 1796873067.628229,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/recall-eval": {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "normalized_title": "can your agent s memory find the answer introducing recall",
+      "content_hash": "",
+      "last_sent": 1796873067.628312,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:can your agent s memory find the answer introducing recall": {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "normalized_title": "can your agent s memory find the answer introducing recall",
+      "content_hash": "",
+      "last_sent": 1796873067.628312,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "normalized_title": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx",
+      "content_hash": "",
+      "last_sent": 1796873067.6283271,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:what you can build in 24 hours with small language models on a lenovo thinkstation pgx": {
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "normalized_title": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx",
+      "content_hash": "",
+      "last_sent": 1796873067.6283271,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "normalized_title": "how mazda and openai are rethinking automotive design with astra",
+      "content_hash": "",
+      "last_sent": 1796873067.6283686,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how mazda and openai are rethinking automotive design with astra": {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "normalized_title": "how mazda and openai are rethinking automotive design with astra",
+      "content_hash": "",
+      "last_sent": 1796873067.6283686,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "normalized_title": "datasette llama server",
+      "content_hash": "",
+      "last_sent": 1796873067.6283832,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette llama server": {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "normalized_title": "datasette llama server",
+      "content_hash": "",
+      "last_sent": 1796873067.6283832,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/9/running-local-llms": {
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "normalized_title": "running local llms like qwen inside datasette to analyze data and build custom apps",
+      "content_hash": "",
+      "last_sent": 1796873067.628395,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:running local llms like qwen inside datasette to analyze data and build custom apps": {
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "normalized_title": "running local llms like qwen inside datasette to analyze data and build custom apps",
+      "content_hash": "",
+      "last_sent": 1796873067.628395,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
