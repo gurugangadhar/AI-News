@@ -4,15 +4,12 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": 1795682565.579712,
-    "https://simonwillison.net/2026/Nov/24/llm-inflection-points": 1795682565.5797675,
     "https://anthropic.com/research/migrating-api-to-rust": 1795729594.2529235,
     "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update": 1795729594.2529519,
     "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": 1795729594.2529607,
     "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": 1795769650.6716688,
     "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": 1795769650.6716857,
     "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": 1795769650.671699,
-    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": 1795682565.579785,
     "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": 1795769650.6717095,
     "https://simonwillison.net/2026/Nov/25/scott-aaronson": 1795769650.6717286,
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": 1795814991.0452173,
@@ -127,11 +124,11 @@
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796873067.6283545,
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": 1796773234.8254628,
     "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007,
-    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796816877.4757683,
+    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796913656.7541804,
     "https://devin.ai/blog/opensysml": 1796816877.4757776,
     "https://huggingface.co/papers/2610.37599": 1796816877.475786,
     "https://simonwillison.net/2026/Dec/9/datasette": 1796816877.4757922,
-    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": 1796816877.4757996,
+    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": 1796913656.7542188,
     "https://openai.com/index/vulnerability-response-with-ai": 1796816877.4758348,
     "https://openai.com/index/millennium-expands-openai-access": 1796816877.4758592,
     "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796816877.4758666,
@@ -141,7 +138,15 @@
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": 1796873067.6283374,
     "https://openai.com/index/mazda-openai-automotive-design-astra": 1796873067.628376,
     "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": 1796873067.6283891,
-    "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796873067.6284032
+    "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796873067.6284032,
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": 1796913656.7540793,
+    "https://latent.space/p/decision-models-security": 1796913656.7541378,
+    "https://huggingface.co/blog/evaleval-eu-ai-office": 1796913656.7541618,
+    "https://huggingface.co/blog/qvac/transcribepsy2": 1796913656.7541993,
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1796913656.7542326,
+    "https://openai.com/index/violence-interventions-in-chatgpt": 1796913656.7542536,
+    "https://simonwillison.net/2026/Dec/10/donate": 1796913656.7542684,
+    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796913656.7542782
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -224,42 +229,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab": {
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "normalized_title": "gemini 4 neon marks gdm s full return as a frontier lab",
-      "content_hash": "",
-      "last_sent": 1795682565.5797043,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:gemini 4 neon marks gdm s full return as a frontier lab": {
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "normalized_title": "gemini 4 neon marks gdm s full return as a frontier lab",
-      "content_hash": "",
-      "last_sent": 1795682565.5797043,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/24/llm-inflection-points": {
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-      "title": "Three LLM inflection points in twelve months",
-      "normalized_title": "three llm inflection points in twelve months",
-      "content_hash": "",
-      "last_sent": 1795682565.5797625,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:three llm inflection points in twelve months": {
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-      "title": "Three LLM inflection points in twelve months",
-      "normalized_title": "three llm inflection points in twelve months",
-      "content_hash": "",
-      "last_sent": 1795682565.5797625,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -368,24 +337,6 @@
       "normalized_title": "how to choose the next safe step in application modernization",
       "content_hash": "",
       "last_sent": 1795769650.6716936,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "normalized_title": "from spectrum to structure",
-      "content_hash": "",
-      "last_sent": 1795682565.579781,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:from spectrum to structure": {
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "normalized_title": "from spectrum to structure",
-      "content_hash": "",
-      "last_sent": 1795682565.579781,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2428,7 +2379,7 @@
       "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
       "normalized_title": "global models local rivers",
       "content_hash": "",
-      "last_sent": 1796816877.4757643,
+      "last_sent": 1796913656.7541726,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2437,7 +2388,7 @@
       "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
       "normalized_title": "global models local rivers",
       "content_hash": "",
-      "last_sent": 1796816877.4757643,
+      "last_sent": 1796913656.7541726,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2500,7 +2451,7 @@
       "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
       "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
       "content_hash": "",
-      "last_sent": 1796816877.475795,
+      "last_sent": 1796913656.7542098,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2509,7 +2460,7 @@
       "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
       "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
       "content_hash": "",
-      "last_sent": 1796816877.475795,
+      "last_sent": 1796913656.7542098,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2691,6 +2642,150 @@
       "content_hash": "",
       "last_sent": 1796873067.628395,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "normalized_title": "the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
+      "content_hash": "",
+      "last_sent": 1796913656.7540498,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews": {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "normalized_title": "the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
+      "content_hash": "",
+      "last_sent": 1796913656.7540498,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/decision-models-security": {
+      "url": "https://latent.space/p/decision-models-security",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "normalized_title": "decision models for security gemini leads jev is leaky and clef costs double",
+      "content_hash": "",
+      "last_sent": 1796913656.7540963,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:decision models for security gemini leads jev is leaky and clef costs double": {
+      "url": "https://latent.space/p/decision-models-security",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "normalized_title": "decision models for security gemini leads jev is leaky and clef costs double",
+      "content_hash": "",
+      "last_sent": 1796913656.7540963,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/evaleval-eu-ai-office": {
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "normalized_title": "open standardized reporting for the eu ai office s harmful manipulation evaluations",
+      "content_hash": "",
+      "last_sent": 1796913656.7541482,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:open standardized reporting for the eu ai office s harmful manipulation evaluations": {
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "normalized_title": "open standardized reporting for the eu ai office s harmful manipulation evaluations",
+      "content_hash": "",
+      "last_sent": 1796913656.7541482,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/qvac/transcribepsy2": {
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "normalized_title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
+      "content_hash": "",
+      "last_sent": 1796913656.7541885,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu": {
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "normalized_title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
+      "content_hash": "",
+      "last_sent": 1796913656.7541885,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "normalized_title": "alphafold kinome",
+      "content_hash": "",
+      "last_sent": 1796913656.7542276,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:alphafold kinome": {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "normalized_title": "alphafold kinome",
+      "content_hash": "",
+      "last_sent": 1796913656.7542276,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "normalized_title": "openai and moonshot partner to introduce earlier interventions to help prevent violence",
+      "content_hash": "",
+      "last_sent": 1796913656.7542434,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:openai and moonshot partner to introduce earlier interventions to help prevent violence": {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "normalized_title": "openai and moonshot partner to introduce earlier interventions to help prevent violence",
+      "content_hash": "",
+      "last_sent": 1796913656.7542434,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/10/donate": {
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "title": "PSF Fundraiser campaign for 2026",
+      "normalized_title": "psf fundraiser campaign for 2026",
+      "content_hash": "",
+      "last_sent": 1796913656.7542634,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:psf fundraiser campaign for 2026": {
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "title": "PSF Fundraiser campaign for 2026",
+      "normalized_title": "psf fundraiser campaign for 2026",
+      "content_hash": "",
+      "last_sent": 1796913656.7542634,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/10/claude-model-4": {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "title": "Quoting Claude Model 4",
+      "normalized_title": "quoting claude model 4",
+      "content_hash": "",
+      "last_sent": 1796913656.754274,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting claude model 4": {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "title": "Quoting Claude Model 4",
+      "normalized_title": "quoting claude model 4",
+      "content_hash": "",
+      "last_sent": 1796913656.754274,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
