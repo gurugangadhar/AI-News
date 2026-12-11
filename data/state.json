@@ -4,11 +4,6 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": 1795769650.6716688,
-    "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": 1795769650.6716857,
-    "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": 1795769650.671699,
-    "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": 1795769650.6717095,
-    "https://simonwillison.net/2026/Nov/25/scott-aaronson": 1795769650.6717286,
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": 1795814991.0452173,
     "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": 1795814991.0452576,
     "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795814991.0452697,
@@ -135,14 +130,14 @@
     "https://openai.com/index/mazda-openai-automotive-design-astra": 1796873067.628376,
     "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": 1796873067.6283891,
     "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796873067.6284032,
-    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": 1796913656.7540793,
-    "https://latent.space/p/decision-models-security": 1796913656.7541378,
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": 1797003022.37824,
+    "https://latent.space/p/decision-models-security": 1797003022.3782604,
     "https://huggingface.co/blog/evaleval-eu-ai-office": 1796913656.7541618,
     "https://huggingface.co/blog/qvac/transcribepsy2": 1796913656.7541993,
-    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1796913656.7542326,
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1797003022.3782876,
     "https://openai.com/index/violence-interventions-in-chatgpt": 1796913656.7542536,
     "https://simonwillison.net/2026/Dec/10/donate": 1796913656.7542684,
-    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796913656.7542782,
+    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1797003022.3783255,
     "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796968844.4360266,
     "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796968844.4360368,
     "https://anthropic.com/news/risk-report-updates": 1796968844.4360476,
@@ -151,7 +146,11 @@
     "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1796968844.436093,
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1796968844.436105,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
+    "https://huggingface.co/blog/training-swarms-part-2": 1797003022.3782759,
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797003022.3782964,
+    "https://huggingface.co/blog/hf-s3ream": 1797003022.378304,
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797003022.378311
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -234,96 +233,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "normalized_title": "building on nemotron 3 5 parse open data fine tuning and faster inference",
-      "content_hash": "",
-      "last_sent": 1795769650.6716578,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:building on nemotron 3 5 parse open data fine tuning and faster inference": {
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "normalized_title": "building on nemotron 3 5 parse open data fine tuning and faster inference",
-      "content_hash": "",
-      "last_sent": 1795769650.6716578,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": {
-      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "normalized_title": "the revolution vs the renaissance thariq shihipar openai",
-      "content_hash": "",
-      "last_sent": 1795769650.6716769,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the revolution vs the renaissance thariq shihipar openai": {
-      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "normalized_title": "the revolution vs the renaissance thariq shihipar openai",
-      "content_hash": "",
-      "last_sent": 1795769650.6716769,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "title": "How to choose the next safe step in application modernization",
-      "normalized_title": "how to choose the next safe step in application modernization",
-      "content_hash": "",
-      "last_sent": 1795769650.6716936,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how to choose the next safe step in application modernization": {
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "title": "How to choose the next safe step in application modernization",
-      "normalized_title": "how to choose the next safe step in application modernization",
-      "content_hash": "",
-      "last_sent": 1795769650.6716936,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": {
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "normalized_title": "sqlite3_rsync database remote",
-      "content_hash": "",
-      "last_sent": 1795769650.671704,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:sqlite3_rsync database remote": {
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "normalized_title": "sqlite3_rsync database remote",
-      "content_hash": "",
-      "last_sent": 1795769650.671704,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/25/scott-aaronson": {
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson",
-      "title": "Quoting Scott Aaronson",
-      "normalized_title": "quoting scott aaronson",
-      "content_hash": "",
-      "last_sent": 1795769650.6717255,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:quoting scott aaronson": {
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson",
-      "title": "Quoting Scott Aaronson",
-      "normalized_title": "quoting scott aaronson",
-      "content_hash": "",
-      "last_sent": 1795769650.6717255,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2582,7 +2491,7 @@
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
       "normalized_title": "the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
       "content_hash": "",
-      "last_sent": 1796913656.7540498,
+      "last_sent": 1797003022.37821,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2591,7 +2500,7 @@
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
       "normalized_title": "the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
       "content_hash": "",
-      "last_sent": 1796913656.7540498,
+      "last_sent": 1797003022.37821,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2600,7 +2509,7 @@
       "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "normalized_title": "decision models for security gemini leads jev is leaky and clef costs double",
       "content_hash": "",
-      "last_sent": 1796913656.7540963,
+      "last_sent": 1797003022.3782525,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2609,7 +2518,7 @@
       "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "normalized_title": "decision models for security gemini leads jev is leaky and clef costs double",
       "content_hash": "",
-      "last_sent": 1796913656.7540963,
+      "last_sent": 1797003022.3782525,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2654,7 +2563,7 @@
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "normalized_title": "alphafold kinome",
       "content_hash": "",
-      "last_sent": 1796913656.7542276,
+      "last_sent": 1797003022.3782835,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2663,7 +2572,7 @@
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "normalized_title": "alphafold kinome",
       "content_hash": "",
-      "last_sent": 1796913656.7542276,
+      "last_sent": 1797003022.3782835,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2708,7 +2617,7 @@
       "title": "Quoting Claude Model 4",
       "normalized_title": "quoting claude model 4",
       "content_hash": "",
-      "last_sent": 1796913656.754274,
+      "last_sent": 1797003022.3783207,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2717,7 +2626,7 @@
       "title": "Quoting Claude Model 4",
       "normalized_title": "quoting claude model 4",
       "content_hash": "",
-      "last_sent": 1796913656.754274,
+      "last_sent": 1797003022.3783207,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2872,6 +2781,78 @@
       "content_hash": "",
       "last_sent": 1796968844.4361303,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/training-swarms-part-2": {
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
+      "content_hash": "",
+      "last_sent": 1797003022.378268,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:swarms solos messageboards and artifactory when does it help to let a swarm talk": {
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
+      "content_hash": "",
+      "last_sent": 1797003022.378268,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "normalized_title": "into the omniverse",
+      "content_hash": "",
+      "last_sent": 1797003022.3782928,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:into the omniverse": {
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "normalized_title": "into the omniverse",
+      "content_hash": "",
+      "last_sent": 1797003022.3782928,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/hf-s3ream": {
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "normalized_title": "petabyte",
+      "content_hash": "",
+      "last_sent": 1797003022.3783002,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:petabyte": {
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "normalized_title": "petabyte",
+      "content_hash": "",
+      "last_sent": 1797003022.3783002,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "normalized_title": "unpatched critical vulnerabilities in orjson",
+      "content_hash": "",
+      "last_sent": 1797003022.3783073,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:unpatched critical vulnerabilities in orjson": {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "normalized_title": "unpatched critical vulnerabilities in orjson",
+      "content_hash": "",
+      "last_sent": 1797003022.3783073,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
