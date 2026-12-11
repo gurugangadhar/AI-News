@@ -4,16 +4,12 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://anthropic.com/research/migrating-api-to-rust": 1795729594.2529235,
-    "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update": 1795729594.2529519,
-    "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": 1795729594.2529607,
     "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": 1795769650.6716688,
     "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai": 1795769650.6716857,
     "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": 1795769650.671699,
     "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": 1795769650.6717095,
     "https://simonwillison.net/2026/Nov/25/scott-aaronson": 1795769650.6717286,
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": 1795814991.0452173,
-    "https://huggingface.co/blog/training-swarms": 1795729594.252973,
     "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": 1795814991.0452576,
     "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795814991.0452697,
     "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": 1795853568.3763242,
@@ -146,7 +142,16 @@
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1796913656.7542326,
     "https://openai.com/index/violence-interventions-in-chatgpt": 1796913656.7542536,
     "https://simonwillison.net/2026/Dec/10/donate": 1796913656.7542684,
-    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796913656.7542782
+    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796913656.7542782,
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796968844.4360266,
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796968844.4360368,
+    "https://anthropic.com/news/risk-report-updates": 1796968844.4360476,
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1796968844.4360573,
+    "https://latent.space/p/lovable": 1796968844.4360757,
+    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1796968844.436093,
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1796968844.436105,
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -229,60 +234,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/research/migrating-api-to-rust": {
-      "url": "https://anthropic.com/research/migrating-api-to-rust",
-      "title": "Migrating our Messages API to Rust",
-      "normalized_title": "migrating our messages api to rust",
-      "content_hash": "",
-      "last_sent": 1795729594.2529044,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:migrating our messages api to rust": {
-      "url": "https://anthropic.com/research/migrating-api-to-rust",
-      "title": "Migrating our Messages API to Rust",
-      "normalized_title": "migrating our messages api to rust",
-      "content_hash": "",
-      "last_sent": 1795729594.2529044,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update": {
-      "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update",
-      "title": "Microsoft Agent Framework repository update",
-      "normalized_title": "microsoft agent framework repository update",
-      "content_hash": "",
-      "last_sent": 1795729594.2529476,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:microsoft agent framework repository update": {
-      "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update",
-      "title": "Microsoft Agent Framework repository update",
-      "normalized_title": "microsoft agent framework repository update",
-      "content_hash": "",
-      "last_sent": 1795729594.2529476,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": {
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "normalized_title": "verifiable social reasoning for llm assistants",
-      "content_hash": "",
-      "last_sent": 1795729594.2529564,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:verifiable social reasoning for llm assistants": {
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "normalized_title": "verifiable social reasoning for llm assistants",
-      "content_hash": "",
-      "last_sent": 1795729594.2529564,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -391,24 +342,6 @@
       "normalized_title": "introducing the llama cpp benchmark dashboard for amd ryzen and radeon",
       "content_hash": "",
       "last_sent": 1795814991.0451903,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/training-swarms": {
-      "url": "https://huggingface.co/blog/training-swarms",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "normalized_title": "swarms flocks gangs how to build train and evaluate multi",
-      "content_hash": "",
-      "last_sent": 1795729594.2529657,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:swarms flocks gangs how to build train and evaluate multi": {
-      "url": "https://huggingface.co/blog/training-swarms",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "normalized_title": "swarms flocks gangs how to build train and evaluate multi",
-      "content_hash": "",
-      "last_sent": 1795729594.2529657,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -728,12 +661,12 @@
       "score": 0.0
     },
     "title:sqlite": {
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
-      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "title": "sqlite-utils 4.3",
       "normalized_title": "sqlite",
       "content_hash": "",
-      "last_sent": 1796142157.9031694,
-      "digest_type": "evening",
+      "last_sent": 1796968844.4361303,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://latent.space/p/canva": {
@@ -2786,6 +2719,159 @@
       "content_hash": "",
       "last_sent": 1796913656.754274,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "normalized_title": "training the next olmo with google cloud tpus",
+      "content_hash": "",
+      "last_sent": 1796968844.4360108,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:training the next olmo with google cloud tpus": {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "normalized_title": "training the next olmo with google cloud tpus",
+      "content_hash": "",
+      "last_sent": 1796968844.4360108,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "Reconstructing molecular structures with AI",
+      "normalized_title": "reconstructing molecular structures with ai",
+      "content_hash": "",
+      "last_sent": 1796968844.4360328,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:reconstructing molecular structures with ai": {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "Reconstructing molecular structures with AI",
+      "normalized_title": "reconstructing molecular structures with ai",
+      "content_hash": "",
+      "last_sent": 1796968844.4360328,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/risk-report-updates": {
+      "url": "https://anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "normalized_title": "updating the alignment and ai r d risk assessments from our august risk report",
+      "content_hash": "",
+      "last_sent": 1796968844.436041,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:updating the alignment and ai r d risk assessments from our august risk report": {
+      "url": "https://anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "normalized_title": "updating the alignment and ai r d risk assessments from our august risk report",
+      "content_hash": "",
+      "last_sent": 1796968844.436041,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "normalized_title": "the open data behind nemotron models",
+      "content_hash": "",
+      "last_sent": 1796968844.4360538,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the open data behind nemotron models": {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "normalized_title": "the open data behind nemotron models",
+      "content_hash": "",
+      "last_sent": 1796968844.4360538,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/lovable": {
+      "url": "https://latent.space/p/lovable",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
+      "content_hash": "",
+      "last_sent": 1796968844.436061,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:inside lovable engineering the 13b vibe coding machine a latent space syntax fm special": {
+      "url": "https://latent.space/p/lovable",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
+      "content_hash": "",
+      "last_sent": 1796968844.436061,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": {
+      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
+      "title": "Freehand: What if the model managed it’s own context?",
+      "normalized_title": "freehand what if the model managed it s own context",
+      "content_hash": "",
+      "last_sent": 1796968844.4360857,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:freehand what if the model managed it s own context": {
+      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
+      "title": "Freehand: What if the model managed it’s own context?",
+      "normalized_title": "freehand what if the model managed it s own context",
+      "content_hash": "",
+      "last_sent": 1796968844.4360857,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title": "Accurate, robust transcription for real-world audio",
+      "normalized_title": "accurate robust transcription for real",
+      "content_hash": "",
+      "last_sent": 1796968844.4360998,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:accurate robust transcription for real": {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title": "Accurate, robust transcription for real-world audio",
+      "normalized_title": "accurate robust transcription for real",
+      "content_hash": "",
+      "last_sent": 1796968844.4360998,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "normalized_title": "sqlite utils migrations for repeatably applying schema changes to a sqlite database",
+      "content_hash": "",
+      "last_sent": 1796968844.4361148,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:sqlite utils migrations for repeatably applying schema changes to a sqlite database": {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "normalized_title": "sqlite utils migrations for repeatably applying schema changes to a sqlite database",
+      "content_hash": "",
+      "last_sent": 1796968844.4361148,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils": {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "title": "sqlite-utils 4.3",
+      "normalized_title": "sqlite",
+      "content_hash": "",
+      "last_sent": 1796968844.4361303,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
