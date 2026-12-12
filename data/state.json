@@ -4,14 +4,9 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": 1795814991.0452173,
-    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": 1795814991.0452576,
-    "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795814991.0452697,
     "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": 1795853568.3763242,
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": 1795853568.3763928,
     "https://huggingface.co/papers/2611.30025": 1795985038.746513,
-    "https://huggingface.co/papers/2611.27112": 1795814991.0452857,
-    "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": 1795814991.045299,
     "https://huggingface.co/blog/video-trainium3": 1795897376.2630157,
     "https://simonwillison.net/2026/Nov/27/datasette-mcp": 1795853568.3763406,
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": 1795938534.5571427,
@@ -139,18 +134,23 @@
     "https://simonwillison.net/2026/Dec/10/donate": 1796913656.7542684,
     "https://simonwillison.net/2026/Dec/10/claude-model-4": 1797003022.3783255,
     "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796968844.4360266,
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796968844.4360368,
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1797055204.3557777,
     "https://anthropic.com/news/risk-report-updates": 1796968844.4360476,
-    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1796968844.4360573,
-    "https://latent.space/p/lovable": 1796968844.4360757,
-    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1796968844.436093,
-    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1796968844.436105,
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1797055204.3557882,
+    "https://latent.space/p/lovable": 1797055204.3558078,
+    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1797055204.3558283,
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1797055204.355843,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
     "https://huggingface.co/blog/training-swarms-part-2": 1797003022.3782759,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797003022.3782964,
     "https://huggingface.co/blog/hf-s3ream": 1797003022.378304,
-    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797003022.378311
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797003022.378311,
+    "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
+    "https://openai.com/index/introducing-gpt-6-3-astra": 1797055204.3557656,
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797055204.3558612,
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797055204.3558736,
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -183,11 +183,11 @@
       "score": 0.0
     },
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "title": "datasette-graphql 3.2a0",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1796696594.6139786,
+      "last_sent": 1797055204.3558803,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -233,60 +233,6 @@
       "normalized_title": "esengine deepseek",
       "content_hash": "",
       "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "normalized_title": "introducing the llama cpp benchmark dashboard for amd ryzen and radeon",
-      "content_hash": "",
-      "last_sent": 1795814991.0451903,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing the llama cpp benchmark dashboard for amd ryzen and radeon": {
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "normalized_title": "introducing the llama cpp benchmark dashboard for amd ryzen and radeon",
-      "content_hash": "",
-      "last_sent": 1795814991.0451903,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": {
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
-      "title": "Quoting Jack Despain Zhou",
-      "normalized_title": "quoting jack despain zhou",
-      "content_hash": "",
-      "last_sent": 1795814991.045253,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:quoting jack despain zhou": {
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
-      "title": "Quoting Jack Despain Zhou",
-      "normalized_title": "quoting jack despain zhou",
-      "content_hash": "",
-      "last_sent": 1795814991.045253,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/26/hn-50651685": {
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "normalized_title": "the new york times warns photographers not to update photoshop over ai features",
-      "content_hash": "",
-      "last_sent": 1795814991.0452623,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the new york times warns photographers not to update photoshop over ai features": {
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "normalized_title": "the new york times warns photographers not to update photoshop over ai features",
-      "content_hash": "",
-      "last_sent": 1795814991.0452623,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -342,42 +288,6 @@
       "content_hash": "",
       "last_sent": 1795985038.746501,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.27112": {
-      "url": "https://huggingface.co/papers/2611.27112",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "normalized_title": "markdown is not a firewall four coding agents one rules file four boundaries",
-      "content_hash": "",
-      "last_sent": 1795814991.0452769,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:markdown is not a firewall four coding agents one rules file four boundaries": {
-      "url": "https://huggingface.co/papers/2611.27112",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "normalized_title": "markdown is not a firewall four coding agents one rules file four boundaries",
-      "content_hash": "",
-      "last_sent": 1795814991.0452769,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": {
-      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "normalized_title": "math proofs are landing faster than we can read them",
-      "content_hash": "",
-      "last_sent": 1795814991.045293,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:math proofs are landing faster than we can read them": {
-      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "normalized_title": "math proofs are landing faster than we can read them",
-      "content_hash": "",
-      "last_sent": 1795814991.045293,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/video-trainium3": {
@@ -2653,7 +2563,7 @@
       "title": "Reconstructing molecular structures with AI",
       "normalized_title": "reconstructing molecular structures with ai",
       "content_hash": "",
-      "last_sent": 1796968844.4360328,
+      "last_sent": 1797055204.3557708,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2662,7 +2572,7 @@
       "title": "Reconstructing molecular structures with AI",
       "normalized_title": "reconstructing molecular structures with ai",
       "content_hash": "",
-      "last_sent": 1796968844.4360328,
+      "last_sent": 1797055204.3557708,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2689,7 +2599,7 @@
       "title": "The Open Data Behind Nemotron Models",
       "normalized_title": "the open data behind nemotron models",
       "content_hash": "",
-      "last_sent": 1796968844.4360538,
+      "last_sent": 1797055204.3557835,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2698,7 +2608,7 @@
       "title": "The Open Data Behind Nemotron Models",
       "normalized_title": "the open data behind nemotron models",
       "content_hash": "",
-      "last_sent": 1796968844.4360538,
+      "last_sent": 1797055204.3557835,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2707,7 +2617,7 @@
       "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
       "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
       "content_hash": "",
-      "last_sent": 1796968844.436061,
+      "last_sent": 1797055204.3557932,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2716,7 +2626,7 @@
       "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
       "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
       "content_hash": "",
-      "last_sent": 1796968844.436061,
+      "last_sent": 1797055204.3557932,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2725,7 +2635,7 @@
       "title": "Freehand: What if the model managed it’s own context?",
       "normalized_title": "freehand what if the model managed it s own context",
       "content_hash": "",
-      "last_sent": 1796968844.4360857,
+      "last_sent": 1797055204.3558192,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2734,7 +2644,7 @@
       "title": "Freehand: What if the model managed it’s own context?",
       "normalized_title": "freehand what if the model managed it s own context",
       "content_hash": "",
-      "last_sent": 1796968844.4360857,
+      "last_sent": 1797055204.3558192,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2743,7 +2653,7 @@
       "title": "Accurate, robust transcription for real-world audio",
       "normalized_title": "accurate robust transcription for real",
       "content_hash": "",
-      "last_sent": 1796968844.4360998,
+      "last_sent": 1797055204.3558369,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2752,7 +2662,7 @@
       "title": "Accurate, robust transcription for real-world audio",
       "normalized_title": "accurate robust transcription for real",
       "content_hash": "",
-      "last_sent": 1796968844.4360998,
+      "last_sent": 1797055204.3558369,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2853,6 +2763,87 @@
       "content_hash": "",
       "last_sent": 1797003022.3783073,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/gpt-6-3-astra": {
+      "url": "https://devin.ai/blog/gpt-6-3-astra",
+      "title": "GPT-6.3 Astra is now available in Devin",
+      "normalized_title": "gpt",
+      "content_hash": "",
+      "last_sent": 1797055204.3557277,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:gpt": {
+      "url": "https://devin.ai/blog/gpt-6-3-astra",
+      "title": "GPT-6.3 Astra is now available in Devin",
+      "normalized_title": "gpt",
+      "content_hash": "",
+      "last_sent": 1797055204.3557277,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "normalized_title": "introducing gpt 6 3 astra",
+      "content_hash": "",
+      "last_sent": 1797055204.355755,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing gpt 6 3 astra": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "normalized_title": "introducing gpt 6 3 astra",
+      "content_hash": "",
+      "last_sent": 1797055204.355755,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "Easing power grid congestion",
+      "normalized_title": "easing power grid congestion",
+      "content_hash": "",
+      "last_sent": 1797055204.3558557,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:easing power grid congestion": {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "Easing power grid congestion",
+      "normalized_title": "easing power grid congestion",
+      "content_hash": "",
+      "last_sent": 1797055204.3558557,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
+      "content_hash": "",
+      "last_sent": 1797055204.355866,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:adding graphql support to datasette and assembling queries with datasette agent": {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
+      "content_hash": "",
+      "last_sent": 1797055204.355866,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql": {
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "title": "datasette-graphql 3.2a0",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1797055204.3558803,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
