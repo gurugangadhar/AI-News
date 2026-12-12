@@ -4,11 +4,8 @@
     "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
-    "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": 1795853568.3763242,
-    "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": 1795853568.3763928,
     "https://huggingface.co/papers/2611.30025": 1795985038.746513,
     "https://huggingface.co/blog/video-trainium3": 1795897376.2630157,
-    "https://simonwillison.net/2026/Nov/27/datasette-mcp": 1795853568.3763406,
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": 1795938534.5571427,
     "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": 1795938534.5571663,
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795985038.746495,
@@ -142,15 +139,19 @@
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1797055204.355843,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
-    "https://huggingface.co/blog/training-swarms-part-2": 1797003022.3782759,
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797003022.3782964,
-    "https://huggingface.co/blog/hf-s3ream": 1797003022.378304,
-    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797003022.378311,
+    "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797087595.0942392,
+    "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
     "https://openai.com/index/introducing-gpt-6-3-astra": 1797055204.3557656,
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797055204.3558612,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797055204.3558736,
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834,
+    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797087595.0942645,
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797087595.0942783,
+    "https://openai.com/index/investing-in-san-francisco-housing": 1797087595.0942912,
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797087595.0943043
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -236,42 +237,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": {
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "normalized_title": "how clay builds gtm agents jeff barg head of ai",
-      "content_hash": "",
-      "last_sent": 1795853568.3762934,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how clay builds gtm agents jeff barg head of ai": {
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "normalized_title": "how clay builds gtm agents jeff barg head of ai",
-      "content_hash": "",
-      "last_sent": 1795853568.3762934,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": {
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward",
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "normalized_title": "come for the games stay for the community with geforce now",
-      "content_hash": "",
-      "last_sent": 1795853568.3763866,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:come for the games stay for the community with geforce now": {
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward",
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "normalized_title": "come for the games stay for the community with geforce now",
-      "content_hash": "",
-      "last_sent": 1795853568.3763866,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/papers/2611.30025": {
       "url": "https://huggingface.co/papers/2611.30025",
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning (3 upvotes)",
@@ -306,15 +271,6 @@
       "content_hash": "",
       "last_sent": 1795897376.2630088,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/27/datasette-mcp": {
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "title": "datasette-mcp 0.4",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1795853568.3763347,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": {
@@ -2698,7 +2654,7 @@
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
       "content_hash": "",
-      "last_sent": 1797003022.378268,
+      "last_sent": 1797087595.0941947,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2707,7 +2663,7 @@
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
       "content_hash": "",
-      "last_sent": 1797003022.378268,
+      "last_sent": 1797087595.0941947,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2716,7 +2672,7 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797003022.3782928,
+      "last_sent": 1797087595.0942335,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2725,7 +2681,7 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797003022.3782928,
+      "last_sent": 1797087595.0942335,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2734,7 +2690,7 @@
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "normalized_title": "petabyte",
       "content_hash": "",
-      "last_sent": 1797003022.3783002,
+      "last_sent": 1797087595.0942435,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2743,7 +2699,7 @@
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "normalized_title": "petabyte",
       "content_hash": "",
-      "last_sent": 1797003022.3783002,
+      "last_sent": 1797087595.0942435,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2752,7 +2708,7 @@
       "title": "Unpatched critical vulnerabilities in orjson",
       "normalized_title": "unpatched critical vulnerabilities in orjson",
       "content_hash": "",
-      "last_sent": 1797003022.3783073,
+      "last_sent": 1797087595.0942523,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2761,7 +2717,7 @@
       "title": "Unpatched critical vulnerabilities in orjson",
       "normalized_title": "unpatched critical vulnerabilities in orjson",
       "content_hash": "",
-      "last_sent": 1797003022.3783073,
+      "last_sent": 1797087595.0942523,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2844,6 +2800,78 @@
       "content_hash": "",
       "last_sent": 1797055204.3558803,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "normalized_title": "10 years",
+      "content_hash": "",
+      "last_sent": 1797087595.0942612,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:10 years": {
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "normalized_title": "10 years",
+      "content_hash": "",
+      "last_sent": 1797087595.0942612,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
+      "content_hash": "",
+      "last_sent": 1797087595.0942678,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode": {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
+      "content_hash": "",
+      "last_sent": 1797087595.0942678,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "normalized_title": "investing in san francisco",
+      "content_hash": "",
+      "last_sent": 1797087595.0942874,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:investing in san francisco": {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "normalized_title": "investing in san francisco",
+      "content_hash": "",
+      "last_sent": 1797087595.0942874,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "normalized_title": "how us and chinese llms build on each other",
+      "content_hash": "",
+      "last_sent": 1797087595.0942996,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:how us and chinese llms build on each other": {
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "normalized_title": "how us and chinese llms build on each other",
+      "content_hash": "",
+      "last_sent": 1797087595.0942996,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
