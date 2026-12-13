@@ -1,11 +1,9 @@
 {
   "seenArticles": {
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
-    "https://github.com/HKUDS/Vibe-Trading": 1795897376.263004,
     "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
-    "https://github.com/codewhale-hq/Codewhale": 1796633016.7751513,
+    "https://github.com/codewhale-hq/Codewhale": 1797137048.468944,
     "https://huggingface.co/papers/2611.30025": 1795985038.746513,
-    "https://huggingface.co/blog/video-trainium3": 1795897376.2630157,
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": 1795938534.5571427,
     "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": 1795938534.5571663,
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795985038.746495,
@@ -144,14 +142,18 @@
     "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
-    "https://openai.com/index/introducing-gpt-6-3-astra": 1797055204.3557656,
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797055204.3558612,
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797055204.3558736,
+    "https://openai.com/index/introducing-gpt-6-3-astra": 1797137048.4689295,
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797137048.469005,
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797137048.468994,
     "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834,
     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797087595.0942645,
     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797087595.0942783,
     "https://openai.com/index/investing-in-san-francisco-housing": 1797087595.0942912,
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797087595.0943043
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797087595.0943043,
+    "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
+    "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797137048.4689825,
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797137048.4690223
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -162,15 +164,6 @@
       "normalized_title": "zhulinsen daily_stock_analysis",
       "content_hash": "",
       "last_sent": 1795985038.746546,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://github.com/HKUDS/Vibe-Trading": {
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "title": "HKUDS/Vibe-Trading (39,177 stars)",
-      "normalized_title": "hkuds vibe",
-      "content_hash": "",
-      "last_sent": 1795897376.263,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -203,10 +196,10 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,219 stars)",
-      "normalized_title": "codewhale hq codewhale",
+      "title": "Codewhale: Open-Source Rust Coding Agent Supporting MCP and OS Sandboxing",
+      "normalized_title": "codewhale open",
       "content_hash": "",
-      "last_sent": 1796633016.7751472,
+      "last_sent": 1797137048.4689372,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -217,15 +210,6 @@
       "content_hash": "",
       "last_sent": 1796633016.7751472,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:hkuds vibe": {
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "title": "HKUDS/Vibe-Trading (39,177 stars)",
-      "normalized_title": "hkuds vibe",
-      "content_hash": "",
-      "last_sent": 1795897376.263,
-      "digest_type": "evening",
       "score": 0.0
     },
     "title:esengine deepseek": {
@@ -252,24 +236,6 @@
       "normalized_title": "damped atomic wave integration neurons a universal primitive for continuous",
       "content_hash": "",
       "last_sent": 1795985038.746501,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/video-trainium3": {
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "normalized_title": "taking trainium3 to the track generating videos with ltx",
-      "content_hash": "",
-      "last_sent": 1795897376.2630088,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:taking trainium3 to the track generating videos with ltx": {
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "normalized_title": "taking trainium3 to the track generating videos with ltx",
-      "content_hash": "",
-      "last_sent": 1795897376.2630088,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2741,10 +2707,10 @@
     },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "normalized_title": "introducing gpt 6 3 astra",
+      "title": "OpenAI Releases GPT-6.3 Astra with Native Motion and Audio Perception",
+      "normalized_title": "openai releases gpt",
       "content_hash": "",
-      "last_sent": 1797055204.355755,
+      "last_sent": 1797137048.4689136,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2759,10 +2725,10 @@
     },
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
-      "normalized_title": "easing power grid congestion",
+      "title": "DeepMind Deploys CANOS Models for Real-Time Power Grid Optimization",
+      "normalized_title": "deepmind deploys canos models for real",
       "content_hash": "",
-      "last_sent": 1797055204.3558557,
+      "last_sent": 1797137048.4689994,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2777,10 +2743,10 @@
     },
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": {
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
+      "title": "Datasette Adds GraphQL Endpoint and Agent-Assisted Query Assembly",
+      "normalized_title": "datasette adds graphql endpoint and agent",
       "content_hash": "",
-      "last_sent": 1797055204.355866,
+      "last_sent": 1797137048.4689882,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2872,6 +2838,114 @@
       "content_hash": "",
       "last_sent": 1797087595.0942996,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:openai releases gpt": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "OpenAI Releases GPT-6.3 Astra with Native Motion and Audio Perception",
+      "normalized_title": "openai releases gpt",
+      "content_hash": "",
+      "last_sent": 1797137048.4689136,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:codewhale open": {
+      "url": "https://github.com/codewhale-hq/Codewhale",
+      "title": "Codewhale: Open-Source Rust Coding Agent Supporting MCP and OS Sandboxing",
+      "normalized_title": "codewhale open",
+      "content_hash": "",
+      "last_sent": 1797137048.4689372,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.08451": {
+      "url": "https://huggingface.co/papers/2612.08451",
+      "title": "EffiMem: Optimizing Long-Horizon Multimodal Agent Memory and KV Cache",
+      "normalized_title": "effimem optimizing long",
+      "content_hash": "",
+      "last_sent": 1797137048.4689498,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:effimem optimizing long": {
+      "url": "https://huggingface.co/papers/2612.08451",
+      "title": "EffiMem: Optimizing Long-Horizon Multimodal Agent Memory and KV Cache",
+      "normalized_title": "effimem optimizing long",
+      "content_hash": "",
+      "last_sent": 1797137048.4689498,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.14114": {
+      "url": "https://huggingface.co/papers/2612.14114",
+      "title": "Retention-Guided Self-Play Mitigates Principle Forgetting in Tool-Calling LLMs",
+      "normalized_title": "retention guided self play mitigates principle forgetting in tool",
+      "content_hash": "",
+      "last_sent": 1797137048.4689615,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:retention guided self play mitigates principle forgetting in tool": {
+      "url": "https://huggingface.co/papers/2612.14114",
+      "title": "Retention-Guided Self-Play Mitigates Principle Forgetting in Tool-Calling LLMs",
+      "normalized_title": "retention guided self play mitigates principle forgetting in tool",
+      "content_hash": "",
+      "last_sent": 1797137048.4689615,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "TRACE Act Proposes Regulatory Tracking on Open-Weight Foundation Model Downloads",
+      "normalized_title": "trace act proposes regulatory tracking on open",
+      "content_hash": "",
+      "last_sent": 1797137048.468977,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:trace act proposes regulatory tracking on open": {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "TRACE Act Proposes Regulatory Tracking on Open-Weight Foundation Model Downloads",
+      "normalized_title": "trace act proposes regulatory tracking on open",
+      "content_hash": "",
+      "last_sent": 1797137048.468977,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette adds graphql endpoint and agent": {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "title": "Datasette Adds GraphQL Endpoint and Agent-Assisted Query Assembly",
+      "normalized_title": "datasette adds graphql endpoint and agent",
+      "content_hash": "",
+      "last_sent": 1797137048.4689882,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:deepmind deploys canos models for real": {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "DeepMind Deploys CANOS Models for Real-Time Power Grid Optimization",
+      "normalized_title": "deepmind deploys canos models for real",
+      "content_hash": "",
+      "last_sent": 1797137048.4689994,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "title": "Decentralized AT Protocol Authentication Integrated into Datasette",
+      "normalized_title": "decentralized at protocol authentication integrated into datasette",
+      "content_hash": "",
+      "last_sent": 1797137048.4690154,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:decentralized at protocol authentication integrated into datasette": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "title": "Decentralized AT Protocol Authentication Integrated into Datasette",
+      "normalized_title": "decentralized at protocol authentication integrated into datasette",
+      "content_hash": "",
+      "last_sent": 1797137048.4690154,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
