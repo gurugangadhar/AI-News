@@ -1,14 +1,10 @@
 {
   "seenArticles": {
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
-    "https://github.com/esengine/DeepSeek-Reasonix": 1795938534.5571983,
     "https://github.com/codewhale-hq/Codewhale": 1797137048.468944,
     "https://huggingface.co/papers/2611.30025": 1795985038.746513,
-    "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": 1795938534.5571427,
-    "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": 1795938534.5571663,
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795985038.746495,
     "https://huggingface.co/papers/2611.33885": 1795985038.746538,
-    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": 1795938534.5571792,
     "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795985038.7465258,
     "https://huggingface.co/papers/2611.36545": 1796028505.257327,
     "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
@@ -143,17 +139,19 @@
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
     "https://openai.com/index/introducing-gpt-6-3-astra": 1797137048.4689295,
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797137048.469005,
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797137048.468994,
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797169374.3117309,
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797169374.3116746,
     "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834,
-    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797087595.0942645,
-    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797087595.0942783,
+    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797169374.311627,
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797169374.3117554,
     "https://openai.com/index/investing-in-san-francisco-housing": 1797087595.0942912,
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797087595.0943043,
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797169374.3117182,
     "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
     "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
-    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797137048.4689825,
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797137048.4690223
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797169374.3117785,
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797137048.4690223,
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797169374.3117058,
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797169374.3118033
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -185,15 +183,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://github.com/esengine/DeepSeek-Reasonix": {
-      "url": "https://github.com/esengine/DeepSeek-Reasonix",
-      "title": "esengine/DeepSeek-Reasonix (36,068 stars)",
-      "normalized_title": "esengine deepseek",
-      "content_hash": "",
-      "last_sent": 1795938534.5571938,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
       "title": "Codewhale: Open-Source Rust Coding Agent Supporting MCP and OS Sandboxing",
@@ -209,15 +198,6 @@
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
       "last_sent": 1796633016.7751472,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:esengine deepseek": {
-      "url": "https://github.com/esengine/DeepSeek-Reasonix",
-      "title": "esengine/DeepSeek-Reasonix (36,068 stars)",
-      "normalized_title": "esengine deepseek",
-      "content_hash": "",
-      "last_sent": 1795938534.5571938,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -237,42 +217,6 @@
       "content_hash": "",
       "last_sent": 1795985038.746501,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": {
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "normalized_title": "inside the exploding coding data market",
-      "content_hash": "",
-      "last_sent": 1795938534.5571227,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:inside the exploding coding data market": {
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "normalized_title": "inside the exploding coding data market",
-      "content_hash": "",
-      "last_sent": 1795938534.5571227,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": {
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "normalized_title": "inside the ai training data market gabe greenberg g2i",
-      "content_hash": "",
-      "last_sent": 1795938534.5571537,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:inside the ai training data market gabe greenberg g2i": {
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "normalized_title": "inside the ai training data market gabe greenberg g2i",
-      "content_hash": "",
-      "last_sent": 1795938534.5571537,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
@@ -309,15 +253,6 @@
       "content_hash": "",
       "last_sent": 1795985038.74653,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": {
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "title": "datasette-charts-pie 0.1a0",
-      "normalized_title": "datasette charts",
-      "content_hash": "",
-      "last_sent": 1795938534.557175,
-      "digest_type": "morning",
       "score": 0.0
     },
     "title:datasette charts": {
@@ -2697,12 +2632,12 @@
       "score": 0.0
     },
     "title:gpt": {
-      "url": "https://devin.ai/blog/gpt-6-3-astra",
-      "title": "GPT-6.3 Astra is now available in Devin",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "title": "GPT-6.3 Astra",
       "normalized_title": "gpt",
       "content_hash": "",
-      "last_sent": 1797055204.3557277,
-      "digest_type": "morning",
+      "last_sent": 1797169374.3116858,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
@@ -2725,11 +2660,11 @@
     },
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "DeepMind Deploys CANOS Models for Real-Time Power Grid Optimization",
-      "normalized_title": "deepmind deploys canos models for real",
+      "title": "Easing power grid congestion",
+      "normalized_title": "easing power grid congestion",
       "content_hash": "",
-      "last_sent": 1797137048.4689994,
-      "digest_type": "morning",
+      "last_sent": 1797169374.3117251,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:easing power grid congestion": {
@@ -2737,17 +2672,17 @@
       "title": "Easing power grid congestion",
       "normalized_title": "easing power grid congestion",
       "content_hash": "",
-      "last_sent": 1797055204.3558557,
-      "digest_type": "morning",
+      "last_sent": 1797169374.3117251,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": {
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Datasette Adds GraphQL Endpoint and Agent-Assisted Query Assembly",
-      "normalized_title": "datasette adds graphql endpoint and agent",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
       "content_hash": "",
-      "last_sent": 1797137048.4689882,
-      "digest_type": "morning",
+      "last_sent": 1797169374.311638,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:adding graphql support to datasette and assembling queries with datasette agent": {
@@ -2755,8 +2690,8 @@
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
       "content_hash": "",
-      "last_sent": 1797055204.355866,
-      "digest_type": "morning",
+      "last_sent": 1797169374.311638,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/11/datasette-graphql": {
@@ -2773,7 +2708,7 @@
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "normalized_title": "10 years",
       "content_hash": "",
-      "last_sent": 1797087595.0942612,
+      "last_sent": 1797169374.3115122,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2782,7 +2717,7 @@
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "normalized_title": "10 years",
       "content_hash": "",
-      "last_sent": 1797087595.0942612,
+      "last_sent": 1797169374.3115122,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2791,7 +2726,7 @@
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
       "content_hash": "",
-      "last_sent": 1797087595.0942678,
+      "last_sent": 1797169374.311738,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2800,7 +2735,7 @@
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
       "content_hash": "",
-      "last_sent": 1797087595.0942678,
+      "last_sent": 1797169374.311738,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2827,7 +2762,7 @@
       "title": "How US and Chinese LLMs Build on Each Other",
       "normalized_title": "how us and chinese llms build on each other",
       "content_hash": "",
-      "last_sent": 1797087595.0942996,
+      "last_sent": 1797169374.3117115,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2836,7 +2771,7 @@
       "title": "How US and Chinese LLMs Build on Each Other",
       "normalized_title": "how us and chinese llms build on each other",
       "content_hash": "",
-      "last_sent": 1797087595.0942996,
+      "last_sent": 1797169374.3117115,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2896,11 +2831,11 @@
     },
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": {
       "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "TRACE Act Proposes Regulatory Tracking on Open-Weight Foundation Model Downloads",
-      "normalized_title": "trace act proposes regulatory tracking on open",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "normalized_title": "trace act tracks open weights downloads",
       "content_hash": "",
-      "last_sent": 1797137048.468977,
-      "digest_type": "morning",
+      "last_sent": 1797169374.3117719,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:trace act proposes regulatory tracking on open": {
@@ -2946,6 +2881,42 @@
       "content_hash": "",
       "last_sent": 1797137048.4690154,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": {
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "normalized_title": "gpt",
+      "content_hash": "",
+      "last_sent": 1797169374.3116858,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:trace act tracks open weights downloads": {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "normalized_title": "trace act tracks open weights downloads",
+      "content_hash": "",
+      "last_sent": 1797169374.3117719,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
+      "content_hash": "",
+      "last_sent": 1797169374.311793,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:sign in with bluesky for datasette plus an introduction to datasette permissions": {
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
+      "content_hash": "",
+      "last_sent": 1797169374.311793,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
