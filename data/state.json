@@ -1,8 +1,6 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797220503.791938,
-    "https://huggingface.co/papers/2611.36545": 1796028505.257327,
-    "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
     "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796142157.9031389,
     "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796142157.9031737,
     "https://latent.space/p/canva": 1796093134.77081,
@@ -144,14 +142,17 @@
     "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
     "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797169374.3117785,
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797220503.792005,
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797259108.8129523,
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797169374.3117058,
-    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797169374.3118033,
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797259108.8129406,
     "https://huggingface.co/papers/2612.18627": 1797220503.7919521,
     "https://huggingface.co/papers/2612.18324": 1797220503.791963,
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797220503.7919714,
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797259108.8128994,
     "https://huggingface.co/papers/2612.18167": 1797220503.791983,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1797220503.791994
+    "https://github.com/ccch1mneyyy/dsh-Go": 1797220503.791994,
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
+    "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
+    "https://huggingface.co/papers/2612.18396": 1797259108.8129234
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -190,42 +191,6 @@
       "content_hash": "",
       "last_sent": 1796310641.627345,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.36545": {
-      "url": "https://huggingface.co/papers/2611.36545",
-      "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
-      "normalized_title": "kvae 3 0",
-      "content_hash": "",
-      "last_sent": 1796028505.2573075,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:kvae 3 0": {
-      "url": "https://huggingface.co/papers/2611.36545",
-      "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
-      "normalized_title": "kvae 3 0",
-      "content_hash": "",
-      "last_sent": 1796028505.2573075,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.35909": {
-      "url": "https://huggingface.co/papers/2611.35909",
-      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
-      "normalized_title": "entity3r an end to end entity",
-      "content_hash": "",
-      "last_sent": 1796028505.257349,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:entity3r an end to end entity": {
-      "url": "https://huggingface.co/papers/2611.35909",
-      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
-      "normalized_title": "entity3r an end to end entity",
-      "content_hash": "",
-      "last_sent": 1796028505.257349,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
@@ -2551,11 +2516,11 @@
       "score": 0.0
     },
     "title:gpt": {
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "normalized_title": "gpt",
       "content_hash": "",
-      "last_sent": 1797169374.3116858,
+      "last_sent": 1797259108.8128495,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2786,11 +2751,11 @@
     },
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "datasette-auth-atproto: Decentralized Zero-Config Authentication for Data Applications",
-      "normalized_title": "datasette auth atproto decentralized zero",
+      "title": "datasette-auth-atproto 0.1",
+      "normalized_title": "datasette auth",
       "content_hash": "",
-      "last_sent": 1797220503.7919984,
-      "digest_type": "morning",
+      "last_sent": 1797259108.8129478,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:decentralized at protocol authentication integrated into datasette": {
@@ -2825,7 +2790,7 @@
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
       "content_hash": "",
-      "last_sent": 1797169374.311793,
+      "last_sent": 1797259108.812933,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2834,7 +2799,7 @@
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
       "content_hash": "",
-      "last_sent": 1797169374.311793,
+      "last_sent": 1797259108.812933,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2885,11 +2850,11 @@
     },
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "title": "shot-scraper video: Declarative YAML Workflows for Visual Agent Evaluation",
-      "normalized_title": "shot scraper video",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "normalized_title": "shot scraper video to help agents make videos of their work",
       "content_hash": "",
-      "last_sent": 1797220503.7919672,
-      "digest_type": "morning",
+      "last_sent": 1797259108.8128915,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:shot scraper video": {
@@ -2944,6 +2909,69 @@
       "content_hash": "",
       "last_sent": 1797220503.7919984,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "normalized_title": "gpt",
+      "content_hash": "",
+      "last_sent": 1797259108.8128495,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.15773": {
+      "url": "https://huggingface.co/papers/2612.15773",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation (2 upvotes)",
+      "normalized_title": "decisionscore",
+      "content_hash": "",
+      "last_sent": 1797259108.8128815,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:decisionscore": {
+      "url": "https://huggingface.co/papers/2612.15773",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation (2 upvotes)",
+      "normalized_title": "decisionscore",
+      "content_hash": "",
+      "last_sent": 1797259108.8128815,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:shot scraper video to help agents make videos of their work": {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "normalized_title": "shot scraper video to help agents make videos of their work",
+      "content_hash": "",
+      "last_sent": 1797259108.8128915,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18396": {
+      "url": "https://huggingface.co/papers/2612.18396",
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration (3 upvotes)",
+      "normalized_title": "σ 0 learning humanoid dexterous whole",
+      "content_hash": "",
+      "last_sent": 1797259108.8129082,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:σ 0 learning humanoid dexterous whole": {
+      "url": "https://huggingface.co/papers/2612.18396",
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration (3 upvotes)",
+      "normalized_title": "σ 0 learning humanoid dexterous whole",
+      "content_hash": "",
+      "last_sent": 1797259108.8129082,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette auth": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "title": "datasette-auth-atproto 0.1",
+      "normalized_title": "datasette auth",
+      "content_hash": "",
+      "last_sent": 1797259108.8129478,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
