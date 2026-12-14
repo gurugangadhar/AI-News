@@ -1,11 +1,6 @@
 {
   "seenArticles": {
-    "https://github.com/ZhuLinsen/daily_stock_analysis": 1795985038.7465506,
-    "https://github.com/codewhale-hq/Codewhale": 1797137048.468944,
-    "https://huggingface.co/papers/2611.30025": 1795985038.746513,
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795985038.746495,
-    "https://huggingface.co/papers/2611.33885": 1795985038.746538,
-    "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795985038.7465258,
+    "https://github.com/codewhale-hq/Codewhale": 1797220503.791938,
     "https://huggingface.co/papers/2611.36545": 1796028505.257327,
     "https://huggingface.co/papers/2611.35909": 1796028505.2573552,
     "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796142157.9031389,
@@ -149,31 +144,18 @@
     "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
     "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797169374.3117785,
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797137048.4690223,
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797220503.792005,
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797169374.3117058,
-    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797169374.3118033
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797169374.3118033,
+    "https://huggingface.co/papers/2612.18627": 1797220503.7919521,
+    "https://huggingface.co/papers/2612.18324": 1797220503.791963,
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797220503.7919714,
+    "https://huggingface.co/papers/2612.18167": 1797220503.791983,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1797220503.791994
   },
   "seenTweets": {},
   "seenVideos": {},
   "sentStories": {
-    "https://github.com/ZhuLinsen/daily_stock_analysis": {
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (75,339 stars)",
-      "normalized_title": "zhulinsen daily_stock_analysis",
-      "content_hash": "",
-      "last_sent": 1795985038.746546,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:zhulinsen daily_stock_analysis": {
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (75,339 stars)",
-      "normalized_title": "zhulinsen daily_stock_analysis",
-      "content_hash": "",
-      "last_sent": 1795985038.746546,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "title:datasette": {
       "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
       "title": "datasette-graphql 3.2a0",
@@ -185,10 +167,10 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Open-Source Rust Coding Agent Supporting MCP and OS Sandboxing",
-      "normalized_title": "codewhale open",
+      "title": "Codewhale: Rust-Based Agentic Coding Runtime with Native MCP and Sandboxing",
+      "normalized_title": "codewhale rust",
       "content_hash": "",
-      "last_sent": 1797137048.4689372,
+      "last_sent": 1797220503.7919185,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -201,75 +183,12 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2611.30025": {
-      "url": "https://huggingface.co/papers/2611.30025",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning (3 upvotes)",
-      "normalized_title": "damped atomic wave integration neurons a universal primitive for continuous",
-      "content_hash": "",
-      "last_sent": 1795985038.746501,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:damped atomic wave integration neurons a universal primitive for continuous": {
-      "url": "https://huggingface.co/papers/2611.30025",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning (3 upvotes)",
-      "normalized_title": "damped atomic wave integration neurons a universal primitive for continuous",
-      "content_hash": "",
-      "last_sent": 1795985038.746501,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "normalized_title": "code",
-      "content_hash": "",
-      "last_sent": 1795985038.7464762,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:code": {
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "normalized_title": "code",
-      "content_hash": "",
-      "last_sent": 1795985038.7464762,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.33885": {
-      "url": "https://huggingface.co/papers/2611.33885",
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing (4 upvotes)",
-      "normalized_title": "layoutrecall preserving appearance in multi round 3d layout",
-      "content_hash": "",
-      "last_sent": 1795985038.74653,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:layoutrecall preserving appearance in multi round 3d layout": {
-      "url": "https://huggingface.co/papers/2611.33885",
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing (4 upvotes)",
-      "normalized_title": "layoutrecall preserving appearance in multi round 3d layout",
-      "content_hash": "",
-      "last_sent": 1795985038.74653,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "title:datasette charts": {
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
       "title": "Datasette Charts: Datasette Advent Day 2",
       "normalized_title": "datasette charts",
       "content_hash": "",
       "last_sent": 1796310641.627345,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/27/datasette-charts": {
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "title": "datasette-charts 0.4a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1795985038.7465227,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2867,10 +2786,10 @@
     },
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "Decentralized AT Protocol Authentication Integrated into Datasette",
-      "normalized_title": "decentralized at protocol authentication integrated into datasette",
+      "title": "datasette-auth-atproto: Decentralized Zero-Config Authentication for Data Applications",
+      "normalized_title": "datasette auth atproto decentralized zero",
       "content_hash": "",
-      "last_sent": 1797137048.4690154,
+      "last_sent": 1797220503.7919984,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2917,6 +2836,114 @@
       "content_hash": "",
       "last_sent": 1797169374.311793,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:codewhale rust": {
+      "url": "https://github.com/codewhale-hq/Codewhale",
+      "title": "Codewhale: Rust-Based Agentic Coding Runtime with Native MCP and Sandboxing",
+      "normalized_title": "codewhale rust",
+      "content_hash": "",
+      "last_sent": 1797220503.7919185,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18627": {
+      "url": "https://huggingface.co/papers/2612.18627",
+      "title": "Lento 1.0: Minimal-Complete Interfaces for Low-Latency Embodied Agent Control",
+      "normalized_title": "lento 1 0 minimal complete interfaces for low",
+      "content_hash": "",
+      "last_sent": 1797220503.7919452,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:lento 1 0 minimal complete interfaces for low": {
+      "url": "https://huggingface.co/papers/2612.18627",
+      "title": "Lento 1.0: Minimal-Complete Interfaces for Low-Latency Embodied Agent Control",
+      "normalized_title": "lento 1 0 minimal complete interfaces for low",
+      "content_hash": "",
+      "last_sent": 1797220503.7919452,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18324": {
+      "url": "https://huggingface.co/papers/2612.18324",
+      "title": "WaveRL: Cross-Tokenizer Speech Distillation for Audio LLMs via Waveform Rewards",
+      "normalized_title": "waverl cross",
+      "content_hash": "",
+      "last_sent": 1797220503.7919586,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:waverl cross": {
+      "url": "https://huggingface.co/papers/2612.18324",
+      "title": "WaveRL: Cross-Tokenizer Speech Distillation for Audio LLMs via Waveform Rewards",
+      "normalized_title": "waverl cross",
+      "content_hash": "",
+      "last_sent": 1797220503.7919586,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "title": "shot-scraper video: Declarative YAML Workflows for Visual Agent Evaluation",
+      "normalized_title": "shot scraper video",
+      "content_hash": "",
+      "last_sent": 1797220503.7919672,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:shot scraper video": {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "title": "shot-scraper video: Declarative YAML Workflows for Visual Agent Evaluation",
+      "normalized_title": "shot scraper video",
+      "content_hash": "",
+      "last_sent": 1797220503.7919672,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18167": {
+      "url": "https://huggingface.co/papers/2612.18167",
+      "title": "MolParser-2-Evolving: Autonomous Domain Data Synthesis via Self-Evolving OCSR",
+      "normalized_title": "molparser 2 evolving autonomous domain data synthesis via self",
+      "content_hash": "",
+      "last_sent": 1797220503.7919757,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:molparser 2 evolving autonomous domain data synthesis via self": {
+      "url": "https://huggingface.co/papers/2612.18167",
+      "title": "MolParser-2-Evolving: Autonomous Domain Data Synthesis via Self-Evolving OCSR",
+      "normalized_title": "molparser 2 evolving autonomous domain data synthesis via self",
+      "content_hash": "",
+      "last_sent": 1797220503.7919757,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://github.com/ccch1mneyyy/dsh-Go": {
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "title": "dsh-Go: Lightweight Cross-Device Agent Runtime for Mobile and Desktop",
+      "normalized_title": "dsh go lightweight cross",
+      "content_hash": "",
+      "last_sent": 1797220503.7919896,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:dsh go lightweight cross": {
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "title": "dsh-Go: Lightweight Cross-Device Agent Runtime for Mobile and Desktop",
+      "normalized_title": "dsh go lightweight cross",
+      "content_hash": "",
+      "last_sent": 1797220503.7919896,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette auth atproto decentralized zero": {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "title": "datasette-auth-atproto: Decentralized Zero-Config Authentication for Data Applications",
+      "normalized_title": "datasette auth atproto decentralized zero",
+      "content_hash": "",
+      "last_sent": 1797220503.7919984,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
