@@ -3,15 +3,9 @@
     "https://github.com/codewhale-hq/Codewhale": 1797220503.791938,
     "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796142157.9031389,
     "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796142157.9031737,
-    "https://latent.space/p/canva": 1796093134.77081,
     "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": 1796209259.620774,
-    "https://huggingface.co/blog/allenai/olmicro": 1796093134.7708485,
     "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": 1796209259.6207929,
-    "https://openai.com/business/customer-stories/netomi-2026": 1796093134.7708774,
-    "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": 1796093134.770906,
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": 1796209259.620824,
-    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": 1796093134.7709644,
-    "https://simonwillison.net/2026/Nov/30/week-progress": 1796093134.7709816,
     "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": 1796209259.6207838,
     "https://huggingface.co/blog/allenai/dr-tulu2": 1796209259.6208608,
     "https://openai.com/index/people-must-remain-in-control-of-the-future": 1796142157.903109,
@@ -147,12 +141,21 @@
     "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797259108.8129406,
     "https://huggingface.co/papers/2612.18627": 1797220503.7919521,
     "https://huggingface.co/papers/2612.18324": 1797220503.791963,
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797259108.8128994,
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
     "https://huggingface.co/papers/2612.18167": 1797220503.791983,
     "https://github.com/ccch1mneyyy/dsh-Go": 1797220503.791994,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
     "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
-    "https://huggingface.co/papers/2612.18396": 1797259108.8129234
+    "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
+    "https://devin.ai/blog/outcomes-and-budgets": 1797329611.5778408,
+    "https://huggingface.co/blog/ibm-research/programmatic-inference": 1797329611.5778558,
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797329611.5778651,
+    "https://openai.com/index/preserving-human-understanding": 1797329611.5778732,
+    "https://openai.com/index/meet-skydive": 1797329611.5778797,
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797329611.5778918,
+    "https://simonwillison.net/2026/Dec/14/refactoring-tables": 1797329611.5779016,
+    "https://simonwillison.net/2026/Dec/14/sarah-drasner": 1797329611.5779147,
+    "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -221,30 +224,12 @@
       "score": 0.0
     },
     "title:sqlite": {
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
-      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "title": "sqlite-utils 4.4",
       "normalized_title": "sqlite",
       "content_hash": "",
-      "last_sent": 1796968844.4361303,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/canva": {
-      "url": "https://latent.space/p/canva",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "normalized_title": "how canva competes in the ai era models evals mcp",
-      "content_hash": "",
-      "last_sent": 1796093134.770785,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how canva competes in the ai era models evals mcp": {
-      "url": "https://latent.space/p/canva",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "normalized_title": "how canva competes in the ai era models evals mcp",
-      "content_hash": "",
-      "last_sent": 1796093134.770785,
-      "digest_type": "morning",
+      "last_sent": 1797329611.5779297,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
@@ -265,24 +250,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/allenai/olmicro": {
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "normalized_title": "introducing olmicro small efficient hybrid models built in the open",
-      "content_hash": "",
-      "last_sent": 1796093134.7708383,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing olmicro small efficient hybrid models built in the open": {
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "normalized_title": "introducing olmicro small efficient hybrid models built in the open",
-      "content_hash": "",
-      "last_sent": 1796093134.7708383,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
       "title": "Bringing climate risk into focus with GenFocal",
@@ -301,42 +268,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://openai.com/business/customer-stories/netomi-2026": {
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "normalized_title": "netomi unlocks the agentic web for the enterprise",
-      "content_hash": "",
-      "last_sent": 1796093134.7708704,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:netomi unlocks the agentic web for the enterprise": {
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "normalized_title": "netomi unlocks the agentic web for the enterprise",
-      "content_hash": "",
-      "last_sent": 1796093134.7708704,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": {
-      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "normalized_title": "your brain is not ram your personality is in the wetware viren jain google research",
-      "content_hash": "",
-      "last_sent": 1796093134.7708843,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:your brain is not ram your personality is in the wetware viren jain google research": {
-      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "normalized_title": "your brain is not ram your personality is in the wetware viren jain google research",
-      "content_hash": "",
-      "last_sent": 1796093134.7708843,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": {
       "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
       "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
@@ -353,42 +284,6 @@
       "content_hash": "",
       "last_sent": 1796209259.6208165,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "normalized_title": "granite docling v2 compact vision language models for end to",
-      "content_hash": "",
-      "last_sent": 1796093134.7709515,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:granite docling v2 compact vision language models for end to": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "normalized_title": "granite docling v2 compact vision language models for end to",
-      "content_hash": "",
-      "last_sent": 1796093134.7709515,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/30/week-progress": {
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
-      "title": "Week Progress",
-      "normalized_title": "week progress",
-      "content_hash": "",
-      "last_sent": 1796093134.770976,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:week progress": {
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
-      "title": "Week Progress",
-      "normalized_title": "week progress",
-      "content_hash": "",
-      "last_sent": 1796093134.770976,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
@@ -2853,7 +2748,7 @@
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "normalized_title": "shot scraper video to help agents make videos of their work",
       "content_hash": "",
-      "last_sent": 1797259108.8128915,
+      "last_sent": 1797329611.5779173,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2943,7 +2838,7 @@
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "normalized_title": "shot scraper video to help agents make videos of their work",
       "content_hash": "",
-      "last_sent": 1797259108.8128915,
+      "last_sent": 1797329611.5779173,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2971,6 +2866,159 @@
       "normalized_title": "datasette auth",
       "content_hash": "",
       "last_sent": 1797259108.8129478,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/outcomes-and-budgets": {
+      "url": "https://devin.ai/blog/outcomes-and-budgets",
+      "title": "Outcomes and Budgets",
+      "normalized_title": "outcomes and budgets",
+      "content_hash": "",
+      "last_sent": 1797329611.5778224,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:outcomes and budgets": {
+      "url": "https://devin.ai/blog/outcomes-and-budgets",
+      "title": "Outcomes and Budgets",
+      "normalized_title": "outcomes and budgets",
+      "content_hash": "",
+      "last_sent": 1797329611.5778224,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "normalized_title": "programmatic inference compiling requests into self",
+      "content_hash": "",
+      "last_sent": 1797329611.5778484,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:programmatic inference compiling requests into self": {
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "normalized_title": "programmatic inference compiling requests into self",
+      "content_hash": "",
+      "last_sent": 1797329611.5778484,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "normalized_title": "what should companies invest in when ai models keep getting better",
+      "content_hash": "",
+      "last_sent": 1797329611.5778608,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:what should companies invest in when ai models keep getting better": {
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "normalized_title": "what should companies invest in when ai models keep getting better",
+      "content_hash": "",
+      "last_sent": 1797329611.5778608,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/preserving-human-understanding": {
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "normalized_title": "preserving human understanding in the age of superintelligence",
+      "content_hash": "",
+      "last_sent": 1797329611.5778697,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:preserving human understanding in the age of superintelligence": {
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "normalized_title": "preserving human understanding in the age of superintelligence",
+      "content_hash": "",
+      "last_sent": 1797329611.5778697,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/meet-skydive": {
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "normalized_title": "meet skydive",
+      "content_hash": "",
+      "last_sent": 1797329611.5778775,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:meet skydive": {
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "normalized_title": "meet skydive",
+      "content_hash": "",
+      "last_sent": 1797329611.5778775,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "normalized_title": "openai s skydive makes for 10x",
+      "content_hash": "",
+      "last_sent": 1797329611.577882,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:openai s skydive makes for 10x": {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "normalized_title": "openai s skydive makes for 10x",
+      "content_hash": "",
+      "last_sent": 1797329611.577882,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/14/refactoring-tables": {
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "normalized_title": "refactoring tables in datasette with extract columns",
+      "content_hash": "",
+      "last_sent": 1797329611.5778964,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:refactoring tables in datasette with extract columns": {
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "normalized_title": "refactoring tables in datasette with extract columns",
+      "content_hash": "",
+      "last_sent": 1797329611.5778964,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "title": "Quoting Sarah Drasner",
+      "normalized_title": "quoting sarah drasner",
+      "content_hash": "",
+      "last_sent": 1797329611.5779116,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting sarah drasner": {
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "title": "Quoting Sarah Drasner",
+      "normalized_title": "quoting sarah drasner",
+      "content_hash": "",
+      "last_sent": 1797329611.5779116,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/14/sqlite-utils": {
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "title": "sqlite-utils 4.4",
+      "normalized_title": "sqlite",
+      "content_hash": "",
+      "last_sent": 1797329611.5779297,
       "digest_type": "evening",
       "score": 0.0
     }
