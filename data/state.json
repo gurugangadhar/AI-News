@@ -1,16 +1,11 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797220503.791938,
-    "https://simonwillison.net/2026/Nov/29/lennys-podcast": 1796142157.9031389,
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796142157.9031737,
     "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": 1796209259.620774,
     "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": 1796209259.6207929,
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": 1796209259.620824,
     "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": 1796209259.6207838,
     "https://huggingface.co/blog/allenai/dr-tulu2": 1796209259.6208608,
-    "https://openai.com/index/people-must-remain-in-control-of-the-future": 1796142157.903109,
-    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": 1796142157.9031527,
-    "https://simonwillison.net/2026/Dec/1/josh-dunsterville": 1796142157.9031603,
     "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga": 1796310641.6271544,
     "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero": 1796209259.6208093,
     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": 1796310641.627248,
@@ -155,7 +150,15 @@
     "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797329611.5778918,
     "https://simonwillison.net/2026/Dec/14/refactoring-tables": 1797329611.5779016,
     "https://simonwillison.net/2026/Dec/14/sarah-drasner": 1797329611.5779147,
-    "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321
+    "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321,
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": 1797363927.3493474,
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797363927.349366,
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": 1797363927.3493814,
+    "https://huggingface.co/papers/2612.18291": 1797363927.349395,
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797363927.3494086,
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797363927.349423,
+    "https://simonwillison.net/2026/Dec/15/hn-50906511": 1797363927.349434,
+    "https://openai.com/index/dynamic-weird-machine-programming": 1797363927.3494716
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -193,33 +196,6 @@
       "normalized_title": "datasette charts",
       "content_hash": "",
       "last_sent": 1796310641.627345,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "normalized_title": "lenny s podcast coding is solved now what do we do",
-      "content_hash": "",
-      "last_sent": 1796142157.903125,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:lenny s podcast coding is solved now what do we do": {
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "normalized_title": "lenny s podcast coding is solved now what do we do",
-      "content_hash": "",
-      "last_sent": 1796142157.903125,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils": {
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
-      "title": "sqlite-utils 4.2.2",
-      "normalized_title": "sqlite",
-      "content_hash": "",
-      "last_sent": 1796142157.9031694,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -319,60 +295,6 @@
       "normalized_title": "introducing dr tulu 2",
       "content_hash": "",
       "last_sent": 1796209259.6208572,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "normalized_title": "people must remain in control of the future",
-      "content_hash": "",
-      "last_sent": 1796142157.903105,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:people must remain in control of the future": {
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "normalized_title": "people must remain in control of the future",
-      "content_hash": "",
-      "last_sent": 1796142157.903105,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "normalized_title": "nvidia advances wireless networks as platforms for physical ai",
-      "content_hash": "",
-      "last_sent": 1796142157.9031477,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:nvidia advances wireless networks as platforms for physical ai": {
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "normalized_title": "nvidia advances wireless networks as platforms for physical ai",
-      "content_hash": "",
-      "last_sent": 1796142157.9031477,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/1/josh-dunsterville": {
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
-      "title": "Quoting Josh Dunsterville",
-      "normalized_title": "quoting josh dunsterville",
-      "content_hash": "",
-      "last_sent": 1796142157.9031575,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting josh dunsterville": {
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
-      "title": "Quoting Josh Dunsterville",
-      "normalized_title": "quoting josh dunsterville",
-      "content_hash": "",
-      "last_sent": 1796142157.9031575,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3019,6 +2941,150 @@
       "normalized_title": "sqlite",
       "content_hash": "",
       "last_sent": 1797329611.5779297,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": {
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "normalized_title": "how github copilot fusion can save energy on coding agent tasks",
+      "content_hash": "",
+      "last_sent": 1797363927.349326,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:how github copilot fusion can save energy on coding agent tasks": {
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "normalized_title": "how github copilot fusion can save energy on coding agent tasks",
+      "content_hash": "",
+      "last_sent": 1797363927.349326,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "normalized_title": "nvidia kumo labs tabular language prediction model brings tabular in",
+      "content_hash": "",
+      "last_sent": 1797363927.3493557,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:nvidia kumo labs tabular language prediction model brings tabular in": {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "normalized_title": "nvidia kumo labs tabular language prediction model brings tabular in",
+      "content_hash": "",
+      "last_sent": 1797363927.3493557,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "normalized_title": "how gemini 4 is helping scientists accelerate their research",
+      "content_hash": "",
+      "last_sent": 1797363927.3493752,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:how gemini 4 is helping scientists accelerate their research": {
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "normalized_title": "how gemini 4 is helping scientists accelerate their research",
+      "content_hash": "",
+      "last_sent": 1797363927.3493752,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18291": {
+      "url": "https://huggingface.co/papers/2612.18291",
+      "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "normalized_title": "stochastic rounding enables end to end low",
+      "content_hash": "",
+      "last_sent": 1797363927.349388,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:stochastic rounding enables end to end low": {
+      "url": "https://huggingface.co/papers/2612.18291",
+      "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "normalized_title": "stochastic rounding enables end to end low",
+      "content_hash": "",
+      "last_sent": 1797363927.349388,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "normalized_title": "lyria 4 evolving music generation into co",
+      "content_hash": "",
+      "last_sent": 1797363927.3494017,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:lyria 4 evolving music generation into co": {
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "normalized_title": "lyria 4 evolving music generation into co",
+      "content_hash": "",
+      "last_sent": 1797363927.3494017,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "normalized_title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "content_hash": "",
+      "last_sent": 1797363927.3494146,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:ash drives a real robot arm from an 8 gb jetson with skills learned in simulation": {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "normalized_title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
+      "content_hash": "",
+      "last_sent": 1797363927.3494146,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/15/hn-50906511": {
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "title": "Ask HN: How do I stop getting dumber",
+      "normalized_title": "ask hn",
+      "content_hash": "",
+      "last_sent": 1797363927.34943,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:ask hn": {
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "title": "Ask HN: How do I stop getting dumber",
+      "normalized_title": "ask hn",
+      "content_hash": "",
+      "last_sent": 1797363927.34943,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "normalized_title": "dynamic weird machine programming",
+      "content_hash": "",
+      "last_sent": 1797363927.3494654,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:dynamic weird machine programming": {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "normalized_title": "dynamic weird machine programming",
+      "content_hash": "",
+      "last_sent": 1797363927.3494654,
       "digest_type": "evening",
       "score": 0.0
     }
