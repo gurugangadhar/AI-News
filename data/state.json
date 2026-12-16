@@ -144,10 +144,10 @@
     "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
     "https://devin.ai/blog/outcomes-and-budgets": 1797329611.5778408,
     "https://huggingface.co/blog/ibm-research/programmatic-inference": 1797329611.5778558,
-    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797329611.5778651,
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797401022.6092832,
     "https://openai.com/index/preserving-human-understanding": 1797329611.5778732,
     "https://openai.com/index/meet-skydive": 1797329611.5778797,
-    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797329611.5778918,
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797401022.6093113,
     "https://simonwillison.net/2026/Dec/14/refactoring-tables": 1797329611.5779016,
     "https://simonwillison.net/2026/Dec/14/sarah-drasner": 1797329611.5779147,
     "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321,
@@ -158,7 +158,15 @@
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797363927.3494086,
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797363927.349423,
     "https://simonwillison.net/2026/Dec/15/hn-50906511": 1797363927.349434,
-    "https://openai.com/index/dynamic-weird-machine-programming": 1797363927.3494716
+    "https://openai.com/index/dynamic-weird-machine-programming": 1797363927.3494716,
+    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797401022.609243,
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": 1797401022.6092527,
+    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": 1797401022.6092627,
+    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": 1797401022.6092734,
+    "https://latent.space/p/harbor": 1797401022.6092997,
+    "https://anthropic.com/news/policy-principles-embedded-evaluators": 1797401022.6093276,
+    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": 1797401022.6093385,
+    "https://simonwillison.net/2026/Dec/16/datasette": 1797401022.6093476
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -2333,12 +2341,12 @@
       "score": 0.0
     },
     "title:gpt": {
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "normalized_title": "gpt",
       "content_hash": "",
-      "last_sent": 1797259108.8128495,
-      "digest_type": "evening",
+      "last_sent": 1797401022.6092227,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
@@ -2832,8 +2840,8 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "normalized_title": "what should companies invest in when ai models keep getting better",
       "content_hash": "",
-      "last_sent": 1797329611.5778608,
-      "digest_type": "evening",
+      "last_sent": 1797401022.6092782,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:what should companies invest in when ai models keep getting better": {
@@ -2841,8 +2849,8 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "normalized_title": "what should companies invest in when ai models keep getting better",
       "content_hash": "",
-      "last_sent": 1797329611.5778608,
-      "digest_type": "evening",
+      "last_sent": 1797401022.6092782,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://openai.com/index/preserving-human-understanding": {
@@ -2886,8 +2894,8 @@
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
       "normalized_title": "openai s skydive makes for 10x",
       "content_hash": "",
-      "last_sent": 1797329611.577882,
-      "digest_type": "evening",
+      "last_sent": 1797401022.6093054,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:openai s skydive makes for 10x": {
@@ -2895,8 +2903,8 @@
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
       "normalized_title": "openai s skydive makes for 10x",
       "content_hash": "",
-      "last_sent": 1797329611.577882,
-      "digest_type": "evening",
+      "last_sent": 1797401022.6093054,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/14/refactoring-tables": {
@@ -3086,6 +3094,141 @@
       "content_hash": "",
       "last_sent": 1797363927.3494654,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "normalized_title": "gpt",
+      "content_hash": "",
+      "last_sent": 1797401022.6092227,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "normalized_title": "gemini decision 2",
+      "content_hash": "",
+      "last_sent": 1797401022.6092494,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:gemini decision 2": {
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "normalized_title": "gemini decision 2",
+      "content_hash": "",
+      "last_sent": 1797401022.6092494,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "normalized_title": "using fly sprites as a sandboxed code execution environment for datasette agent",
+      "content_hash": "",
+      "last_sent": 1797401022.6092567,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:using fly sprites as a sandboxed code execution environment for datasette agent": {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "normalized_title": "using fly sprites as a sandboxed code execution environment for datasette agent",
+      "content_hash": "",
+      "last_sent": 1797401022.6092567,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": {
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
+      "content_hash": "",
+      "last_sent": 1797401022.6092677,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:google research 2026 asking bold questions accelerating breakthroughs": {
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
+      "content_hash": "",
+      "last_sent": 1797401022.6092677,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/harbor": {
+      "url": "https://latent.space/p/harbor",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
+      "content_hash": "",
+      "last_sent": 1797401022.6092892,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how harbor became the standard for ai agent evals alex shaw manifest": {
+      "url": "https://latent.space/p/harbor",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
+      "content_hash": "",
+      "last_sent": 1797401022.6092892,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/policy-principles-embedded-evaluators": {
+      "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "normalized_title": "policy principles for embedding independent evaluators in frontier ai companies",
+      "content_hash": "",
+      "last_sent": 1797401022.6093218,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:policy principles for embedding independent evaluators in frontier ai companies": {
+      "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "normalized_title": "policy principles for embedding independent evaluators in frontier ai companies",
+      "content_hash": "",
+      "last_sent": 1797401022.6093218,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "normalized_title": "disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine",
+      "content_hash": "",
+      "last_sent": 1797401022.6093323,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine": {
+      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "normalized_title": "disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine",
+      "content_hash": "",
+      "last_sent": 1797401022.6093323,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/16/datasette": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "title": "datasette 1.0a49",
+      "normalized_title": "datasette 1 0a49",
+      "content_hash": "",
+      "last_sent": 1797401022.6093445,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette 1 0a49": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "title": "datasette 1.0a49",
+      "normalized_title": "datasette 1 0a49",
+      "content_hash": "",
+      "last_sent": 1797401022.6093445,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
