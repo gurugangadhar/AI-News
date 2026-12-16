@@ -143,14 +143,14 @@
     "https://simonwillison.net/2026/Dec/14/refactoring-tables": 1797329611.5779016,
     "https://simonwillison.net/2026/Dec/14/sarah-drasner": 1797329611.5779147,
     "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321,
-    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": 1797363927.3493474,
-    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797363927.349366,
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": 1797455860.2388177,
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797455860.2388337,
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": 1797363927.3493814,
     "https://huggingface.co/papers/2612.18291": 1797363927.349395,
-    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797363927.3494086,
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797455860.2388842,
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797363927.349423,
     "https://simonwillison.net/2026/Dec/15/hn-50906511": 1797363927.349434,
-    "https://openai.com/index/dynamic-weird-machine-programming": 1797363927.3494716,
+    "https://openai.com/index/dynamic-weird-machine-programming": 1797455860.238913,
     "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797401022.609243,
     "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": 1797401022.6092527,
     "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": 1797401022.6092627,
@@ -164,7 +164,11 @@
     "https://huggingface.co/papers/2612.20089": 1797421880.9303095,
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797421880.9303257,
     "https://huggingface.co/blog/ibm-research/rad-tfm": 1797421880.9303327,
-    "https://openai.com/index/the-judgement-bubble": 1797421880.9303372
+    "https://openai.com/index/the-judgement-bubble": 1797421880.9303372,
+    "https://huggingface.co/blog/tokenizers-v1-release": 1797455860.238801,
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797455860.2388506,
+    "https://huggingface.co/papers/2612.25016": 1797455860.2388647,
+    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": 1797455860.2388954
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -1079,11 +1083,11 @@
       "score": 0.0
     },
     "title:datasette agent": {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "title": "datasette-agent-sandbox 0.1a0",
       "normalized_title": "datasette agent",
       "content_hash": "",
-      "last_sent": 1796633016.7751389,
+      "last_sent": 1797455860.2388914,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2811,8 +2815,8 @@
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "normalized_title": "how github copilot fusion can save energy on coding agent tasks",
       "content_hash": "",
-      "last_sent": 1797363927.349326,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388089,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:how github copilot fusion can save energy on coding agent tasks": {
@@ -2820,8 +2824,8 @@
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "normalized_title": "how github copilot fusion can save energy on coding agent tasks",
       "content_hash": "",
-      "last_sent": 1797363927.349326,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388089,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
@@ -2829,8 +2833,8 @@
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "normalized_title": "nvidia kumo labs tabular language prediction model brings tabular in",
       "content_hash": "",
-      "last_sent": 1797363927.3493557,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388253,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:nvidia kumo labs tabular language prediction model brings tabular in": {
@@ -2838,8 +2842,8 @@
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "normalized_title": "nvidia kumo labs tabular language prediction model brings tabular in",
       "content_hash": "",
-      "last_sent": 1797363927.3493557,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388253,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
@@ -2883,8 +2887,8 @@
       "title": "Lyria 4: Evolving music generation into co-production",
       "normalized_title": "lyria 4 evolving music generation into co",
       "content_hash": "",
-      "last_sent": 1797363927.3494017,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388775,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:lyria 4 evolving music generation into co": {
@@ -2892,8 +2896,8 @@
       "title": "Lyria 4: Evolving music generation into co-production",
       "normalized_title": "lyria 4 evolving music generation into co",
       "content_hash": "",
-      "last_sent": 1797363927.3494017,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2388775,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
@@ -2937,8 +2941,8 @@
       "title": "Dynamic Weird Machine Programming",
       "normalized_title": "dynamic weird machine programming",
       "content_hash": "",
-      "last_sent": 1797363927.3494654,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2389073,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:dynamic weird machine programming": {
@@ -2946,8 +2950,8 @@
       "title": "Dynamic Weird Machine Programming",
       "normalized_title": "dynamic weird machine programming",
       "content_hash": "",
-      "last_sent": 1797363927.3494654,
-      "digest_type": "evening",
+      "last_sent": 1797455860.2389073,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
@@ -3191,6 +3195,69 @@
       "content_hash": "",
       "last_sent": 1797421880.9303355,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/tokenizers-v1-release": {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "normalized_title": "tokenizers v1 0 0",
+      "content_hash": "",
+      "last_sent": 1797455860.2387767,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:tokenizers v1 0 0": {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "normalized_title": "tokenizers v1 0 0",
+      "content_hash": "",
+      "last_sent": 1797455860.2387767,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
+      "content_hash": "",
+      "last_sent": 1797455860.2388422,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1": {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
+      "content_hash": "",
+      "last_sent": 1797455860.2388422,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.25016": {
+      "url": "https://huggingface.co/papers/2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "normalized_title": "idedit identity preserving post",
+      "content_hash": "",
+      "last_sent": 1797455860.2388582,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:idedit identity preserving post": {
+      "url": "https://huggingface.co/papers/2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "normalized_title": "idedit identity preserving post",
+      "content_hash": "",
+      "last_sent": 1797455860.2388582,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "normalized_title": "datasette agent",
+      "content_hash": "",
+      "last_sent": 1797455860.2388914,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
