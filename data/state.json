@@ -1,17 +1,9 @@
 {
   "seenArticles": {
-    "https://github.com/codewhale-hq/Codewhale": 1797220503.791938,
-    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": 1796209259.620774,
-    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": 1796209259.6207929,
-    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": 1796209259.620824,
-    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": 1796209259.6207838,
-    "https://huggingface.co/blog/allenai/dr-tulu2": 1796209259.6208608,
+    "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
     "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga": 1796310641.6271544,
-    "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero": 1796209259.6208093,
     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": 1796310641.627248,
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": 1796310641.6271996,
-    "https://simonwillison.net/2026/Dec/1/ty": 1796209259.6208675,
-    "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": 1796209259.620873,
     "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796310641.6273282,
     "https://huggingface.co/blog/allenai/molmoweb2": 1796248133.8647652,
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796347124.784325,
@@ -166,7 +158,13 @@
     "https://latent.space/p/harbor": 1797401022.6092997,
     "https://anthropic.com/news/policy-principles-embedded-evaluators": 1797401022.6093276,
     "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": 1797401022.6093385,
-    "https://simonwillison.net/2026/Dec/16/datasette": 1797401022.6093476
+    "https://simonwillison.net/2026/Dec/16/datasette": 1797401022.6093476,
+    "https://huggingface.co/papers/2612.18018": 1797421880.9302852,
+    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": 1797421880.9302998,
+    "https://huggingface.co/papers/2612.20089": 1797421880.9303095,
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797421880.9303257,
+    "https://huggingface.co/blog/ibm-research/rad-tfm": 1797421880.9303327,
+    "https://openai.com/index/the-judgement-bubble": 1797421880.9303372
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -182,20 +180,20 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Rust-Based Agentic Coding Runtime with Native MCP and Sandboxing",
-      "normalized_title": "codewhale rust",
+      "title": "codewhale-hq/Codewhale (41,272 stars)",
+      "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1797220503.7919185,
-      "digest_type": "morning",
+      "last_sent": 1797421880.930315,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:codewhale hq codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,219 stars)",
+      "title": "codewhale-hq/Codewhale (41,272 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1796633016.7751472,
-      "digest_type": "morning",
+      "last_sent": 1797421880.930315,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:datasette charts": {
@@ -216,96 +214,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "normalized_title": "state of open source on hugging face",
-      "content_hash": "",
-      "last_sent": 1796209259.6207688,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:state of open source on hugging face": {
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "normalized_title": "state of open source on hugging face",
-      "content_hash": "",
-      "last_sent": 1796209259.6207688,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal": {
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "normalized_title": "bringing climate risk into focus with genfocal",
-      "content_hash": "",
-      "last_sent": 1796209259.6207886,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:bringing climate risk into focus with genfocal": {
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "normalized_title": "bringing climate risk into focus with genfocal",
-      "content_hash": "",
-      "last_sent": 1796209259.6207886,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead": {
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "normalized_title": "situational awareness 2 years in to the decade ahead",
-      "content_hash": "",
-      "last_sent": 1796209259.6208165,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:situational awareness 2 years in to the decade ahead": {
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "normalized_title": "situational awareness 2 years in to the decade ahead",
-      "content_hash": "",
-      "last_sent": 1796209259.6208165,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "normalized_title": "harness engineering through configuration",
-      "content_hash": "",
-      "last_sent": 1796209259.620779,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:harness engineering through configuration": {
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "normalized_title": "harness engineering through configuration",
-      "content_hash": "",
-      "last_sent": 1796209259.620779,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/dr-tulu2": {
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "normalized_title": "introducing dr tulu 2",
-      "content_hash": "",
-      "last_sent": 1796209259.6208572,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing dr tulu 2": {
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "normalized_title": "introducing dr tulu 2",
-      "content_hash": "",
-      "last_sent": 1796209259.6208572,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga": {
       "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
       "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
@@ -321,24 +229,6 @@
       "normalized_title": "engineering durable ai agents for production",
       "content_hash": "",
       "last_sent": 1796310641.6271436,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero": {
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "normalized_title": "how gemini 4 put google deepmind back at the frontier melvin johnson omar sanseviero",
-      "content_hash": "",
-      "last_sent": 1796209259.620797,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:how gemini 4 put google deepmind back at the frontier melvin johnson omar sanseviero": {
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "normalized_title": "how gemini 4 put google deepmind back at the frontier melvin johnson omar sanseviero",
-      "content_hash": "",
-      "last_sent": 1796209259.620797,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -375,42 +265,6 @@
       "normalized_title": "cellgemma",
       "content_hash": "",
       "last_sent": 1796310641.6271935,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/1/ty": {
-      "url": "https://simonwillison.net/2026/Dec/1/ty",
-      "title": "ty 1.0",
-      "normalized_title": "ty 1 0",
-      "content_hash": "",
-      "last_sent": 1796209259.6208653,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:ty 1 0": {
-      "url": "https://simonwillison.net/2026/Dec/1/ty",
-      "title": "ty 1.0",
-      "normalized_title": "ty 1 0",
-      "content_hash": "",
-      "last_sent": 1796209259.6208653,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "normalized_title": "at protocol",
-      "content_hash": "",
-      "last_sent": 1796209259.6208699,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:at protocol": {
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "normalized_title": "at protocol",
-      "content_hash": "",
-      "last_sent": 1796209259.6208699,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3229,6 +3083,114 @@
       "content_hash": "",
       "last_sent": 1797401022.6093445,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.18018": {
+      "url": "https://huggingface.co/papers/2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "normalized_title": "no more engine support required",
+      "content_hash": "",
+      "last_sent": 1797421880.9302704,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:no more engine support required": {
+      "url": "https://huggingface.co/papers/2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "normalized_title": "no more engine support required",
+      "content_hash": "",
+      "last_sent": 1797421880.9302704,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "normalized_title": "datasette agent sandbox",
+      "content_hash": "",
+      "last_sent": 1797421880.9302955,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette agent sandbox": {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "normalized_title": "datasette agent sandbox",
+      "content_hash": "",
+      "last_sent": 1797421880.9302955,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.20089": {
+      "url": "https://huggingface.co/papers/2612.20089",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "normalized_title": "visual reasoning in foundation models a unified decision theoretic framework empirical analysis and research roadmap",
+      "content_hash": "",
+      "last_sent": 1797421880.9303029,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:visual reasoning in foundation models a unified decision theoretic framework empirical analysis and research roadmap": {
+      "url": "https://huggingface.co/papers/2612.20089",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "normalized_title": "visual reasoning in foundation models a unified decision theoretic framework empirical analysis and research roadmap",
+      "content_hash": "",
+      "last_sent": 1797421880.9303029,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "normalized_title": "how deutsche telekom turns conversation into connection",
+      "content_hash": "",
+      "last_sent": 1797421880.9303226,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:how deutsche telekom turns conversation into connection": {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "normalized_title": "how deutsche telekom turns conversation into connection",
+      "content_hash": "",
+      "last_sent": 1797421880.9303226,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/ibm-research/rad-tfm": {
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "normalized_title": "building robust and domain",
+      "content_hash": "",
+      "last_sent": 1797421880.9303298,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:building robust and domain": {
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "normalized_title": "building robust and domain",
+      "content_hash": "",
+      "last_sent": 1797421880.9303298,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/the-judgement-bubble": {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "normalized_title": "the judgement bubble",
+      "content_hash": "",
+      "last_sent": 1797421880.9303355,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the judgement bubble": {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "normalized_title": "the judgement bubble",
+      "content_hash": "",
+      "last_sent": 1797421880.9303355,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
