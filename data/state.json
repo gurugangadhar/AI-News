@@ -5,14 +5,8 @@
     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": 1796310641.627248,
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": 1796310641.6271996,
     "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796310641.6273282,
-    "https://huggingface.co/blog/allenai/molmoweb2": 1796248133.8647652,
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796347124.784325,
     "https://openai.com/index/the-demand-for-frontier-intelligence": 1796347124.784359,
-    "https://huggingface.co/papers/2611.36290": 1796248133.8647962,
-    "https://devin.ai/blog/devin-gets-a-gpu": 1796248133.864803,
-    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": 1796248133.864811,
-    "https://openai.com/index/expanding-our-salesforce-partnership": 1796248133.8648202,
-    "https://simonwillison.net/2026/Dec/1/datasette-2": 1796248133.864837,
     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": 1796310641.6271312,
     "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796310641.6271732,
     "https://devin.ai/blog/devin-in-aws-transform": 1796310641.6271873,
@@ -151,24 +145,30 @@
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797363927.349423,
     "https://simonwillison.net/2026/Dec/15/hn-50906511": 1797363927.349434,
     "https://openai.com/index/dynamic-weird-machine-programming": 1797455860.238913,
-    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797401022.609243,
+    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797488297.234118,
     "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": 1797401022.6092527,
     "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": 1797401022.6092627,
-    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": 1797401022.6092734,
-    "https://latent.space/p/harbor": 1797401022.6092997,
+    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": 1797488297.2341301,
+    "https://latent.space/p/harbor": 1797488297.234159,
     "https://anthropic.com/news/policy-principles-embedded-evaluators": 1797401022.6093276,
     "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": 1797401022.6093385,
     "https://simonwillison.net/2026/Dec/16/datasette": 1797401022.6093476,
     "https://huggingface.co/papers/2612.18018": 1797421880.9302852,
     "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": 1797421880.9302998,
     "https://huggingface.co/papers/2612.20089": 1797421880.9303095,
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797421880.9303257,
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797488297.2341824,
     "https://huggingface.co/blog/ibm-research/rad-tfm": 1797421880.9303327,
     "https://openai.com/index/the-judgement-bubble": 1797421880.9303372,
     "https://huggingface.co/blog/tokenizers-v1-release": 1797455860.238801,
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797455860.2388506,
     "https://huggingface.co/papers/2612.25016": 1797455860.2388647,
-    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": 1797455860.2388954
+    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": 1797455860.2388954,
+    "https://latent.space/p/dyno": 1797488297.234145,
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments": 1797488297.2341676,
+    "https://anthropic.com/news/model-hardware-standard-arm": 1797488297.234176,
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": 1797488297.234195,
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": 1797488297.2342017,
+    "https://simonwillison.net/2026/Dec/16/sighting-420517649": 1797488297.234206
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -290,24 +290,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/allenai/molmoweb2": {
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "normalized_title": "introducing molmoweb 2",
-      "content_hash": "",
-      "last_sent": 1796248133.8647406,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing molmoweb 2": {
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "normalized_title": "introducing molmoweb 2",
-      "content_hash": "",
-      "last_sent": 1796248133.8647406,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -341,96 +323,6 @@
       "normalized_title": "the demand for frontier intelligence",
       "content_hash": "",
       "last_sent": 1796347124.784355,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2611.36290": {
-      "url": "https://huggingface.co/papers/2611.36290",
-      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-      "normalized_title": "specgui co designing phase",
-      "content_hash": "",
-      "last_sent": 1796248133.8647912,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:specgui co designing phase": {
-      "url": "https://huggingface.co/papers/2611.36290",
-      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-      "normalized_title": "specgui co designing phase",
-      "content_hash": "",
-      "last_sent": 1796248133.8647912,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/devin-gets-a-gpu": {
-      "url": "https://devin.ai/blog/devin-gets-a-gpu",
-      "title": "Devin Gets a GPU",
-      "normalized_title": "devin gets a gpu",
-      "content_hash": "",
-      "last_sent": 1796248133.8648005,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:devin gets a gpu": {
-      "url": "https://devin.ai/blog/devin-gets-a-gpu",
-      "title": "Devin Gets a GPU",
-      "normalized_title": "devin gets a gpu",
-      "content_hash": "",
-      "last_sent": 1796248133.8648005,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "normalized_title": "accurate scientific data curation and citation verification with google antigravity",
-      "content_hash": "",
-      "last_sent": 1796248133.8648064,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:accurate scientific data curation and citation verification with google antigravity": {
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "normalized_title": "accurate scientific data curation and citation verification with google antigravity",
-      "content_hash": "",
-      "last_sent": 1796248133.8648064,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/expanding-our-salesforce-partnership": {
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "normalized_title": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
-      "content_hash": "",
-      "last_sent": 1796248133.8648157,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots": {
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "normalized_title": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
-      "content_hash": "",
-      "last_sent": 1796248133.8648157,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/1/datasette-2": {
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
-      "title": "datasette 1.0a46",
-      "normalized_title": "datasette 1 0a46",
-      "content_hash": "",
-      "last_sent": 1796248133.8648329,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette 1 0a46": {
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
-      "title": "datasette 1.0a46",
-      "normalized_title": "datasette 1 0a46",
-      "content_hash": "",
-      "last_sent": 1796248133.8648329,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2203,7 +2095,7 @@
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "normalized_title": "gpt",
       "content_hash": "",
-      "last_sent": 1797401022.6092227,
+      "last_sent": 1797488297.2341013,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2959,7 +2851,7 @@
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "normalized_title": "gpt",
       "content_hash": "",
-      "last_sent": 1797401022.6092227,
+      "last_sent": 1797488297.2341013,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3004,7 +2896,7 @@
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
       "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
       "content_hash": "",
-      "last_sent": 1797401022.6092677,
+      "last_sent": 1797488297.2341237,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3013,7 +2905,7 @@
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
       "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
       "content_hash": "",
-      "last_sent": 1797401022.6092677,
+      "last_sent": 1797488297.2341237,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3022,7 +2914,7 @@
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
       "content_hash": "",
-      "last_sent": 1797401022.6092892,
+      "last_sent": 1797488297.2341506,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3031,7 +2923,7 @@
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
       "content_hash": "",
-      "last_sent": 1797401022.6092892,
+      "last_sent": 1797488297.2341506,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3148,8 +3040,8 @@
       "title": "How Deutsche Telekom turns conversation into connection",
       "normalized_title": "how deutsche telekom turns conversation into connection",
       "content_hash": "",
-      "last_sent": 1797421880.9303226,
-      "digest_type": "evening",
+      "last_sent": 1797488297.2341788,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:how deutsche telekom turns conversation into connection": {
@@ -3157,8 +3049,8 @@
       "title": "How Deutsche Telekom turns conversation into connection",
       "normalized_title": "how deutsche telekom turns conversation into connection",
       "content_hash": "",
-      "last_sent": 1797421880.9303226,
-      "digest_type": "evening",
+      "last_sent": 1797488297.2341788,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/ibm-research/rad-tfm": {
@@ -3257,6 +3149,114 @@
       "normalized_title": "datasette agent",
       "content_hash": "",
       "last_sent": 1797455860.2388914,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/dyno": {
+      "url": "https://latent.space/p/dyno",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "normalized_title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
+      "content_hash": "",
+      "last_sent": 1797488297.2341352,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:a gpu for biology adrian veres sam sinai dyno therapeutics": {
+      "url": "https://latent.space/p/dyno",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "normalized_title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
+      "content_hash": "",
+      "last_sent": 1797488297.2341352,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "normalized_title": "datasette enrichments",
+      "content_hash": "",
+      "last_sent": 1797488297.2341647,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette enrichments": {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "normalized_title": "datasette enrichments",
+      "content_hash": "",
+      "last_sent": 1797488297.2341647,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/model-hardware-standard-arm": {
+      "url": "https://anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "normalized_title": "advancing the model hardware standard with arm",
+      "content_hash": "",
+      "last_sent": 1797488297.2341733,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:advancing the model hardware standard with arm": {
+      "url": "https://anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "normalized_title": "advancing the model hardware standard with arm",
+      "content_hash": "",
+      "last_sent": 1797488297.2341733,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "normalized_title": "how brex is testing daybreak to speed up security reviews",
+      "content_hash": "",
+      "last_sent": 1797488297.234191,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how brex is testing daybreak to speed up security reviews": {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "normalized_title": "how brex is testing daybreak to speed up security reviews",
+      "content_hash": "",
+      "last_sent": 1797488297.234191,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": {
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "title": "xkcd 3338: Internet Friends",
+      "normalized_title": "xkcd 3338",
+      "content_hash": "",
+      "last_sent": 1797488297.2341988,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:xkcd 3338": {
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "title": "xkcd 3338: Internet Friends",
+      "normalized_title": "xkcd 3338",
+      "content_hash": "",
+      "last_sent": 1797488297.2341988,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/16/sighting-420517649": {
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "title": "California Brown Pelican",
+      "normalized_title": "california brown pelican",
+      "content_hash": "",
+      "last_sent": 1797488297.2342038,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:california brown pelican": {
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "title": "California Brown Pelican",
+      "normalized_title": "california brown pelican",
+      "content_hash": "",
+      "last_sent": 1797488297.2342038,
       "digest_type": "morning",
       "score": 0.0
     }
