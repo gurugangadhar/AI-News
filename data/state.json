@@ -146,7 +146,7 @@
     "https://huggingface.co/blog/ibm-research/rad-tfm": 1797421880.9303327,
     "https://openai.com/index/the-judgement-bubble": 1797421880.9303372,
     "https://huggingface.co/blog/tokenizers-v1-release": 1797455860.238801,
-    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797530404.629099,
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797616038.009439,
     "https://huggingface.co/papers/2612.25016": 1797455860.2388647,
     "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": 1797455860.2388954,
     "https://latent.space/p/dyno": 1797488297.234145,
@@ -157,7 +157,7 @@
     "https://simonwillison.net/2026/Dec/16/sighting-420517649": 1797488297.234206,
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": 1797530404.6290133,
     "https://huggingface.co/blog/smolswarm": 1797530404.6290278,
-    "https://latent.space/p/top-5-ai-dev-trends-2026": 1797530404.6290421,
+    "https://latent.space/p/top-5-ai-dev-trends-2026": 1797616038.0093913,
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": 1797530404.6290529,
     "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": 1797530404.6290646,
     "https://latent.space/p/langchain-agents": 1797530404.6290822,
@@ -169,7 +169,14 @@
     "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": 1797572583.0137925,
     "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797572583.013806,
     "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797572583.0138123,
-    "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797572583.0138218
+    "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797572583.0138218,
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": 1797616038.0094054,
+    "https://latent.space/p/atlassian": 1797616038.0094252,
+    "https://huggingface.co/blog/qwen4-harness-adapters": 1797616038.0094483,
+    "https://openai.com/index/how-we-built-intelligent-ui": 1797616038.009455,
+    "https://anthropic.com/conjectures": 1797616038.0094604,
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": 1797616038.0094743,
+    "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -2861,7 +2868,7 @@
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
       "content_hash": "",
-      "last_sent": 1797530404.6290905,
+      "last_sent": 1797616038.0094323,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2870,7 +2877,7 @@
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
       "content_hash": "",
-      "last_sent": 1797530404.6290905,
+      "last_sent": 1797616038.0094323,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3050,7 +3057,7 @@
       "title": "Top 5 AI Software Development Trends of 2026",
       "normalized_title": "top 5 ai software development trends of 2026",
       "content_hash": "",
-      "last_sent": 1797530404.629038,
+      "last_sent": 1797616038.0093675,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3059,7 +3066,7 @@
       "title": "Top 5 AI Software Development Trends of 2026",
       "normalized_title": "top 5 ai software development trends of 2026",
       "content_hash": "",
-      "last_sent": 1797530404.629038,
+      "last_sent": 1797616038.0093675,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3268,6 +3275,132 @@
       "content_hash": "",
       "last_sent": 1797572583.0138168,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "normalized_title": "beyond the bottleneck",
+      "content_hash": "",
+      "last_sent": 1797616038.009401,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:beyond the bottleneck": {
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "normalized_title": "beyond the bottleneck",
+      "content_hash": "",
+      "last_sent": 1797616038.009401,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/atlassian": {
+      "url": "https://latent.space/p/atlassian",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "normalized_title": "dark factories are total bullshit atlassian ceo mike cannon",
+      "content_hash": "",
+      "last_sent": 1797616038.0094123,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:dark factories are total bullshit atlassian ceo mike cannon": {
+      "url": "https://latent.space/p/atlassian",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "normalized_title": "dark factories are total bullshit atlassian ceo mike cannon",
+      "content_hash": "",
+      "last_sent": 1797616038.0094123,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/qwen4-harness-adapters": {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "normalized_title": "the finest qwen4 harness adapters",
+      "content_hash": "",
+      "last_sent": 1797616038.0094442,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the finest qwen4 harness adapters": {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "normalized_title": "the finest qwen4 harness adapters",
+      "content_hash": "",
+      "last_sent": 1797616038.0094442,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "normalized_title": "how we built intelligent ui in chatgpt",
+      "content_hash": "",
+      "last_sent": 1797616038.0094519,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:how we built intelligent ui in chatgpt": {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "normalized_title": "how we built intelligent ui in chatgpt",
+      "content_hash": "",
+      "last_sent": 1797616038.0094519,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://anthropic.com/conjectures": {
+      "url": "https://anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "normalized_title": "introducing claude conjectures",
+      "content_hash": "",
+      "last_sent": 1797616038.0094576,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:introducing claude conjectures": {
+      "url": "https://anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "normalized_title": "introducing claude conjectures",
+      "content_hash": "",
+      "last_sent": 1797616038.0094576,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "title": "llm-openai-via-codex 0.1a1",
+      "normalized_title": "llm openai via",
+      "content_hash": "",
+      "last_sent": 1797616038.009469,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:llm openai via": {
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "title": "llm-openai-via-codex 0.1a1",
+      "normalized_title": "llm openai via",
+      "content_hash": "",
+      "last_sent": 1797616038.009469,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/hang-xu": {
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "title": "Quoting Hang Xu",
+      "normalized_title": "quoting hang xu",
+      "content_hash": "",
+      "last_sent": 1797616038.009478,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting hang xu": {
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "title": "Quoting Hang Xu",
+      "normalized_title": "quoting hang xu",
+      "content_hash": "",
+      "last_sent": 1797616038.009478,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
