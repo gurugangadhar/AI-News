@@ -1,8 +1,6 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
-    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796347124.784325,
-    "https://openai.com/index/the-demand-for-frontier-intelligence": 1796347124.784359,
     "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796418143.622064,
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796418143.6219187,
     "https://huggingface.co/blog/allenai/molmo3": 1796418143.622001,
@@ -90,7 +88,7 @@
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
     "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797087595.0942392,
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797572583.0137696,
     "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
@@ -162,7 +160,16 @@
     "https://latent.space/p/top-5-ai-dev-trends-2026": 1797530404.6290421,
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": 1797530404.6290529,
     "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": 1797530404.6290646,
-    "https://latent.space/p/langchain-agents": 1797530404.6290822
+    "https://latent.space/p/langchain-agents": 1797530404.6290822,
+    "https://latent.space/p/ainews-claude-conjectures": 1797572583.013721,
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797572583.0137374,
+    "https://huggingface.co/blog/allenai/molmo3-vllm": 1797572583.0137463,
+    "https://huggingface.co/papers/2612.29160": 1797572583.0137584,
+    "https://openai.com/business/customer-stories/perfectted": 1797572583.0137794,
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": 1797572583.0137925,
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797572583.013806,
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797572583.0138123,
+    "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797572583.0138218
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -201,42 +208,6 @@
       "content_hash": "",
       "last_sent": 1797329611.5779297,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "normalized_title": "eva bench goes multilingual what english scores don t tell you",
-      "content_hash": "",
-      "last_sent": 1796347124.7843168,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:eva bench goes multilingual what english scores don t tell you": {
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "normalized_title": "eva bench goes multilingual what english scores don t tell you",
-      "content_hash": "",
-      "last_sent": 1796347124.7843168,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/the-demand-for-frontier-intelligence": {
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
-      "normalized_title": "the demand for frontier intelligence",
-      "content_hash": "",
-      "last_sent": 1796347124.784355,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the demand for frontier intelligence": {
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
-      "normalized_title": "the demand for frontier intelligence",
-      "content_hash": "",
-      "last_sent": 1796347124.784355,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/3/matthew-prince": {
@@ -1810,8 +1781,8 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797087595.0942335,
-      "digest_type": "evening",
+      "last_sent": 1797572583.0137649,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:into the omniverse": {
@@ -1819,8 +1790,8 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797087595.0942335,
-      "digest_type": "evening",
+      "last_sent": 1797572583.0137649,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/hf-s3ream": {
@@ -2958,11 +2929,11 @@
       "score": 0.0
     },
     "title:datasette enrichments": {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "title": "datasette-enrichments-re2 0.2a0",
       "normalized_title": "datasette enrichments",
       "content_hash": "",
-      "last_sent": 1797488297.2341647,
+      "last_sent": 1797572583.0137837,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3144,6 +3115,159 @@
       "content_hash": "",
       "last_sent": 1797530404.62907,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-claude-conjectures": {
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
+      "content_hash": "",
+      "last_sent": 1797572583.0136826,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:claude conjectures up to 100m to test hypotheses from 2 3 million ai": {
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
+      "content_hash": "",
+      "last_sent": 1797572583.0136826,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
+      "content_hash": "",
+      "last_sent": 1797572583.0137308,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:arabic asr with nvidia nemotron 3 5 transcribe": {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
+      "content_hash": "",
+      "last_sent": 1797572583.0137308,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/allenai/molmo3-vllm": {
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "normalized_title": "adding segmentation and text",
+      "content_hash": "",
+      "last_sent": 1797572583.0137424,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:adding segmentation and text": {
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "normalized_title": "adding segmentation and text",
+      "content_hash": "",
+      "last_sent": 1797572583.0137424,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.29160": {
+      "url": "https://huggingface.co/papers/2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices (2 upvotes)",
+      "normalized_title": "espa an efficient and secure personal assistant powered by trillion",
+      "content_hash": "",
+      "last_sent": 1797572583.0137506,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:espa an efficient and secure personal assistant powered by trillion": {
+      "url": "https://huggingface.co/papers/2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices (2 upvotes)",
+      "normalized_title": "espa an efficient and secure personal assistant powered by trillion",
+      "content_hash": "",
+      "last_sent": 1797572583.0137506,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "normalized_title": "perfectted is making ai everyone s advantage",
+      "content_hash": "",
+      "last_sent": 1797572583.0137744,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:perfectted is making ai everyone s advantage": {
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "normalized_title": "perfectted is making ai everyone s advantage",
+      "content_hash": "",
+      "last_sent": 1797572583.0137744,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "normalized_title": "datasette enrichments",
+      "content_hash": "",
+      "last_sent": 1797572583.0137837,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "title": "Quoting Gilad Edelman",
+      "normalized_title": "quoting gilad edelman",
+      "content_hash": "",
+      "last_sent": 1797572583.0138025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting gilad edelman": {
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "title": "Quoting Gilad Edelman",
+      "normalized_title": "quoting gilad edelman",
+      "content_hash": "",
+      "last_sent": 1797572583.0138025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "title": "UK mountains in the Grand Canyon",
+      "normalized_title": "uk mountains in the grand canyon",
+      "content_hash": "",
+      "last_sent": 1797572583.013809,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:uk mountains in the grand canyon": {
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "title": "UK mountains in the Grand Canyon",
+      "normalized_title": "uk mountains in the grand canyon",
+      "content_hash": "",
+      "last_sent": 1797572583.013809,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-paper": {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "normalized_title": "datasette paper collaborative markdown documents inside of datasette",
+      "content_hash": "",
+      "last_sent": 1797572583.0138168,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette paper collaborative markdown documents inside of datasette": {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "normalized_title": "datasette paper collaborative markdown documents inside of datasette",
+      "content_hash": "",
+      "last_sent": 1797572583.0138168,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
