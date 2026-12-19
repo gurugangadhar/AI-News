@@ -1,19 +1,14 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796458324.648142,
     "https://huggingface.co/blog/qwen4": 1796503511.3089283,
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796503511.3089497,
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796503511.3089807,
     "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796503511.3089585,
     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796503511.3089712,
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": 1796458324.648079,
     "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
-    "https://simonwillison.net/2026/Dec/4/talk-python": 1796458324.648111,
-    "https://simonwillison.net/2026/Dec/4/datasette-lite": 1796458324.6481223,
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796589973.4064057,
     "https://openai.com/index/expanding-ai-access-california-government": 1796543751.290018,
-    "https://blogs.nvidia.com/blog/grid-data-centers": 1796458324.6481912,
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796589973.4064226,
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796589973.4063742,
     "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": 1796543751.2899582,
@@ -162,10 +157,10 @@
     "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797572583.013806,
     "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797572583.0138123,
     "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797572583.0138218,
-    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": 1797616038.0094054,
-    "https://latent.space/p/atlassian": 1797616038.0094252,
-    "https://huggingface.co/blog/qwen4-harness-adapters": 1797616038.0094483,
-    "https://openai.com/index/how-we-built-intelligent-ui": 1797616038.009455,
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": 1797700456.4417822,
+    "https://latent.space/p/atlassian": 1797700456.441826,
+    "https://huggingface.co/blog/qwen4-harness-adapters": 1797700456.4418418,
+    "https://openai.com/index/how-we-built-intelligent-ui": 1797700456.4418523,
     "https://anthropic.com/conjectures": 1797616038.0094604,
     "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": 1797616038.0094743,
     "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481,
@@ -174,7 +169,12 @@
     "https://anthropic.com/news/expanding-safeguards-ai-research": 1797658381.5572913,
     "https://latent.space/p/databricks-unity-ontology": 1797658381.5573041,
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797658381.5573492,
-    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604,
+    "https://latent.space/p/ainews-gpt-live-1-2": 1797700456.441764,
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797700456.441795,
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini": 1797700456.441806,
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797700456.44187,
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -213,24 +213,6 @@
       "content_hash": "",
       "last_sent": 1797329611.5779297,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
-      "content_hash": "",
-      "last_sent": 1796458324.648127,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:nvidia s gilad shainer the network connects racks of servers into one computer": {
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
-      "content_hash": "",
-      "last_sent": 1796458324.648127,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/qwen4": {
@@ -323,24 +305,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "normalized_title": "sierra completes 3 months of work in 2 days with codex",
-      "content_hash": "",
-      "last_sent": 1796458324.6480527,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:sierra completes 3 months of work in 2 days with codex": {
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "normalized_title": "sierra completes 3 months of work in 2 days with codex",
-      "content_hash": "",
-      "last_sent": 1796458324.6480527,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/papers/2610.10703": {
       "url": "https://huggingface.co/papers/2610.10703",
       "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
@@ -357,42 +321,6 @@
       "content_hash": "",
       "last_sent": 1796589973.40638,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/4/talk-python": {
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "normalized_title": "talk python hello python 3 15 now we can use 3 11",
-      "content_hash": "",
-      "last_sent": 1796458324.6481044,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:talk python hello python 3 15 now we can use 3 11": {
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "normalized_title": "talk python hello python 3 15 now we can use 3 11",
-      "content_hash": "",
-      "last_sent": 1796458324.6481044,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/4/datasette-lite": {
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "normalized_title": "datasette in webassembly using datasette lite",
-      "content_hash": "",
-      "last_sent": 1796458324.6481168,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette in webassembly using datasette lite": {
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "normalized_title": "datasette in webassembly using datasette lite",
-      "content_hash": "",
-      "last_sent": 1796458324.6481168,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
@@ -419,33 +347,6 @@
       "normalized_title": "state of california expands enterprise llm deployments for public sector workflows",
       "content_hash": "",
       "last_sent": 1796543751.2900138,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:expanding ai access for california s public servants": {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "Expanding AI access for California’s public servants",
-      "normalized_title": "expanding ai access for california s public servants",
-      "content_hash": "",
-      "last_sent": 1796458324.6481636,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/grid-data-centers": {
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "normalized_title": "light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid",
-      "content_hash": "",
-      "last_sent": 1796458324.6481802,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid": {
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "normalized_title": "light switch to dimmer nvidia s vladimir troy and warren barkley on data centers that work with the grid",
-      "content_hash": "",
-      "last_sent": 1796458324.6481802,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3145,7 +3046,7 @@
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "normalized_title": "beyond the bottleneck",
       "content_hash": "",
-      "last_sent": 1797616038.009401,
+      "last_sent": 1797700456.441775,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3154,7 +3055,7 @@
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "normalized_title": "beyond the bottleneck",
       "content_hash": "",
-      "last_sent": 1797616038.009401,
+      "last_sent": 1797700456.441775,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3163,7 +3064,7 @@
       "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
       "normalized_title": "dark factories are total bullshit atlassian ceo mike cannon",
       "content_hash": "",
-      "last_sent": 1797616038.0094123,
+      "last_sent": 1797700456.4418101,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3172,7 +3073,7 @@
       "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
       "normalized_title": "dark factories are total bullshit atlassian ceo mike cannon",
       "content_hash": "",
-      "last_sent": 1797616038.0094123,
+      "last_sent": 1797700456.4418101,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3181,7 +3082,7 @@
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "normalized_title": "the finest qwen4 harness adapters",
       "content_hash": "",
-      "last_sent": 1797616038.0094442,
+      "last_sent": 1797700456.441836,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3190,7 +3091,7 @@
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "normalized_title": "the finest qwen4 harness adapters",
       "content_hash": "",
-      "last_sent": 1797616038.0094442,
+      "last_sent": 1797700456.441836,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3199,7 +3100,7 @@
       "title": "How we built Intelligent UI in ChatGPT",
       "normalized_title": "how we built intelligent ui in chatgpt",
       "content_hash": "",
-      "last_sent": 1797616038.0094519,
+      "last_sent": 1797700456.441848,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3208,7 +3109,7 @@
       "title": "How we built Intelligent UI in ChatGPT",
       "normalized_title": "how we built intelligent ui in chatgpt",
       "content_hash": "",
-      "last_sent": 1797616038.0094519,
+      "last_sent": 1797700456.441848,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3372,6 +3273,96 @@
       "content_hash": "",
       "last_sent": 1797658381.5573564,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-gpt-live-1-2": {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "normalized_title": "live duplex ai from openai google and thinking machines under minimum wage plus",
+      "content_hash": "",
+      "last_sent": 1797700456.4417372,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:live duplex ai from openai google and thinking machines under minimum wage plus": {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "normalized_title": "live duplex ai from openai google and thinking machines under minimum wage plus",
+      "content_hash": "",
+      "last_sent": 1797700456.4417372,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
+      "content_hash": "",
+      "last_sent": 1797700456.4417882,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:looped transformers qwen4 on the dgx spark and the open": {
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
+      "content_hash": "",
+      "last_sent": 1797700456.4417882,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini": {
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "title": "Mathematical proof discovery with Gemini",
+      "normalized_title": "mathematical proof discovery with gemini",
+      "content_hash": "",
+      "last_sent": 1797700456.4418018,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:mathematical proof discovery with gemini": {
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "title": "Mathematical proof discovery with Gemini",
+      "normalized_title": "mathematical proof discovery with gemini",
+      "content_hash": "",
+      "last_sent": 1797700456.4418018,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "title": "datasette-import-from-url 0.1a1",
+      "normalized_title": "datasette import from",
+      "content_hash": "",
+      "last_sent": 1797700456.4418643,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette import from": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "title": "datasette-import-from-url 0.1a1",
+      "normalized_title": "datasette import from",
+      "content_hash": "",
+      "last_sent": 1797700456.4418643,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "title": "datasette-open-data-search 0.1a0",
+      "normalized_title": "datasette open data",
+      "content_hash": "",
+      "last_sent": 1797700456.4418755,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:datasette open data": {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "title": "datasette-open-data-search 0.1a0",
+      "normalized_title": "datasette open data",
+      "content_hash": "",
+      "last_sent": 1797700456.4418755,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
