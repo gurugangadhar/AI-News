@@ -1,20 +1,12 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
-    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796418143.622064,
-    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": 1796418143.6219187,
-    "https://huggingface.co/blog/allenai/molmo3": 1796418143.622001,
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": 1796418143.622022,
     "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": 1796458324.648142,
-    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": 1796418143.6220462,
-    "https://simonwillison.net/2026/Dec/3/datasette-graphql": 1796418143.622056,
-    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": 1796418143.621899,
     "https://huggingface.co/blog/qwen4": 1796503511.3089283,
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796503511.3089497,
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796503511.3089807,
     "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796503511.3089585,
     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796503511.3089712,
-    "https://simonwillison.net/2026/Dec/4/november": 1796418143.6220357,
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex": 1796458324.648079,
     "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
     "https://simonwillison.net/2026/Dec/4/talk-python": 1796458324.648111,
@@ -88,7 +80,7 @@
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
     "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
     "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797572583.0137696,
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
@@ -161,9 +153,9 @@
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": 1797530404.6290529,
     "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": 1797530404.6290646,
     "https://latent.space/p/langchain-agents": 1797530404.6290822,
-    "https://latent.space/p/ainews-claude-conjectures": 1797572583.013721,
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797572583.0137374,
-    "https://huggingface.co/blog/allenai/molmo3-vllm": 1797572583.0137463,
+    "https://latent.space/p/ainews-claude-conjectures": 1797658381.5572171,
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797658381.557244,
+    "https://huggingface.co/blog/allenai/molmo3-vllm": 1797658381.5573163,
     "https://huggingface.co/papers/2612.29160": 1797572583.0137584,
     "https://openai.com/business/customer-stories/perfectted": 1797572583.0137794,
     "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": 1797572583.0137925,
@@ -176,7 +168,13 @@
     "https://openai.com/index/how-we-built-intelligent-ui": 1797616038.009455,
     "https://anthropic.com/conjectures": 1797616038.0094604,
     "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": 1797616038.0094743,
-    "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481
+    "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481,
+    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": 1797658381.557261,
+    "https://openai.com/index/human-oversight-of-ai-research": 1797658381.557278,
+    "https://anthropic.com/news/expanding-safeguards-ai-research": 1797658381.5572913,
+    "https://latent.space/p/databricks-unity-ontology": 1797658381.5573041,
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797658381.5573492,
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -217,78 +215,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/3/matthew-prince": {
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
-      "title": "Quoting Matthew Prince",
-      "normalized_title": "quoting matthew prince",
-      "content_hash": "",
-      "last_sent": 1796418143.62206,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:quoting matthew prince": {
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
-      "title": "Quoting Matthew Prince",
-      "normalized_title": "quoting matthew prince",
-      "content_hash": "",
-      "last_sent": 1796418143.62206,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": {
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "normalized_title": "introducing medgemma 2",
-      "content_hash": "",
-      "last_sent": 1796418143.6219103,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing medgemma 2": {
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "normalized_title": "introducing medgemma 2",
-      "content_hash": "",
-      "last_sent": 1796418143.6219103,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/molmo3": {
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
-      "content_hash": "",
-      "last_sent": 1796418143.6219904,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:molmo 3 bringing 3d understanding and grounding to an open vision": {
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "normalized_title": "molmo 3 bringing 3d understanding and grounding to an open vision",
-      "content_hash": "",
-      "last_sent": 1796418143.6219904,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
-      "content_hash": "",
-      "last_sent": 1796418143.6220095,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:nvidia s sam stanwyck super intelligence simulation and error": {
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "normalized_title": "nvidia s sam stanwyck super intelligence simulation and error",
-      "content_hash": "",
-      "last_sent": 1796418143.6220095,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -304,51 +230,6 @@
       "normalized_title": "nvidia s gilad shainer the network connects racks of servers into one computer",
       "content_hash": "",
       "last_sent": 1796458324.648127,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "normalized_title": "creating tables and data entry in datasette",
-      "content_hash": "",
-      "last_sent": 1796418143.6220398,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:creating tables and data entry in datasette": {
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "normalized_title": "creating tables and data entry in datasette",
-      "content_hash": "",
-      "last_sent": 1796418143.6220398,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/3/datasette-graphql": {
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
-      "title": "datasette-graphql 3.1a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1796418143.6220524,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot": {
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "normalized_title": "bots drive cognition to 78b baseten at 30b bots are hot",
-      "content_hash": "",
-      "last_sent": 1796418143.6218674,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:bots drive cognition to 78b baseten at 30b bots are hot": {
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "normalized_title": "bots drive cognition to 78b baseten at 30b bots are hot",
-      "content_hash": "",
-      "last_sent": 1796418143.6218674,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -440,24 +321,6 @@
       "content_hash": "",
       "last_sent": 1796503511.3089628,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/4/november": {
-      "url": "https://simonwillison.net/2026/Dec/4/november",
-      "title": "November sponsors-only newsletter",
-      "normalized_title": "november sponsors",
-      "content_hash": "",
-      "last_sent": 1796418143.6220322,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:november sponsors": {
-      "url": "https://simonwillison.net/2026/Dec/4/november",
-      "title": "November sponsors-only newsletter",
-      "normalized_title": "november sponsors",
-      "content_hash": "",
-      "last_sent": 1796418143.6220322,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
@@ -1788,7 +1651,7 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797572583.0137649,
+      "last_sent": 1797658381.557328,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -1797,7 +1660,7 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "normalized_title": "into the omniverse",
       "content_hash": "",
-      "last_sent": 1797572583.0137649,
+      "last_sent": 1797658381.557328,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3129,7 +2992,7 @@
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
       "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
       "content_hash": "",
-      "last_sent": 1797572583.0136826,
+      "last_sent": 1797658381.5571783,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3138,7 +3001,7 @@
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
       "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
       "content_hash": "",
-      "last_sent": 1797572583.0136826,
+      "last_sent": 1797658381.5571783,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3147,7 +3010,7 @@
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
       "content_hash": "",
-      "last_sent": 1797572583.0137308,
+      "last_sent": 1797658381.5572352,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3156,7 +3019,7 @@
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
       "content_hash": "",
-      "last_sent": 1797572583.0137308,
+      "last_sent": 1797658381.5572352,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3165,7 +3028,7 @@
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "normalized_title": "adding segmentation and text",
       "content_hash": "",
-      "last_sent": 1797572583.0137424,
+      "last_sent": 1797658381.557311,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3174,7 +3037,7 @@
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "normalized_title": "adding segmentation and text",
       "content_hash": "",
-      "last_sent": 1797572583.0137424,
+      "last_sent": 1797658381.557311,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3401,6 +3264,114 @@
       "content_hash": "",
       "last_sent": 1797616038.009478,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": {
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "normalized_title": "why europe s search data sharing mandate puts users privacy at risk",
+      "content_hash": "",
+      "last_sent": 1797658381.5572522,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:why europe s search data sharing mandate puts users privacy at risk": {
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "normalized_title": "why europe s search data sharing mandate puts users privacy at risk",
+      "content_hash": "",
+      "last_sent": 1797658381.5572522,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "normalized_title": "staying in the loop measuring human oversight of agent",
+      "content_hash": "",
+      "last_sent": 1797658381.5572693,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:staying in the loop measuring human oversight of agent": {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "normalized_title": "staying in the loop measuring human oversight of agent",
+      "content_hash": "",
+      "last_sent": 1797658381.5572693,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/expanding-safeguards-ai-research": {
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "normalized_title": "expanding our safeguards on ai research",
+      "content_hash": "",
+      "last_sent": 1797658381.5572858,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:expanding our safeguards on ai research": {
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "normalized_title": "expanding our safeguards on ai research",
+      "content_hash": "",
+      "last_sent": 1797658381.5572858,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/databricks-unity-ontology": {
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "normalized_title": "the battle for the context layer why databricks open",
+      "content_hash": "",
+      "last_sent": 1797658381.5572963,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the battle for the context layer why databricks open": {
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "normalized_title": "the battle for the context layer why databricks open",
+      "content_hash": "",
+      "last_sent": 1797658381.5572963,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "normalized_title": "search open data portals and import data into datasette",
+      "content_hash": "",
+      "last_sent": 1797658381.557342,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:search open data portals and import data into datasette": {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "normalized_title": "search open data portals and import data into datasette",
+      "content_hash": "",
+      "last_sent": 1797658381.557342,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": {
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "normalized_title": "ijson",
+      "content_hash": "",
+      "last_sent": 1797658381.5573564,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:ijson": {
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "normalized_title": "ijson",
+      "content_hash": "",
+      "last_sent": 1797658381.5573564,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
