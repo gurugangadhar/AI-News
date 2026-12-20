@@ -1,11 +1,6 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
-    "https://huggingface.co/blog/qwen4": 1796503511.3089283,
-    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": 1796503511.3089497,
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796503511.3089807,
-    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": 1796503511.3089585,
-    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": 1796503511.3089712,
     "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796589973.4064057,
     "https://openai.com/index/expanding-ai-access-california-government": 1796543751.290018,
@@ -164,17 +159,21 @@
     "https://anthropic.com/conjectures": 1797616038.0094604,
     "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": 1797616038.0094743,
     "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481,
-    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": 1797658381.557261,
-    "https://openai.com/index/human-oversight-of-ai-research": 1797658381.557278,
+    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": 1797744507.3618703,
+    "https://openai.com/index/human-oversight-of-ai-research": 1797744507.361886,
     "https://anthropic.com/news/expanding-safeguards-ai-research": 1797658381.5572913,
-    "https://latent.space/p/databricks-unity-ontology": 1797658381.5573041,
-    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797658381.5573492,
+    "https://latent.space/p/databricks-unity-ontology": 1797744507.3619106,
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797744507.361943,
     "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604,
     "https://latent.space/p/ainews-gpt-live-1-2": 1797700456.441764,
     "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797700456.441795,
     "https://research.google/blog/mathematical-proof-discovery-with-gemini": 1797700456.441806,
     "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797700456.44187,
-    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793,
+    "https://huggingface.co/papers/2612.27739": 1797744507.361895,
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797744507.3619025,
+    "https://openai.com/index/introducing-gpt-live-1-2": 1797744507.3619196,
+    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797744507.361928
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -212,96 +211,6 @@
       "normalized_title": "sqlite",
       "content_hash": "",
       "last_sent": 1797329611.5779297,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/qwen4": {
-      "url": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "normalized_title": "welcome qwen 4 cutting edge intelligence on",
-      "content_hash": "",
-      "last_sent": 1796503511.3089018,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:welcome qwen 4 cutting edge intelligence on": {
-      "url": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "normalized_title": "welcome qwen 4 cutting edge intelligence on",
-      "content_hash": "",
-      "last_sent": 1796503511.3089018,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "normalized_title": "commitment tuning",
-      "content_hash": "",
-      "last_sent": 1796503511.3089457,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:commitment tuning": {
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "normalized_title": "commitment tuning",
-      "content_hash": "",
-      "last_sent": 1796503511.3089457,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "normalized_title": "ash",
-      "content_hash": "",
-      "last_sent": 1796503511.308978,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:ash": {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "normalized_title": "ash",
-      "content_hash": "",
-      "last_sent": 1796503511.308978,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt": {
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "normalized_title": "inside artificial analysis v5",
-      "content_hash": "",
-      "last_sent": 1796503511.3089545,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:inside artificial analysis v5": {
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "normalized_title": "inside artificial analysis v5",
-      "content_hash": "",
-      "last_sent": 1796503511.3089545,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
-      "content_hash": "",
-      "last_sent": 1796503511.3089628,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly": {
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "normalized_title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
-      "content_hash": "",
-      "last_sent": 1796503511.3089628,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3172,7 +3081,7 @@
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "normalized_title": "why europe s search data sharing mandate puts users privacy at risk",
       "content_hash": "",
-      "last_sent": 1797658381.5572522,
+      "last_sent": 1797744507.361845,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3181,7 +3090,7 @@
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "normalized_title": "why europe s search data sharing mandate puts users privacy at risk",
       "content_hash": "",
-      "last_sent": 1797658381.5572522,
+      "last_sent": 1797744507.361845,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3190,7 +3099,7 @@
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "normalized_title": "staying in the loop measuring human oversight of agent",
       "content_hash": "",
-      "last_sent": 1797658381.5572693,
+      "last_sent": 1797744507.3618782,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3199,7 +3108,7 @@
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "normalized_title": "staying in the loop measuring human oversight of agent",
       "content_hash": "",
-      "last_sent": 1797658381.5572693,
+      "last_sent": 1797744507.3618782,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3226,7 +3135,7 @@
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "normalized_title": "the battle for the context layer why databricks open",
       "content_hash": "",
-      "last_sent": 1797658381.5572963,
+      "last_sent": 1797744507.3619056,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3235,7 +3144,7 @@
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "normalized_title": "the battle for the context layer why databricks open",
       "content_hash": "",
-      "last_sent": 1797658381.5572963,
+      "last_sent": 1797744507.3619056,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3244,7 +3153,7 @@
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "normalized_title": "search open data portals and import data into datasette",
       "content_hash": "",
-      "last_sent": 1797658381.557342,
+      "last_sent": 1797744507.3619375,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3253,7 +3162,7 @@
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "normalized_title": "search open data portals and import data into datasette",
       "content_hash": "",
-      "last_sent": 1797658381.557342,
+      "last_sent": 1797744507.3619375,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3363,6 +3272,78 @@
       "content_hash": "",
       "last_sent": 1797700456.4418755,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.27739": {
+      "url": "https://huggingface.co/papers/2612.27739",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model (1 upvotes)",
+      "normalized_title": "bsm atlas",
+      "content_hash": "",
+      "last_sent": 1797744507.361892,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:bsm atlas": {
+      "url": "https://huggingface.co/papers/2612.27739",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model (1 upvotes)",
+      "normalized_title": "bsm atlas",
+      "content_hash": "",
+      "last_sent": 1797744507.361892,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": {
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "title": "Quoting Maciej Cegłowski",
+      "normalized_title": "quoting maciej cegłowski",
+      "content_hash": "",
+      "last_sent": 1797744507.3618984,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting maciej cegłowski": {
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "title": "Quoting Maciej Cegłowski",
+      "normalized_title": "quoting maciej cegłowski",
+      "content_hash": "",
+      "last_sent": 1797744507.3618984,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "normalized_title": "introducing gpt live 1 2 with full",
+      "content_hash": "",
+      "last_sent": 1797744507.361915,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing gpt live 1 2 with full": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "normalized_title": "introducing gpt live 1 2 with full",
+      "content_hash": "",
+      "last_sent": 1797744507.361915,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/19/datasette-io": {
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "normalized_title": "how datasette io are built on top of datasette",
+      "content_hash": "",
+      "last_sent": 1797744507.3619237,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how datasette io are built on top of datasette": {
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "normalized_title": "how datasette io are built on top of datasette",
+      "content_hash": "",
+      "last_sent": 1797744507.3619237,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
