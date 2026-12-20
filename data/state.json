@@ -1,15 +1,11 @@
 {
   "seenArticles": {
-    "https://github.com/codewhale-hq/Codewhale": 1797421880.9303188,
+    "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796589973.4064057,
-    "https://openai.com/index/expanding-ai-access-california-government": 1796543751.290018,
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796589973.4064226,
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796589973.4063742,
-    "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": 1796543751.2899582,
     "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796633016.775168,
-    "https://huggingface.co/papers/2612.04936": 1796543751.290001,
-    "https://huggingface.co/papers/2612.02599": 1796543751.2900088,
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
     "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415,
@@ -165,10 +161,10 @@
     "https://latent.space/p/databricks-unity-ontology": 1797744507.3619106,
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797744507.361943,
     "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604,
-    "https://latent.space/p/ainews-gpt-live-1-2": 1797700456.441764,
-    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797700456.441795,
-    "https://research.google/blog/mathematical-proof-discovery-with-gemini": 1797700456.441806,
-    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797700456.44187,
+    "https://latent.space/p/ainews-gpt-live-1-2": 1797787652.6496928,
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797787652.6497085,
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini": 1797787652.6497188,
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797787652.6497362,
     "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793,
     "https://huggingface.co/papers/2612.27739": 1797744507.361895,
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797744507.3619025,
@@ -189,19 +185,19 @@
     },
     "https://github.com/codewhale-hq/Codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,272 stars)",
+      "title": "codewhale-hq/Codewhale (41,294 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1797421880.930315,
+      "last_sent": 1797787652.6497228,
       "digest_type": "evening",
       "score": 0.0
     },
     "title:codewhale hq codewhale": {
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "codewhale-hq/Codewhale (41,272 stars)",
+      "title": "codewhale-hq/Codewhale (41,294 stars)",
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
-      "last_sent": 1797421880.930315,
+      "last_sent": 1797787652.6497228,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -250,15 +246,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://openai.com/index/expanding-ai-access-california-government": {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "State of California Expands Enterprise LLM Deployments for Public Sector Workflows",
-      "normalized_title": "state of california expands enterprise llm deployments for public sector workflows",
-      "content_hash": "",
-      "last_sent": 1796543751.2900138,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
       "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
       "title": "Quoting Lawrence Lessig",
@@ -295,102 +282,12 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": {
-      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-      "title": "NeurIPS 2026 Preview: Recursive Language Models and Key Systems Papers Selected by alphaXiv",
-      "normalized_title": "neurips 2026 preview",
-      "content_hash": "",
-      "last_sent": 1796543751.2899373,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:neurips 2026 preview": {
-      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-      "title": "NeurIPS 2026 Preview: Recursive Language Models and Key Systems Papers Selected by alphaXiv",
-      "normalized_title": "neurips 2026 preview",
-      "content_hash": "",
-      "last_sent": 1796543751.2899373,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://openai.com/index/joint-statement-recent-advances-cryptography": {
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "normalized_title": "joint statement from openai and anthropic on recent advances in cryptography",
       "content_hash": "",
       "last_sent": 1796633016.7751632,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:openai and anthropic issue joint warning on cryptographic weaknesses found by advanced models": {
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "OpenAI and Anthropic Issue Joint Warning on Cryptographic Weaknesses Found by Advanced Models",
-      "normalized_title": "openai and anthropic issue joint warning on cryptographic weaknesses found by advanced models",
-      "content_hash": "",
-      "last_sent": 1796543751.289965,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:anthropic discloses pretraining curves decoupling compute scaling from post": {
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "title": "Anthropic Discloses Pretraining Curves: Decoupling Compute Scaling from Post-Training Gains",
-      "normalized_title": "anthropic discloses pretraining curves decoupling compute scaling from post",
-      "content_hash": "",
-      "last_sent": 1796543751.289975,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:codewhale open source rust coding agent with os sandboxing and multi": {
-      "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Open-Source Rust Coding Agent with OS Sandboxing and Multi-Agent Orchestration",
-      "normalized_title": "codewhale open source rust coding agent with os sandboxing and multi",
-      "content_hash": "",
-      "last_sent": 1796543751.2899868,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.04936": {
-      "url": "https://huggingface.co/papers/2612.04936",
-      "title": "Copanion Framework: Autonomous Research Agent with Structured Evidence Contracts and Generative UI",
-      "normalized_title": "copanion framework",
-      "content_hash": "",
-      "last_sent": 1796543751.2899983,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:copanion framework": {
-      "url": "https://huggingface.co/papers/2612.04936",
-      "title": "Copanion Framework: Autonomous Research Agent with Structured Evidence Contracts and Generative UI",
-      "normalized_title": "copanion framework",
-      "content_hash": "",
-      "last_sent": 1796543751.2899983,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.02599": {
-      "url": "https://huggingface.co/papers/2612.02599",
-      "title": "ARC3D: Autonomous 3D Scene Reconstruction via LLM Build-Audit-Fix Loops",
-      "normalized_title": "arc3d autonomous 3d scene reconstruction via llm build audit",
-      "content_hash": "",
-      "last_sent": 1796543751.290004,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:arc3d autonomous 3d scene reconstruction via llm build audit": {
-      "url": "https://huggingface.co/papers/2612.02599",
-      "title": "ARC3D: Autonomous 3D Scene Reconstruction via LLM Build-Audit-Fix Loops",
-      "normalized_title": "arc3d autonomous 3d scene reconstruction via llm build audit",
-      "content_hash": "",
-      "last_sent": 1796543751.290004,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:state of california expands enterprise llm deployments for public sector workflows": {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "State of California Expands Enterprise LLM Deployments for Public Sector Workflows",
-      "normalized_title": "state of california expands enterprise llm deployments for public sector workflows",
-      "content_hash": "",
-      "last_sent": 1796543751.2900138,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3189,7 +3086,7 @@
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "normalized_title": "live duplex ai from openai google and thinking machines under minimum wage plus",
       "content_hash": "",
-      "last_sent": 1797700456.4417372,
+      "last_sent": 1797787652.6496668,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3198,7 +3095,7 @@
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "normalized_title": "live duplex ai from openai google and thinking machines under minimum wage plus",
       "content_hash": "",
-      "last_sent": 1797700456.4417372,
+      "last_sent": 1797787652.6496668,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3207,7 +3104,7 @@
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
       "content_hash": "",
-      "last_sent": 1797700456.4417882,
+      "last_sent": 1797787652.6497018,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3216,7 +3113,7 @@
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
       "content_hash": "",
-      "last_sent": 1797700456.4417882,
+      "last_sent": 1797787652.6497018,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3225,7 +3122,7 @@
       "title": "Mathematical proof discovery with Gemini",
       "normalized_title": "mathematical proof discovery with gemini",
       "content_hash": "",
-      "last_sent": 1797700456.4418018,
+      "last_sent": 1797787652.649715,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3234,7 +3131,7 @@
       "title": "Mathematical proof discovery with Gemini",
       "normalized_title": "mathematical proof discovery with gemini",
       "content_hash": "",
-      "last_sent": 1797700456.4418018,
+      "last_sent": 1797787652.649715,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3243,7 +3140,7 @@
       "title": "datasette-import-from-url 0.1a1",
       "normalized_title": "datasette import from",
       "content_hash": "",
-      "last_sent": 1797700456.4418643,
+      "last_sent": 1797787652.649732,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3252,7 +3149,7 @@
       "title": "datasette-import-from-url 0.1a1",
       "normalized_title": "datasette import from",
       "content_hash": "",
-      "last_sent": 1797700456.4418643,
+      "last_sent": 1797787652.649732,
       "digest_type": "evening",
       "score": 0.0
     },
