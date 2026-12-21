@@ -1,14 +1,9 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://huggingface.co/papers/2610.10703": 1796589973.4063897,
-    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": 1796589973.4064057,
-    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796589973.4064226,
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796589973.4063742,
     "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796633016.775168,
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
     "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
-    "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796589973.406415,
     "https://latent.space/p/aisys": 1796727986.3416457,
     "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
@@ -167,20 +162,25 @@
     "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797787652.6497362,
     "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793,
     "https://huggingface.co/papers/2612.27739": 1797744507.361895,
-    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797744507.3619025,
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797832792.1231327,
     "https://openai.com/index/introducing-gpt-live-1-2": 1797744507.3619196,
-    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797744507.361928
+    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797832792.1231186,
+    "https://arxiv.org/abs/2612.29645": 1797832792.1230488,
+    "https://huggingface.co/papers/2612.30448": 1797832792.123066,
+    "https://huggingface.co/papers/2612.12272": 1797832792.123079,
+    "https://huggingface.co/papers/2612.29867": 1797832792.1230955,
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": 1797832792.1231074
   },
   "seenTweets": {},
   "seenVideos": {},
   "sentStories": {
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "title": "Datasette-Lite Released as Reusable Web Component via WebAssembly and Pyodide",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1797530404.6291122,
-      "digest_type": "evening",
+      "last_sent": 1797832792.1231027,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://github.com/codewhale-hq/Codewhale": {
@@ -207,78 +207,6 @@
       "normalized_title": "sqlite",
       "content_hash": "",
       "last_sent": 1797329611.5779297,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2610.10703": {
-      "url": "https://huggingface.co/papers/2610.10703",
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "normalized_title": "seeing through the glare a multi source benchmark and ocular",
-      "content_hash": "",
-      "last_sent": 1796589973.40638,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:seeing through the glare a multi source benchmark and ocular": {
-      "url": "https://huggingface.co/papers/2610.10703",
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "normalized_title": "seeing through the glare a multi source benchmark and ocular",
-      "content_hash": "",
-      "last_sent": 1796589973.40638,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
-      "content_hash": "",
-      "last_sent": 1796589973.4063988,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:anthropic joins openai and mai to shows its pretraining curve": {
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "normalized_title": "anthropic joins openai and mai to shows its pretraining curve",
-      "content_hash": "",
-      "last_sent": 1796589973.4063988,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "title": "Quoting Lawrence Lessig",
-      "normalized_title": "quoting lawrence lessig",
-      "content_hash": "",
-      "last_sent": 1796589973.4064193,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting lawrence lessig": {
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "title": "Quoting Lawrence Lessig",
-      "normalized_title": "quoting lawrence lessig",
-      "content_hash": "",
-      "last_sent": 1796589973.4064193,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "normalized_title": "quoting joint statement from openai and anthropic",
-      "content_hash": "",
-      "last_sent": 1796589973.406367,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting joint statement from openai and anthropic": {
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "normalized_title": "quoting joint statement from openai and anthropic",
-      "content_hash": "",
-      "last_sent": 1796589973.406367,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -325,15 +253,6 @@
       "content_hash": "",
       "last_sent": 1796696594.6138027,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/5/datasette-llm": {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-      "title": "datasette-llm 0.2a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1796589973.4064121,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/aisys": {
@@ -3191,10 +3110,10 @@
     },
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": {
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "title": "Quoting Maciej Cegłowski",
-      "normalized_title": "quoting maciej cegłowski",
+      "title": "Empirical Divide in AI Adoption: High-Feedback Coding Loops vs. Open-Ended Text Generation",
+      "normalized_title": "empirical divide in ai adoption high feedback coding loops vs open",
       "content_hash": "",
-      "last_sent": 1797744507.3618984,
+      "last_sent": 1797832792.123124,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3227,10 +3146,10 @@
     },
     "https://simonwillison.net/2026/Dec/19/datasette-io": {
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "normalized_title": "how datasette io are built on top of datasette",
+      "title": "Production Application Architecture: Baked Data Pattern with MacWhisper and Claude Code",
+      "normalized_title": "production application architecture",
       "content_hash": "",
-      "last_sent": 1797744507.3619237,
+      "last_sent": 1797832792.1231124,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3240,6 +3159,105 @@
       "normalized_title": "how datasette io are built on top of datasette",
       "content_hash": "",
       "last_sent": 1797744507.3619237,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://arxiv.org/abs/2612.29645": {
+      "url": "https://arxiv.org/abs/2612.29645",
+      "title": "NVIDIA Open Computer Agent (NOCA): Decoupling Proposal from Execution Authority for Secure OS Agents",
+      "normalized_title": "nvidia open computer agent",
+      "content_hash": "",
+      "last_sent": 1797832792.1230195,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:nvidia open computer agent": {
+      "url": "https://arxiv.org/abs/2612.29645",
+      "title": "NVIDIA Open Computer Agent (NOCA): Decoupling Proposal from Execution Authority for Secure OS Agents",
+      "normalized_title": "nvidia open computer agent",
+      "content_hash": "",
+      "last_sent": 1797832792.1230195,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.30448": {
+      "url": "https://huggingface.co/papers/2612.30448",
+      "title": "PITA: Codec-Free Multimodal Flow Matching Operating in Raw Pixel Space",
+      "normalized_title": "pita codec",
+      "content_hash": "",
+      "last_sent": 1797832792.1230595,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:pita codec": {
+      "url": "https://huggingface.co/papers/2612.30448",
+      "title": "PITA: Codec-Free Multimodal Flow Matching Operating in Raw Pixel Space",
+      "normalized_title": "pita codec",
+      "content_hash": "",
+      "last_sent": 1797832792.1230595,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.12272": {
+      "url": "https://huggingface.co/papers/2612.12272",
+      "title": "Ablation Study Demystifies 'Thinking With Images' Reasoning Gains in Vision-Language Models",
+      "normalized_title": "ablation study demystifies thinking with images reasoning gains in vision",
+      "content_hash": "",
+      "last_sent": 1797832792.1230712,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:ablation study demystifies thinking with images reasoning gains in vision": {
+      "url": "https://huggingface.co/papers/2612.12272",
+      "title": "Ablation Study Demystifies 'Thinking With Images' Reasoning Gains in Vision-Language Models",
+      "normalized_title": "ablation study demystifies thinking with images reasoning gains in vision",
+      "content_hash": "",
+      "last_sent": 1797832792.1230712,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.29867": {
+      "url": "https://huggingface.co/papers/2612.29867",
+      "title": "Drift-WAM: Low-Latency One-Step Action Sampling for World-Action Models",
+      "normalized_title": "drift wam low latency one step action sampling for world",
+      "content_hash": "",
+      "last_sent": 1797832792.1230865,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:drift wam low latency one step action sampling for world": {
+      "url": "https://huggingface.co/papers/2612.29867",
+      "title": "Drift-WAM: Low-Latency One-Step Action Sampling for World-Action Models",
+      "normalized_title": "drift wam low latency one step action sampling for world",
+      "content_hash": "",
+      "last_sent": 1797832792.1230865,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": {
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "title": "Datasette-Lite Released as Reusable Web Component via WebAssembly and Pyodide",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1797832792.1231027,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:production application architecture": {
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "title": "Production Application Architecture: Baked Data Pattern with MacWhisper and Claude Code",
+      "normalized_title": "production application architecture",
+      "content_hash": "",
+      "last_sent": 1797832792.1231124,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:empirical divide in ai adoption high feedback coding loops vs open": {
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "title": "Empirical Divide in AI Adoption: High-Feedback Coding Loops vs. Open-Ended Text Generation",
+      "normalized_title": "empirical divide in ai adoption high feedback coding loops vs open",
+      "content_hash": "",
+      "last_sent": 1797832792.123124,
       "digest_type": "morning",
       "score": 0.0
     }
