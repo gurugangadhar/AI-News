@@ -1,13 +1,9 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796633016.775168,
-    "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796633016.7751431,
     "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
     "https://latent.space/p/aisys": 1796727986.3416457,
-    "https://huggingface.co/papers/2612.02298": 1796633016.7751331,
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
-    "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796633016.7751784,
     "https://huggingface.co/blog/harness-adapters-for-all": 1796773234.825405,
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796816877.4757557,
     "https://huggingface.co/papers/2612.07612": 1796696594.6138852,
@@ -162,14 +158,21 @@
     "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797787652.6497362,
     "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797700456.4418793,
     "https://huggingface.co/papers/2612.27739": 1797744507.361895,
-    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797832792.1231327,
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797887570.160999,
     "https://openai.com/index/introducing-gpt-live-1-2": 1797744507.3619196,
-    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797832792.1231186,
+    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797887570.1610355,
     "https://arxiv.org/abs/2612.29645": 1797832792.1230488,
     "https://huggingface.co/papers/2612.30448": 1797832792.123066,
     "https://huggingface.co/papers/2612.12272": 1797832792.123079,
     "https://huggingface.co/papers/2612.29867": 1797832792.1230955,
-    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": 1797832792.1231074
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": 1797887570.1610203,
+    "https://openai.com/index/voyager": 1797887570.1608894,
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": 1797887570.1609144,
+    "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6": 1797887570.1609356,
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": 1797887570.1609538,
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": 1797887570.1609695,
+    "https://anthropic.com/news/updating-claudes-constitution": 1797887570.1609852,
+    "https://simonwillison.net/2026/Dec/21/datasette-files": 1797887570.1610477
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -208,24 +211,6 @@
       "content_hash": "",
       "last_sent": 1797329611.5779297,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "normalized_title": "joint statement from openai and anthropic on recent advances in cryptography",
-      "content_hash": "",
-      "last_sent": 1796633016.7751632,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/5/datasette-agent": {
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "normalized_title": "datasette agent",
-      "content_hash": "",
-      "last_sent": 1796633016.7751389,
-      "digest_type": "morning",
       "score": 0.0
     },
     "title:datasette agent": {
@@ -273,24 +258,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2612.02298": {
-      "url": "https://huggingface.co/papers/2612.02298",
-      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents (11 upvotes)",
-      "normalized_title": "webrelay plan first synthesis of verifiable long",
-      "content_hash": "",
-      "last_sent": 1796633016.7751215,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:webrelay plan first synthesis of verifiable long": {
-      "url": "https://huggingface.co/papers/2612.02298",
-      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents (11 upvotes)",
-      "normalized_title": "webrelay plan first synthesis of verifiable long",
-      "content_hash": "",
-      "last_sent": 1796633016.7751215,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -307,33 +274,6 @@
       "content_hash": "",
       "last_sent": 1796727986.3416889,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:joint statement from openai and anthropic on recent advances in cryptography": {
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "normalized_title": "joint statement from openai and anthropic on recent advances in cryptography",
-      "content_hash": "",
-      "last_sent": 1796633016.7751632,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/6/datasette-apps": {
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "normalized_title": "datasette apps build custom html js apps against your data in datasette",
-      "content_hash": "",
-      "last_sent": 1796633016.7751727,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette apps build custom html js apps against your data in datasette": {
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "normalized_title": "datasette apps build custom html js apps against your data in datasette",
-      "content_hash": "",
-      "last_sent": 1796633016.7751727,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/blog/harness-adapters-for-all": {
@@ -3110,10 +3050,10 @@
     },
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": {
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "title": "Empirical Divide in AI Adoption: High-Feedback Coding Loops vs. Open-Ended Text Generation",
-      "normalized_title": "empirical divide in ai adoption high feedback coding loops vs open",
+      "title": "Quoting Maciej Cegłowski",
+      "normalized_title": "quoting maciej cegłowski",
       "content_hash": "",
-      "last_sent": 1797832792.123124,
+      "last_sent": 1797887570.1609921,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3122,7 +3062,7 @@
       "title": "Quoting Maciej Cegłowski",
       "normalized_title": "quoting maciej cegłowski",
       "content_hash": "",
-      "last_sent": 1797744507.3618984,
+      "last_sent": 1797887570.1609921,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3146,10 +3086,10 @@
     },
     "https://simonwillison.net/2026/Dec/19/datasette-io": {
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
-      "title": "Production Application Architecture: Baked Data Pattern with MacWhisper and Claude Code",
-      "normalized_title": "production application architecture",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "normalized_title": "how datasette io are built on top of datasette",
       "content_hash": "",
-      "last_sent": 1797832792.1231124,
+      "last_sent": 1797887570.1610274,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3158,7 +3098,7 @@
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "normalized_title": "how datasette io are built on top of datasette",
       "content_hash": "",
-      "last_sent": 1797744507.3619237,
+      "last_sent": 1797887570.1610274,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3236,10 +3176,10 @@
     },
     "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": {
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
-      "title": "Datasette-Lite Released as Reusable Web Component via WebAssembly and Pyodide",
-      "normalized_title": "datasette",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "normalized_title": "the datasette lite web component",
       "content_hash": "",
-      "last_sent": 1797832792.1231027,
+      "last_sent": 1797887570.1610112,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3258,6 +3198,141 @@
       "normalized_title": "empirical divide in ai adoption high feedback coding loops vs open",
       "content_hash": "",
       "last_sent": 1797832792.123124,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/voyager": {
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "normalized_title": "introducing openai voyager",
+      "content_hash": "",
+      "last_sent": 1797887570.1608646,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:introducing openai voyager": {
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "normalized_title": "introducing openai voyager",
+      "content_hash": "",
+      "last_sent": 1797887570.1608646,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": {
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "normalized_title": "how y combinator reinvented itself for ai jared friedman y combinator",
+      "content_hash": "",
+      "last_sent": 1797887570.1609018,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how y combinator reinvented itself for ai jared friedman y combinator": {
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "normalized_title": "how y combinator reinvented itself for ai jared friedman y combinator",
+      "content_hash": "",
+      "last_sent": 1797887570.1609018,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6": {
+      "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+      "normalized_title": "claude opus 5 6 and claude sonnet 5 6 are now available in devin",
+      "content_hash": "",
+      "last_sent": 1797887570.1609259,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:claude opus 5 6 and claude sonnet 5 6 are now available in devin": {
+      "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+      "normalized_title": "claude opus 5 6 and claude sonnet 5 6 are now available in devin",
+      "content_hash": "",
+      "last_sent": 1797887570.1609259,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "normalized_title": "up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters",
+      "content_hash": "",
+      "last_sent": 1797887570.160945,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters": {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "normalized_title": "up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters",
+      "content_hash": "",
+      "last_sent": 1797887570.160945,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "normalized_title": "from prompt to action",
+      "content_hash": "",
+      "last_sent": 1797887570.1609626,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:from prompt to action": {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "normalized_title": "from prompt to action",
+      "content_hash": "",
+      "last_sent": 1797887570.1609626,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://anthropic.com/news/updating-claudes-constitution": {
+      "url": "https://anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "normalized_title": "updating claude s constitution",
+      "content_hash": "",
+      "last_sent": 1797887570.1609762,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:updating claude s constitution": {
+      "url": "https://anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "normalized_title": "updating claude s constitution",
+      "content_hash": "",
+      "last_sent": 1797887570.1609762,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the datasette lite web component": {
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "normalized_title": "the datasette lite web component",
+      "content_hash": "",
+      "last_sent": 1797887570.1610112,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/21/datasette-files": {
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "normalized_title": "datasette files",
+      "content_hash": "",
+      "last_sent": 1797887570.161043,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette files": {
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "normalized_title": "datasette files",
+      "content_hash": "",
+      "last_sent": 1797887570.161043,
       "digest_type": "morning",
       "score": 0.0
     }
