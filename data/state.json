@@ -1,17 +1,13 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": 1796696594.6138344,
     "https://latent.space/p/aisys": 1796727986.3416457,
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells": 1796727986.3416944,
     "https://huggingface.co/blog/harness-adapters-for-all": 1796773234.825405,
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796816877.4757557,
-    "https://huggingface.co/papers/2612.07612": 1796696594.6138852,
-    "https://latent.space/p/multiply": 1796696594.6139097,
     "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796816877.475844,
     "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796773234.8254797,
     "https://simonwillison.net/2026/Dec/7/llm": 1796773234.825492,
-    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796696594.613983,
     "https://huggingface.co/papers/2612.07500": 1796727986.3416765,
     "https://devin.ai/blog/red-teaming": 1796727986.341685,
     "https://huggingface.co/blog/ssh-post-quantum": 1796816877.475852,
@@ -172,7 +168,16 @@
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": 1797887570.1609538,
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": 1797887570.1609695,
     "https://anthropic.com/news/updating-claudes-constitution": 1797887570.1609852,
-    "https://simonwillison.net/2026/Dec/21/datasette-files": 1797887570.1610477
+    "https://simonwillison.net/2026/Dec/21/datasette-files": 1797887570.1610477,
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6": 1797922451.3935642,
+    "https://latent.space/p/yc-ai": 1797922451.3935893,
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98": 1797922451.3936014,
+    "https://simonwillison.net/2026/Dec/21/claude-5-6": 1797922451.393611,
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": 1797922451.3936222,
+    "https://openai.com/index/next-generation-game-development": 1797922451.3936336,
+    "https://openai.com/index/gpt-ada-physics": 1797922451.393643,
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis": 1797922451.3936586,
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": 1797922451.3936677
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -219,24 +224,6 @@
       "normalized_title": "datasette agent",
       "content_hash": "",
       "last_sent": 1797455860.2388914,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": {
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
-      "content_hash": "",
-      "last_sent": 1796696594.6138027,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:neurips 2026 preview alphaxiv s top 100 papers of 2026": {
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "normalized_title": "neurips 2026 preview alphaxiv s top 100 papers of 2026",
-      "content_hash": "",
-      "last_sent": 1796696594.6138027,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -312,42 +299,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/papers/2612.07612": {
-      "url": "https://huggingface.co/papers/2612.07612",
-      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance (1 upvotes)",
-      "normalized_title": "blip live jev learning jev",
-      "content_hash": "",
-      "last_sent": 1796696594.6138763,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:blip live jev learning jev": {
-      "url": "https://huggingface.co/papers/2612.07612",
-      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance (1 upvotes)",
-      "normalized_title": "blip live jev learning jev",
-      "content_hash": "",
-      "last_sent": 1796696594.6138763,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/multiply": {
-      "url": "https://latent.space/p/multiply",
-      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "normalized_title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
-      "content_hash": "",
-      "last_sent": 1796696594.613894,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:robotics for personal cell therapy with batch size 1 fred parietti multiply labs": {
-      "url": "https://latent.space/p/multiply",
-      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "normalized_title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
-      "content_hash": "",
-      "last_sent": 1796696594.613894,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://blogs.nvidia.com/blog/neurips-open-models-research": {
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -399,15 +350,6 @@
       "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
       "content_hash": "",
       "last_sent": 1796773234.8254848,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-      "title": "datasette-llm 0.3a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1796696594.6139786,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2968,12 +2910,12 @@
       "score": 0.0
     },
     "title:looped transformers qwen4 on the dgx spark and the open": {
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
       "content_hash": "",
-      "last_sent": 1797787652.6497018,
-      "digest_type": "evening",
+      "last_sent": 1797922451.393617,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://research.google/blog/mathematical-proof-discovery-with-gemini": {
@@ -3333,6 +3275,159 @@
       "normalized_title": "datasette files",
       "content_hash": "",
       "last_sent": 1797887570.161043,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "normalized_title": "claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy",
+      "content_hash": "",
+      "last_sent": 1797922451.393535,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy": {
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "normalized_title": "claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy",
+      "content_hash": "",
+      "last_sent": 1797922451.393535,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/yc-ai": {
+      "url": "https://latent.space/p/yc-ai",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "normalized_title": "how y combinator reinvented itself for ai jared friedman",
+      "content_hash": "",
+      "last_sent": 1797922451.3935769,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:how y combinator reinvented itself for ai jared friedman": {
+      "url": "https://latent.space/p/yc-ai",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "normalized_title": "how y combinator reinvented itself for ai jared friedman",
+      "content_hash": "",
+      "last_sent": 1797922451.3935769,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98": {
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "title": "Highlights from Git 2.98",
+      "normalized_title": "highlights from git 2 98",
+      "content_hash": "",
+      "last_sent": 1797922451.3935976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:highlights from git 2 98": {
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "title": "Highlights from Git 2.98",
+      "normalized_title": "highlights from git 2 98",
+      "content_hash": "",
+      "last_sent": 1797922451.3935976,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/21/claude-5-6": {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "normalized_title": "claude 5 6 sonnet and opus provided anthropic will let them work for you",
+      "content_hash": "",
+      "last_sent": 1797922451.3936057,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:claude 5 6 sonnet and opus provided anthropic will let them work for you": {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "normalized_title": "claude 5 6 sonnet and opus provided anthropic will let them work for you",
+      "content_hash": "",
+      "last_sent": 1797922451.3936057,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
+      "content_hash": "",
+      "last_sent": 1797922451.393617,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/next-generation-game-development": {
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "normalized_title": "the next generation of game development",
+      "content_hash": "",
+      "last_sent": 1797922451.393629,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the next generation of game development": {
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "normalized_title": "the next generation of game development",
+      "content_hash": "",
+      "last_sent": 1797922451.393629,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://openai.com/index/gpt-ada-physics": {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "normalized_title": "gpt ada helps physicists make progress on decades",
+      "content_hash": "",
+      "last_sent": 1797922451.3936377,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:gpt ada helps physicists make progress on decades": {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "normalized_title": "gpt ada helps physicists make progress on decades",
+      "content_hash": "",
+      "last_sent": 1797922451.3936377,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "title": "Quoting Artificial Analysis",
+      "normalized_title": "quoting artificial analysis",
+      "content_hash": "",
+      "last_sent": 1797922451.3936546,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting artificial analysis": {
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "title": "Quoting Artificial Analysis",
+      "normalized_title": "quoting artificial analysis",
+      "content_hash": "",
+      "last_sent": 1797922451.3936546,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "normalized_title": "is it still worth learning to code in the age of ai",
+      "content_hash": "",
+      "last_sent": 1797922451.3936622,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:is it still worth learning to code in the age of ai": {
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "normalized_title": "is it still worth learning to code in the age of ai",
+      "content_hash": "",
+      "last_sent": 1797922451.3936622,
       "digest_type": "morning",
       "score": 0.0
     }
