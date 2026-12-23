@@ -1,23 +1,12 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796816877.4757557,
-    "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796816877.475844,
-    "https://huggingface.co/blog/ssh-post-quantum": 1796816877.475852,
-    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796816877.4758193,
     "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796873067.6282654,
     "https://latent.space/p/apify": 1796873067.628288,
     "https://latent.space/p/time-travel": 1796873067.6283062,
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796873067.6283545,
     "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796913656.7541804,
-    "https://devin.ai/blog/opensysml": 1796816877.4757776,
-    "https://huggingface.co/papers/2610.37599": 1796816877.475786,
-    "https://simonwillison.net/2026/Dec/9/datasette": 1796816877.4757922,
     "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": 1796913656.7542188,
-    "https://openai.com/index/vulnerability-response-with-ai": 1796816877.4758348,
-    "https://openai.com/index/millennium-expands-openai-access": 1796816877.4758592,
-    "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796816877.4758666,
-    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796816877.475874,
     "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": 1796873067.62825,
     "https://huggingface.co/blog/recall-eval": 1796873067.6283193,
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": 1796873067.6283374,
@@ -167,13 +156,18 @@
     "https://openai.com/index/gpt-ada-physics": 1797922451.393643,
     "https://simonwillison.net/2026/Dec/21/artificial-analysis": 1797922451.3936586,
     "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": 1798006948.001822,
-    "https://openai.com/index/chatgpt-financial-services-updates": 1797967886.7153344,
-    "https://openai.com/index/openai-safety-cases-update": 1797967886.7153623,
-    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1797967886.7153692,
+    "https://openai.com/index/chatgpt-financial-services-updates": 1798053129.1210136,
+    "https://openai.com/index/openai-safety-cases-update": 1798053129.1210306,
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1798053129.1210504,
     "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": 1798006948.001753,
     "https://huggingface.co/papers/2612.33016": 1798006948.0017674,
     "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": 1798006948.0018384,
-    "https://simonwillison.net/2026/Dec/22/datasette-export-database": 1798006948.001848
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database": 1798006948.001848,
+    "https://latent.space/p/openai-agentic-modes": 1798053129.1210427,
+    "https://openai.com/index/animating-worlds": 1798053129.1210558,
+    "https://latent.space/p/ainews-openhands-micro1": 1798053129.1210637,
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798053129.1210697,
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": 1798053129.1210816
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -221,78 +215,6 @@
       "content_hash": "",
       "last_sent": 1797455860.2388914,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "normalized_title": "copilot fusion 1 among coding agents at one",
-      "content_hash": "",
-      "last_sent": 1796816877.4757295,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:copilot fusion 1 among coding agents at one": {
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "normalized_title": "copilot fusion 1 among coding agents at one",
-      "content_hash": "",
-      "last_sent": 1796816877.4757295,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/neurips-open-models-research": {
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "normalized_title": "nvidia open models invite researchers to break ground across fields",
-      "content_hash": "",
-      "last_sent": 1796816877.475839,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:nvidia open models invite researchers to break ground across fields": {
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "normalized_title": "nvidia open models invite researchers to break ground across fields",
-      "content_hash": "",
-      "last_sent": 1796816877.475839,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ssh-post-quantum": {
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "title": "Post-quantum SSH on the Hub",
-      "normalized_title": "post",
-      "content_hash": "",
-      "last_sent": 1796816877.4758482,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:post": {
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "title": "Post-quantum SSH on the Hub",
-      "normalized_title": "post",
-      "content_hash": "",
-      "last_sent": 1796816877.4758482,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": {
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
-      "content_hash": "",
-      "last_sent": 1796816877.4758132,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:top 100 papers of 2026 and neurips 2026 field report": {
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "normalized_title": "top 100 papers of 2026 and neurips 2026 field report",
-      "content_hash": "",
-      "last_sent": 1796816877.4758132,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": {
@@ -385,60 +307,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://devin.ai/blog/opensysml": {
-      "url": "https://devin.ai/blog/opensysml",
-      "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
-      "normalized_title": "systems engineering at a new pace with openmbee nasa jpl devin",
-      "content_hash": "",
-      "last_sent": 1796816877.4757721,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:systems engineering at a new pace with openmbee nasa jpl devin": {
-      "url": "https://devin.ai/blog/opensysml",
-      "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
-      "normalized_title": "systems engineering at a new pace with openmbee nasa jpl devin",
-      "content_hash": "",
-      "last_sent": 1796816877.4757721,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2610.37599": {
-      "url": "https://huggingface.co/papers/2610.37599",
-      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
-      "normalized_title": "moi bench",
-      "content_hash": "",
-      "last_sent": 1796816877.475782,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:moi bench": {
-      "url": "https://huggingface.co/papers/2610.37599",
-      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
-      "normalized_title": "moi bench",
-      "content_hash": "",
-      "last_sent": 1796816877.475782,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/9/datasette": {
-      "url": "https://simonwillison.net/2026/Dec/9/datasette",
-      "title": "datasette 1.0a48",
-      "normalized_title": "datasette 1 0a48",
-      "content_hash": "",
-      "last_sent": 1796816877.4757893,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:datasette 1 0a48": {
-      "url": "https://simonwillison.net/2026/Dec/9/datasette",
-      "title": "datasette 1.0a48",
-      "normalized_title": "datasette 1 0a48",
-      "content_hash": "",
-      "last_sent": 1796816877.4757893,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": {
       "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
       "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
@@ -454,78 +322,6 @@
       "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
       "content_hash": "",
       "last_sent": 1796913656.7542098,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/vulnerability-response-with-ai": {
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "normalized_title": "scaling a coordinated response to critical vulnerabilities",
-      "content_hash": "",
-      "last_sent": 1796816877.4758303,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:scaling a coordinated response to critical vulnerabilities": {
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "normalized_title": "scaling a coordinated response to critical vulnerabilities",
-      "content_hash": "",
-      "last_sent": 1796816877.4758303,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/millennium-expands-openai-access": {
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "normalized_title": "millennium expands access to openai models and expertise",
-      "content_hash": "",
-      "last_sent": 1796816877.4758558,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:millennium expands access to openai models and expertise": {
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "normalized_title": "millennium expands access to openai models and expertise",
-      "content_hash": "",
-      "last_sent": 1796816877.4758558,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/9/dbshare-town": {
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "normalized_title": "dbshare town publishes sqlite databases via at protocol and bluesky",
-      "content_hash": "",
-      "last_sent": 1796816877.4758627,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:dbshare town publishes sqlite databases via at protocol and bluesky": {
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "normalized_title": "dbshare town publishes sqlite databases via at protocol and bluesky",
-      "content_hash": "",
-      "last_sent": 1796816877.4758627,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": {
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "normalized_title": "the datasette json api",
-      "content_hash": "",
-      "last_sent": 1796816877.475871,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:the datasette json api": {
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "normalized_title": "the datasette json api",
-      "content_hash": "",
-      "last_sent": 1796816877.475871,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3234,7 +3030,7 @@
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "normalized_title": "the new chatgpt for financial services gets smarter with gpt",
       "content_hash": "",
-      "last_sent": 1797967886.7153172,
+      "last_sent": 1798053129.1209903,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3243,7 +3039,7 @@
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "normalized_title": "the new chatgpt for financial services gets smarter with gpt",
       "content_hash": "",
-      "last_sent": 1797967886.7153172,
+      "last_sent": 1798053129.1209903,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3252,7 +3048,7 @@
       "title": "An update on OpenAI’s approach to safety cases",
       "normalized_title": "an update on openai s approach to safety cases",
       "content_hash": "",
-      "last_sent": 1797967886.7153547,
+      "last_sent": 1798053129.1210206,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3261,7 +3057,7 @@
       "title": "An update on OpenAI’s approach to safety cases",
       "normalized_title": "an update on openai s approach to safety cases",
       "content_hash": "",
-      "last_sent": 1797967886.7153547,
+      "last_sent": 1798053129.1210206,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3270,7 +3066,7 @@
       "title": "Bringing real-time security oversight to AI agents",
       "normalized_title": "bringing real",
       "content_hash": "",
-      "last_sent": 1797967886.7153661,
+      "last_sent": 1798053129.121047,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3279,7 +3075,7 @@
       "title": "Bringing real-time security oversight to AI agents",
       "normalized_title": "bringing real",
       "content_hash": "",
-      "last_sent": 1797967886.7153661,
+      "last_sent": 1798053129.121047,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3353,6 +3149,96 @@
       "content_hash": "",
       "last_sent": 1798006948.0018442,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/openai-agentic-modes": {
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "normalized_title": "openai best practices for persistent mode skydive and dots",
+      "content_hash": "",
+      "last_sent": 1798053129.1210384,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:openai best practices for persistent mode skydive and dots": {
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "normalized_title": "openai best practices for persistent mode skydive and dots",
+      "content_hash": "",
+      "last_sent": 1798053129.1210384,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://openai.com/index/animating-worlds": {
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "normalized_title": "animating worlds",
+      "content_hash": "",
+      "last_sent": 1798053129.121054,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:animating worlds": {
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "normalized_title": "animating worlds",
+      "content_hash": "",
+      "last_sent": 1798053129.121054,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-openhands-micro1": {
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "title": "[AINews] The $100M market for your company's data",
+      "normalized_title": "the 100m market for your company s data",
+      "content_hash": "",
+      "last_sent": 1798053129.1210594,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the 100m market for your company s data": {
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "title": "[AINews] The $100M market for your company's data",
+      "normalized_title": "the 100m market for your company s data",
+      "content_hash": "",
+      "last_sent": 1798053129.1210594,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "title": "Quoting Boris Cherny",
+      "normalized_title": "quoting boris cherny",
+      "content_hash": "",
+      "last_sent": 1798053129.1210675,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:quoting boris cherny": {
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "title": "Quoting Boris Cherny",
+      "normalized_title": "quoting boris cherny",
+      "content_hash": "",
+      "last_sent": 1798053129.1210675,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "title": "llm-anthropic 0.32",
+      "normalized_title": "llm",
+      "content_hash": "",
+      "last_sent": 1798053129.121078,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:llm": {
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "title": "llm-anthropic 0.32",
+      "normalized_title": "llm",
+      "content_hash": "",
+      "last_sent": 1798053129.121078,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
