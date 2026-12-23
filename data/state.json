@@ -1,20 +1,14 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://huggingface.co/blog/harness-adapters-for-all": 1796773234.825405,
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": 1796816877.4757557,
     "https://blogs.nvidia.com/blog/neurips-open-models-research": 1796816877.475844,
-    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796773234.8254797,
-    "https://simonwillison.net/2026/Dec/7/llm": 1796773234.825492,
     "https://huggingface.co/blog/ssh-post-quantum": 1796816877.475852,
     "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report": 1796816877.4758193,
-    "https://huggingface.co/blog/allenai/specter3": 1796773234.825394,
     "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": 1796873067.6282654,
     "https://latent.space/p/apify": 1796873067.628288,
     "https://latent.space/p/time-travel": 1796873067.6283062,
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": 1796873067.6283545,
-    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": 1796773234.8254628,
-    "https://simonwillison.net/2026/Dec/8/earshot": 1796773234.8255007,
     "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796913656.7541804,
     "https://devin.ai/blog/opensysml": 1796816877.4757776,
     "https://huggingface.co/papers/2610.37599": 1796816877.475786,
@@ -161,21 +155,25 @@
     "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": 1797967886.7153485,
     "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6": 1797967886.7153776,
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": 1797967886.7153869,
-    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": 1797887570.1609695,
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": 1798006948.0017812,
     "https://anthropic.com/news/updating-claudes-constitution": 1797887570.1609852,
     "https://simonwillison.net/2026/Dec/21/datasette-files": 1797967886.7154102,
-    "https://latent.space/p/ainews-claude-opus-sonnet-5-6": 1797922451.3935642,
-    "https://latent.space/p/yc-ai": 1797922451.3935893,
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6": 1798006948.0017111,
+    "https://latent.space/p/yc-ai": 1798006948.001737,
     "https://blog.github.com/open-source/git/highlights-from-git-2-98": 1797922451.3936014,
     "https://simonwillison.net/2026/Dec/21/claude-5-6": 1797922451.393611,
-    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": 1797922451.3936222,
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": 1798006948.0017922,
     "https://openai.com/index/next-generation-game-development": 1797922451.3936336,
     "https://openai.com/index/gpt-ada-physics": 1797922451.393643,
     "https://simonwillison.net/2026/Dec/21/artificial-analysis": 1797922451.3936586,
-    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": 1797922451.3936677,
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": 1798006948.001822,
     "https://openai.com/index/chatgpt-financial-services-updates": 1797967886.7153344,
     "https://openai.com/index/openai-safety-cases-update": 1797967886.7153623,
-    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1797967886.7153692
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1797967886.7153692,
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": 1798006948.001753,
+    "https://huggingface.co/papers/2612.33016": 1798006948.0017674,
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": 1798006948.0018384,
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database": 1798006948.001848
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -225,24 +223,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/blog/harness-adapters-for-all": {
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "title": "Harness Adapters for All, Now!",
-      "normalized_title": "harness adapters for all now",
-      "content_hash": "",
-      "last_sent": 1796773234.8253987,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:harness adapters for all now": {
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "title": "Harness Adapters for All, Now!",
-      "normalized_title": "harness adapters for all now",
-      "content_hash": "",
-      "last_sent": 1796773234.8253987,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -279,42 +259,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/7/transcribe-2": {
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "normalized_title": "a web app for running live transcription through cohere transcribe 2",
-      "content_hash": "",
-      "last_sent": 1796773234.825473,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:a web app for running live transcription through cohere transcribe 2": {
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "normalized_title": "a web app for running live transcription through cohere transcribe 2",
-      "content_hash": "",
-      "last_sent": 1796773234.825473,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/7/llm": {
-      "url": "https://simonwillison.net/2026/Dec/7/llm",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
-      "content_hash": "",
-      "last_sent": 1796773234.8254848,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the llm cli tool with reasoning openai endpoints and integration with datasette": {
-      "url": "https://simonwillison.net/2026/Dec/7/llm",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "normalized_title": "the llm cli tool with reasoning openai endpoints and integration with datasette",
-      "content_hash": "",
-      "last_sent": 1796773234.8254848,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://huggingface.co/blog/ssh-post-quantum": {
       "url": "https://huggingface.co/blog/ssh-post-quantum",
       "title": "Post-quantum SSH on the Hub",
@@ -349,24 +293,6 @@
       "content_hash": "",
       "last_sent": 1796816877.4758132,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/specter3": {
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "normalized_title": "specter3",
-      "content_hash": "",
-      "last_sent": 1796773234.8253727,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:specter3": {
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "normalized_title": "specter3",
-      "content_hash": "",
-      "last_sent": 1796773234.8253727,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate": {
@@ -438,42 +364,6 @@
       "normalized_title": "perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia",
       "content_hash": "",
       "last_sent": 1796873067.6283464,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "normalized_title": "nano banana 3 brings precise creative control to your images",
-      "content_hash": "",
-      "last_sent": 1796773234.8254583,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:nano banana 3 brings precise creative control to your images": {
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "normalized_title": "nano banana 3 brings precise creative control to your images",
-      "content_hash": "",
-      "last_sent": 1796773234.8254583,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/8/earshot": {
-      "url": "https://simonwillison.net/2026/Dec/8/earshot",
-      "title": "Earshot: speech to text that stays on your device",
-      "normalized_title": "earshot",
-      "content_hash": "",
-      "last_sent": 1796773234.8254976,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:earshot": {
-      "url": "https://simonwillison.net/2026/Dec/8/earshot",
-      "title": "Earshot: speech to text that stays on your device",
-      "normalized_title": "earshot",
-      "content_hash": "",
-      "last_sent": 1796773234.8254976,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2822,7 +2712,7 @@
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
       "content_hash": "",
-      "last_sent": 1797922451.393617,
+      "last_sent": 1798006948.0017858,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3128,7 +3018,7 @@
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "normalized_title": "from prompt to action",
       "content_hash": "",
-      "last_sent": 1797887570.1609626,
+      "last_sent": 1798006948.0017762,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3137,7 +3027,7 @@
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "normalized_title": "from prompt to action",
       "content_hash": "",
-      "last_sent": 1797887570.1609626,
+      "last_sent": 1798006948.0017762,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3191,7 +3081,7 @@
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "normalized_title": "claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy",
       "content_hash": "",
-      "last_sent": 1797922451.393535,
+      "last_sent": 1798006948.001681,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3200,7 +3090,7 @@
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "normalized_title": "claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy",
       "content_hash": "",
-      "last_sent": 1797922451.393535,
+      "last_sent": 1798006948.001681,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3209,7 +3099,7 @@
       "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
       "normalized_title": "how y combinator reinvented itself for ai jared friedman",
       "content_hash": "",
-      "last_sent": 1797922451.3935769,
+      "last_sent": 1798006948.0017245,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3218,7 +3108,7 @@
       "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
       "normalized_title": "how y combinator reinvented itself for ai jared friedman",
       "content_hash": "",
-      "last_sent": 1797922451.3935769,
+      "last_sent": 1798006948.0017245,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3263,7 +3153,7 @@
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "normalized_title": "looped transformers qwen4 on the dgx spark and the open",
       "content_hash": "",
-      "last_sent": 1797922451.393617,
+      "last_sent": 1798006948.0017858,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3326,7 +3216,7 @@
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
       "normalized_title": "is it still worth learning to code in the age of ai",
       "content_hash": "",
-      "last_sent": 1797922451.3936622,
+      "last_sent": 1798006948.001816,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3335,7 +3225,7 @@
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
       "normalized_title": "is it still worth learning to code in the age of ai",
       "content_hash": "",
-      "last_sent": 1797922451.3936622,
+      "last_sent": 1798006948.001816,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3391,6 +3281,78 @@
       "content_hash": "",
       "last_sent": 1797967886.7153661,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "normalized_title": "what if your data analytics agent can learn in between requests",
+      "content_hash": "",
+      "last_sent": 1798006948.0017467,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:what if your data analytics agent can learn in between requests": {
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "normalized_title": "what if your data analytics agent can learn in between requests",
+      "content_hash": "",
+      "last_sent": 1798006948.0017467,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.33016": {
+      "url": "https://huggingface.co/papers/2612.33016",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "normalized_title": "generalization beyond coding an empirical comparison of coding agents and purpose",
+      "content_hash": "",
+      "last_sent": 1798006948.0017593,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:generalization beyond coding an empirical comparison of coding agents and purpose": {
+      "url": "https://huggingface.co/papers/2612.33016",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "normalized_title": "generalization beyond coding an empirical comparison of coding agents and purpose",
+      "content_hash": "",
+      "last_sent": 1798006948.0017593,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": {
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "normalized_title": "using opentelemetry traces in datasette to fix slow sql",
+      "content_hash": "",
+      "last_sent": 1798006948.0018325,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:using opentelemetry traces in datasette to fix slow sql": {
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "normalized_title": "using opentelemetry traces in datasette to fix slow sql",
+      "content_hash": "",
+      "last_sent": 1798006948.0018325,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database": {
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "title": "datasette-export-database 0.3a3",
+      "normalized_title": "datasette export",
+      "content_hash": "",
+      "last_sent": 1798006948.0018442,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette export": {
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "title": "datasette-export-database 0.3a3",
+      "normalized_title": "datasette export",
+      "content_hash": "",
+      "last_sent": 1798006948.0018442,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
