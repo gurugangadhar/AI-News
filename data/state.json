@@ -1,15 +1,9 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": 1796913656.7541804,
-    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": 1796913656.7542188,
     "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": 1797003022.37824,
     "https://latent.space/p/decision-models-security": 1797003022.3782604,
-    "https://huggingface.co/blog/evaleval-eu-ai-office": 1796913656.7541618,
-    "https://huggingface.co/blog/qvac/transcribepsy2": 1796913656.7541993,
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1797003022.3782876,
-    "https://openai.com/index/violence-interventions-in-chatgpt": 1796913656.7542536,
-    "https://simonwillison.net/2026/Dec/10/donate": 1796913656.7542684,
     "https://simonwillison.net/2026/Dec/10/claude-model-4": 1797003022.3783255,
     "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796968844.4360266,
     "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1797055204.3557777,
@@ -153,16 +147,17 @@
     "https://huggingface.co/papers/2612.33016": 1798006948.0017674,
     "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": 1798093834.5418823,
     "https://simonwillison.net/2026/Dec/22/datasette-export-database": 1798093834.5419009,
-    "https://latent.space/p/openai-agentic-modes": 1798053129.1210427,
-    "https://openai.com/index/animating-worlds": 1798053129.1210558,
-    "https://latent.space/p/ainews-openhands-micro1": 1798053129.1210637,
-    "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798053129.1210697,
+    "https://latent.space/p/openai-agentic-modes": 1798138945.7274067,
+    "https://openai.com/index/animating-worlds": 1798138945.7274194,
+    "https://latent.space/p/ainews-openhands-micro1": 1798138945.727434,
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798138945.7274463,
     "https://simonwillison.net/2026/Dec/22/llm-anthropic": 1798053129.1210816,
     "https://huggingface.co/papers/2612.39286": 1798093834.5418088,
     "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": 1798093834.5418422,
     "https://huggingface.co/papers/2612.39200": 1798093834.5418534,
     "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798093834.541864,
-    "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798093834.5418718
+    "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798093834.5418718,
+    "https://latent.space/p/ainews-agent-oversight": 1798138945.727388
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -212,42 +207,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": {
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "normalized_title": "global models local rivers",
-      "content_hash": "",
-      "last_sent": 1796913656.7541726,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:global models local rivers": {
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "normalized_title": "global models local rivers",
-      "content_hash": "",
-      "last_sent": 1796913656.7541726,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests": {
-      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
-      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
-      "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
-      "content_hash": "",
-      "last_sent": 1796913656.7542098,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:upgrade your declarative workflows for safer more reliable outbound requests": {
-      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
-      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
-      "normalized_title": "upgrade your declarative workflows for safer more reliable outbound requests",
-      "content_hash": "",
-      "last_sent": 1796913656.7542098,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
       "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
@@ -284,42 +243,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/evaleval-eu-ai-office": {
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "normalized_title": "open standardized reporting for the eu ai office s harmful manipulation evaluations",
-      "content_hash": "",
-      "last_sent": 1796913656.7541482,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:open standardized reporting for the eu ai office s harmful manipulation evaluations": {
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "normalized_title": "open standardized reporting for the eu ai office s harmful manipulation evaluations",
-      "content_hash": "",
-      "last_sent": 1796913656.7541482,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/qvac/transcribepsy2": {
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "normalized_title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
-      "content_hash": "",
-      "last_sent": 1796913656.7541885,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu": {
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "normalized_title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
-      "content_hash": "",
-      "last_sent": 1796913656.7541885,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -335,42 +258,6 @@
       "normalized_title": "alphafold kinome",
       "content_hash": "",
       "last_sent": 1797003022.3782835,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/violence-interventions-in-chatgpt": {
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "normalized_title": "openai and moonshot partner to introduce earlier interventions to help prevent violence",
-      "content_hash": "",
-      "last_sent": 1796913656.7542434,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:openai and moonshot partner to introduce earlier interventions to help prevent violence": {
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "normalized_title": "openai and moonshot partner to introduce earlier interventions to help prevent violence",
-      "content_hash": "",
-      "last_sent": 1796913656.7542434,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/10/donate": {
-      "url": "https://simonwillison.net/2026/Dec/10/donate",
-      "title": "PSF Fundraiser campaign for 2026",
-      "normalized_title": "psf fundraiser campaign for 2026",
-      "content_hash": "",
-      "last_sent": 1796913656.7542634,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:psf fundraiser campaign for 2026": {
-      "url": "https://simonwillison.net/2026/Dec/10/donate",
-      "title": "PSF Fundraiser campaign for 2026",
-      "normalized_title": "psf fundraiser campaign for 2026",
-      "content_hash": "",
-      "last_sent": 1796913656.7542634,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2971,7 +2858,7 @@
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
       "normalized_title": "openai best practices for persistent mode skydive and dots",
       "content_hash": "",
-      "last_sent": 1798053129.1210384,
+      "last_sent": 1798138945.7273982,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2980,7 +2867,7 @@
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
       "normalized_title": "openai best practices for persistent mode skydive and dots",
       "content_hash": "",
-      "last_sent": 1798053129.1210384,
+      "last_sent": 1798138945.7273982,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2989,7 +2876,7 @@
       "title": "Animating worlds",
       "normalized_title": "animating worlds",
       "content_hash": "",
-      "last_sent": 1798053129.121054,
+      "last_sent": 1798138945.7274148,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2998,7 +2885,7 @@
       "title": "Animating worlds",
       "normalized_title": "animating worlds",
       "content_hash": "",
-      "last_sent": 1798053129.121054,
+      "last_sent": 1798138945.7274148,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3007,7 +2894,7 @@
       "title": "[AINews] The $100M market for your company's data",
       "normalized_title": "the 100m market for your company s data",
       "content_hash": "",
-      "last_sent": 1798053129.1210594,
+      "last_sent": 1798138945.7274253,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3016,7 +2903,7 @@
       "title": "[AINews] The $100M market for your company's data",
       "normalized_title": "the 100m market for your company s data",
       "content_hash": "",
-      "last_sent": 1798053129.1210594,
+      "last_sent": 1798138945.7274253,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3025,7 +2912,7 @@
       "title": "Quoting Boris Cherny",
       "normalized_title": "quoting boris cherny",
       "content_hash": "",
-      "last_sent": 1798053129.1210675,
+      "last_sent": 1798138945.7274415,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3034,7 +2921,7 @@
       "title": "Quoting Boris Cherny",
       "normalized_title": "quoting boris cherny",
       "content_hash": "",
-      "last_sent": 1798053129.1210675,
+      "last_sent": 1798138945.7274415,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -3144,6 +3031,24 @@
       "content_hash": "",
       "last_sent": 1798093834.541868,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-agent-oversight": {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "normalized_title": "agent oversight at openai anthropic and thinking machines",
+      "content_hash": "",
+      "last_sent": 1798138945.7273576,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:agent oversight at openai anthropic and thinking machines": {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "normalized_title": "agent oversight at openai anthropic and thinking machines",
+      "content_hash": "",
+      "last_sent": 1798138945.7273576,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
