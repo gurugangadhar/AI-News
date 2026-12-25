@@ -5,15 +5,11 @@
     "https://latent.space/p/decision-models-security": 1797003022.3782604,
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": 1797003022.3782876,
     "https://simonwillison.net/2026/Dec/10/claude-model-4": 1797003022.3783255,
-    "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796968844.4360266,
     "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1797055204.3557777,
-    "https://anthropic.com/news/risk-report-updates": 1796968844.4360476,
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1797055204.3557882,
     "https://latent.space/p/lovable": 1797055204.3558078,
     "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1797055204.3558283,
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1797055204.355843,
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796968844.436123,
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796968844.4361334,
     "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
@@ -153,11 +149,15 @@
     "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798138945.7274463,
     "https://simonwillison.net/2026/Dec/22/llm-anthropic": 1798053129.1210816,
     "https://huggingface.co/papers/2612.39286": 1798093834.5418088,
-    "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": 1798093834.5418422,
+    "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": 1798180768.5895233,
     "https://huggingface.co/papers/2612.39200": 1798093834.5418534,
     "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798093834.541864,
-    "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798093834.5418718,
-    "https://latent.space/p/ainews-agent-oversight": 1798138945.727388
+    "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798180768.58954,
+    "https://latent.space/p/ainews-agent-oversight": 1798138945.727388,
+    "https://latent.space/p/greptile": 1798180768.589501,
+    "https://huggingface.co/papers/2612.41332": 1798180768.5895126,
+    "https://huggingface.co/papers/2612.39173": 1798180768.5895326,
+    "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798180768.589548
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -279,24 +279,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://huggingface.co/blog/allenai/google-cloud-neurips": {
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "normalized_title": "training the next olmo with google cloud tpus",
-      "content_hash": "",
-      "last_sent": 1796968844.4360108,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:training the next olmo with google cloud tpus": {
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "normalized_title": "training the next olmo with google cloud tpus",
-      "content_hash": "",
-      "last_sent": 1796968844.4360108,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "title": "Reconstructing molecular structures with AI",
@@ -312,24 +294,6 @@
       "normalized_title": "reconstructing molecular structures with ai",
       "content_hash": "",
       "last_sent": 1797055204.3557708,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/news/risk-report-updates": {
-      "url": "https://anthropic.com/news/risk-report-updates",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "normalized_title": "updating the alignment and ai r d risk assessments from our august risk report",
-      "content_hash": "",
-      "last_sent": 1796968844.436041,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:updating the alignment and ai r d risk assessments from our august risk report": {
-      "url": "https://anthropic.com/news/risk-report-updates",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "normalized_title": "updating the alignment and ai r d risk assessments from our august risk report",
-      "content_hash": "",
-      "last_sent": 1796968844.436041,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -402,33 +366,6 @@
       "normalized_title": "accurate robust transcription for real",
       "content_hash": "",
       "last_sent": 1797055204.3558369,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": {
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "normalized_title": "sqlite utils migrations for repeatably applying schema changes to a sqlite database",
-      "content_hash": "",
-      "last_sent": 1796968844.4361148,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:sqlite utils migrations for repeatably applying schema changes to a sqlite database": {
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "normalized_title": "sqlite utils migrations for repeatably applying schema changes to a sqlite database",
-      "content_hash": "",
-      "last_sent": 1796968844.4361148,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils": {
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
-      "title": "sqlite-utils 4.3",
-      "normalized_title": "sqlite",
-      "content_hash": "",
-      "last_sent": 1796968844.4361303,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2966,7 +2903,7 @@
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "normalized_title": "transforming raw nmr spectra into precise molecular structures",
       "content_hash": "",
-      "last_sent": 1798093834.5418363,
+      "last_sent": 1798180768.589517,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2975,7 +2912,7 @@
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "normalized_title": "transforming raw nmr spectra into precise molecular structures",
       "content_hash": "",
-      "last_sent": 1798093834.5418363,
+      "last_sent": 1798180768.589517,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3020,7 +2957,7 @@
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "normalized_title": "datasette edit",
       "content_hash": "",
-      "last_sent": 1798093834.541868,
+      "last_sent": 1798180768.589536,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3029,7 +2966,7 @@
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "normalized_title": "datasette edit",
       "content_hash": "",
-      "last_sent": 1798093834.541868,
+      "last_sent": 1798180768.589536,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3049,6 +2986,78 @@
       "content_hash": "",
       "last_sent": 1798138945.7273576,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/greptile": {
+      "url": "https://latent.space/p/greptile",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "normalized_title": "the death of human code review",
+      "content_hash": "",
+      "last_sent": 1798180768.5894778,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the death of human code review": {
+      "url": "https://latent.space/p/greptile",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "normalized_title": "the death of human code review",
+      "content_hash": "",
+      "last_sent": 1798180768.5894778,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.41332": {
+      "url": "https://huggingface.co/papers/2612.41332",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (4 upvotes)",
+      "normalized_title": "cadflow",
+      "content_hash": "",
+      "last_sent": 1798180768.5895073,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:cadflow": {
+      "url": "https://huggingface.co/papers/2612.41332",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (4 upvotes)",
+      "normalized_title": "cadflow",
+      "content_hash": "",
+      "last_sent": 1798180768.5895073,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.39173": {
+      "url": "https://huggingface.co/papers/2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (4 upvotes)",
+      "normalized_title": "dreamtamer",
+      "content_hash": "",
+      "last_sent": 1798180768.5895283,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:dreamtamer": {
+      "url": "https://huggingface.co/papers/2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (4 upvotes)",
+      "normalized_title": "dreamtamer",
+      "content_hash": "",
+      "last_sent": 1798180768.5895283,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/24/dbshare-town": {
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "normalized_title": "sharing sqlite databases with others on dbshare town",
+      "content_hash": "",
+      "last_sent": 1798180768.5895436,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:sharing sqlite databases with others on dbshare town": {
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "normalized_title": "sharing sqlite databases with others on dbshare town",
+      "content_hash": "",
+      "last_sent": 1798180768.5895436,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
