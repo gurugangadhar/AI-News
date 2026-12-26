@@ -1,16 +1,12 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
-    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
     "https://openai.com/index/introducing-gpt-6-3-astra": 1797137048.4689295,
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797169374.3117309,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797169374.3116746,
     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797169374.311627,
     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797169374.3117554,
-    "https://openai.com/index/investing-in-san-francisco-housing": 1797087595.0942912,
     "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797169374.3117182,
     "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
     "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
@@ -147,23 +143,25 @@
     "https://huggingface.co/papers/2612.41332": 1798180768.5895126,
     "https://huggingface.co/papers/2612.39173": 1798180768.5895326,
     "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798266189.9194963,
-    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798224786.592794,
-    "https://huggingface.co/papers/2612.38130": 1798224786.592803,
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798307177.9987373,
+    "https://huggingface.co/papers/2612.38130": 1798307177.9987533,
     "https://huggingface.co/papers/2612.41450": 1798224786.592814,
-    "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798224786.592823,
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798307177.9987645,
     "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798266189.919485,
-    "https://eugeneyan.com/writing/2026-review": 1798266189.919506
+    "https://eugeneyan.com/writing/2026-review": 1798266189.919506,
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798307177.9987736,
+    "https://huggingface.co/papers/2612.41052": 1798307177.9987893
   },
   "seenTweets": {},
   "seenVideos": {},
   "sentStories": {
     "title:datasette": {
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
-      "title": "Datasette-Lite Released as Reusable Web Component via WebAssembly and Pyodide",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "title": "datasette-sparklines 0.1",
       "normalized_title": "datasette",
       "content_hash": "",
-      "last_sent": 1797832792.1231027,
-      "digest_type": "morning",
+      "last_sent": 1798307177.9987698,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://github.com/codewhale-hq/Codewhale": {
@@ -202,24 +200,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://huggingface.co/blog/training-swarms-part-2": {
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
-      "content_hash": "",
-      "last_sent": 1797087595.0941947,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:swarms solos messageboards and artifactory when does it help to let a swarm talk": {
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "normalized_title": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
-      "content_hash": "",
-      "last_sent": 1797087595.0941947,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -236,42 +216,6 @@
       "content_hash": "",
       "last_sent": 1797658381.557328,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/hf-s3ream": {
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "normalized_title": "petabyte",
-      "content_hash": "",
-      "last_sent": 1797087595.0942435,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:petabyte": {
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "normalized_title": "petabyte",
-      "content_hash": "",
-      "last_sent": 1797087595.0942435,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": {
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "normalized_title": "unpatched critical vulnerabilities in orjson",
-      "content_hash": "",
-      "last_sent": 1797087595.0942523,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:unpatched critical vulnerabilities in orjson": {
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "normalized_title": "unpatched critical vulnerabilities in orjson",
-      "content_hash": "",
-      "last_sent": 1797087595.0942523,
-      "digest_type": "evening",
       "score": 0.0
     },
     "title:gpt": {
@@ -361,24 +305,6 @@
       "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
       "content_hash": "",
       "last_sent": 1797169374.311738,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/investing-in-san-francisco-housing": {
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "title": "Investing in San Francisco",
-      "normalized_title": "investing in san francisco",
-      "content_hash": "",
-      "last_sent": 1797087595.0942874,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:investing in san francisco": {
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "title": "Investing in San Francisco",
-      "normalized_title": "investing in san francisco",
-      "content_hash": "",
-      "last_sent": 1797087595.0942874,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2871,7 +2797,7 @@
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "normalized_title": "how i build and release datasette plugins",
       "content_hash": "",
-      "last_sent": 1798224786.592789,
+      "last_sent": 1798307177.9987094,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2880,7 +2806,7 @@
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "normalized_title": "how i build and release datasette plugins",
       "content_hash": "",
-      "last_sent": 1798224786.592789,
+      "last_sent": 1798307177.9987094,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2889,7 +2815,7 @@
       "title": "Adaptive Gradient Descent Breaks the Silver Rate (9 upvotes)",
       "normalized_title": "adaptive gradient descent breaks the silver rate",
       "content_hash": "",
-      "last_sent": 1798224786.592799,
+      "last_sent": 1798307177.9987469,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2898,7 +2824,7 @@
       "title": "Adaptive Gradient Descent Breaks the Silver Rate (9 upvotes)",
       "normalized_title": "adaptive gradient descent breaks the silver rate",
       "content_hash": "",
-      "last_sent": 1798224786.592799,
+      "last_sent": 1798307177.9987469,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2925,7 +2851,7 @@
       "title": "Pelican brass band Christmas carols",
       "normalized_title": "pelican brass band christmas carols",
       "content_hash": "",
-      "last_sent": 1798224786.59282,
+      "last_sent": 1798307177.9987595,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2934,7 +2860,7 @@
       "title": "Pelican brass band Christmas carols",
       "normalized_title": "pelican brass band christmas carols",
       "content_hash": "",
-      "last_sent": 1798224786.59282,
+      "last_sent": 1798307177.9987595,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2981,6 +2907,33 @@
       "content_hash": "",
       "last_sent": 1798266189.9195094,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": {
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "title": "datasette-sparklines 0.1",
+      "normalized_title": "datasette",
+      "content_hash": "",
+      "last_sent": 1798307177.9987698,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.41052": {
+      "url": "https://huggingface.co/papers/2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "normalized_title": "physbarrier wm division free polytope control barriers stateless antithetic dithering and structure",
+      "content_hash": "",
+      "last_sent": 1798307177.9987779,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:physbarrier wm division free polytope control barriers stateless antithetic dithering and structure": {
+      "url": "https://huggingface.co/papers/2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "normalized_title": "physbarrier wm division free polytope control barriers stateless antithetic dithering and structure",
+      "content_hash": "",
+      "last_sent": 1798307177.9987779,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
