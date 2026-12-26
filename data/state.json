@@ -1,20 +1,13 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1797055204.3557777,
-    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1797055204.3557882,
-    "https://latent.space/p/lovable": 1797055204.3558078,
-    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": 1797055204.3558283,
-    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": 1797055204.355843,
     "https://huggingface.co/blog/training-swarms-part-2": 1797087595.0942247,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://huggingface.co/blog/hf-s3ream": 1797087595.0942485,
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1797087595.0942569,
-    "https://devin.ai/blog/gpt-6-3-astra": 1797055204.3557477,
     "https://openai.com/index/introducing-gpt-6-3-astra": 1797137048.4689295,
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797169374.3117309,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797169374.3116746,
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797055204.3558834,
     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797169374.311627,
     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797169374.3117554,
     "https://openai.com/index/investing-in-san-francisco-housing": 1797087595.0942912,
@@ -29,7 +22,7 @@
     "https://huggingface.co/papers/2612.18324": 1797220503.791963,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
     "https://huggingface.co/papers/2612.18167": 1797220503.791983,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1797220503.791994,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1798266189.9195147,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
     "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
     "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
@@ -150,14 +143,16 @@
     "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798093834.541864,
     "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798180768.58954,
     "https://latent.space/p/ainews-agent-oversight": 1798224786.5927815,
-    "https://latent.space/p/greptile": 1798180768.589501,
+    "https://latent.space/p/greptile": 1798266189.9194715,
     "https://huggingface.co/papers/2612.41332": 1798180768.5895126,
     "https://huggingface.co/papers/2612.39173": 1798180768.5895326,
-    "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798180768.589548,
+    "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798266189.9194963,
     "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798224786.592794,
     "https://huggingface.co/papers/2612.38130": 1798224786.592803,
     "https://huggingface.co/papers/2612.41450": 1798224786.592814,
-    "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798224786.592823
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798224786.592823,
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798266189.919485,
+    "https://eugeneyan.com/writing/2026-review": 1798266189.919506
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -204,96 +199,6 @@
       "normalized_title": "datasette agent",
       "content_hash": "",
       "last_sent": 1797455860.2388914,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "title": "Reconstructing molecular structures with AI",
-      "normalized_title": "reconstructing molecular structures with ai",
-      "content_hash": "",
-      "last_sent": 1797055204.3557708,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:reconstructing molecular structures with ai": {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "title": "Reconstructing molecular structures with AI",
-      "normalized_title": "reconstructing molecular structures with ai",
-      "content_hash": "",
-      "last_sent": 1797055204.3557708,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title": "The Open Data Behind Nemotron Models",
-      "normalized_title": "the open data behind nemotron models",
-      "content_hash": "",
-      "last_sent": 1797055204.3557835,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:the open data behind nemotron models": {
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title": "The Open Data Behind Nemotron Models",
-      "normalized_title": "the open data behind nemotron models",
-      "content_hash": "",
-      "last_sent": 1797055204.3557835,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/lovable": {
-      "url": "https://latent.space/p/lovable",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
-      "content_hash": "",
-      "last_sent": 1797055204.3557932,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:inside lovable engineering the 13b vibe coding machine a latent space syntax fm special": {
-      "url": "https://latent.space/p/lovable",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "normalized_title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
-      "content_hash": "",
-      "last_sent": 1797055204.3557932,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://devblogs.microsoft.com/agent-framework/freehand-with-maf": {
-      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
-      "title": "Freehand: What if the model managed it’s own context?",
-      "normalized_title": "freehand what if the model managed it s own context",
-      "content_hash": "",
-      "last_sent": 1797055204.3558192,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:freehand what if the model managed it s own context": {
-      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
-      "title": "Freehand: What if the model managed it’s own context?",
-      "normalized_title": "freehand what if the model managed it s own context",
-      "content_hash": "",
-      "last_sent": 1797055204.3558192,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "title": "Accurate, robust transcription for real-world audio",
-      "normalized_title": "accurate robust transcription for real",
-      "content_hash": "",
-      "last_sent": 1797055204.3558369,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:accurate robust transcription for real": {
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "title": "Accurate, robust transcription for real-world audio",
-      "normalized_title": "accurate robust transcription for real",
-      "content_hash": "",
-      "last_sent": 1797055204.3558369,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -369,15 +274,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://devin.ai/blog/gpt-6-3-astra": {
-      "url": "https://devin.ai/blog/gpt-6-3-astra",
-      "title": "GPT-6.3 Astra is now available in Devin",
-      "normalized_title": "gpt",
-      "content_hash": "",
-      "last_sent": 1797055204.3557277,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "title:gpt": {
       "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -393,15 +289,6 @@
       "normalized_title": "openai releases gpt",
       "content_hash": "",
       "last_sent": 1797137048.4689136,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:introducing gpt 6 3 astra": {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "normalized_title": "introducing gpt 6 3 astra",
-      "content_hash": "",
-      "last_sent": 1797055204.355755,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -439,15 +326,6 @@
       "content_hash": "",
       "last_sent": 1797169374.311638,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql": {
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-      "title": "datasette-graphql 3.2a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1797055204.3558803,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
@@ -749,10 +627,10 @@
     },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "dsh-Go: Lightweight Cross-Device Agent Runtime for Mobile and Desktop",
-      "normalized_title": "dsh go lightweight cross",
+      "title": "ccch1mneyyy/dsh-Go (78,296 stars)",
+      "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1797220503.7919896,
+      "last_sent": 1798266189.9195094,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2921,7 +2799,7 @@
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "normalized_title": "the death of human code review",
       "content_hash": "",
-      "last_sent": 1798180768.5894778,
+      "last_sent": 1798266189.9194436,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2930,7 +2808,7 @@
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "normalized_title": "the death of human code review",
       "content_hash": "",
-      "last_sent": 1798180768.5894778,
+      "last_sent": 1798266189.9194436,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2975,7 +2853,7 @@
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "normalized_title": "sharing sqlite databases with others on dbshare town",
       "content_hash": "",
-      "last_sent": 1798180768.5895436,
+      "last_sent": 1798266189.9194899,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2984,7 +2862,7 @@
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "normalized_title": "sharing sqlite databases with others on dbshare town",
       "content_hash": "",
-      "last_sent": 1798180768.5895436,
+      "last_sent": 1798266189.9194899,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -3058,6 +2936,51 @@
       "content_hash": "",
       "last_sent": 1798224786.59282,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "normalized_title": "quoting sholto douglas anthropic",
+      "content_hash": "",
+      "last_sent": 1798266189.9194803,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting sholto douglas anthropic": {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "normalized_title": "quoting sholto douglas anthropic",
+      "content_hash": "",
+      "last_sent": 1798266189.9194803,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://eugeneyan.com/writing/2026-review": {
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "title": "2026 Year in Review",
+      "normalized_title": "2026 year in review",
+      "content_hash": "",
+      "last_sent": 1798266189.9195025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:2026 year in review": {
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "title": "2026 Year in Review",
+      "normalized_title": "2026 year in review",
+      "content_hash": "",
+      "last_sent": 1798266189.9195025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:ccch1mneyyy dsh": {
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "title": "ccch1mneyyy/dsh-Go (78,296 stars)",
+      "normalized_title": "ccch1mneyyy dsh",
+      "content_hash": "",
+      "last_sent": 1798266189.9195094,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
