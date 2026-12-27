@@ -2,14 +2,11 @@
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://openai.com/index/introducing-gpt-6-3-astra": 1797137048.4689295,
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797169374.3117309,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797169374.3116746,
     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797169374.311627,
     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797169374.3117554,
     "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797169374.3117182,
-    "https://huggingface.co/papers/2612.08451": 1797137048.4689553,
-    "https://huggingface.co/papers/2612.14114": 1797137048.4689696,
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797169374.3117785,
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797259108.8129523,
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797169374.3117058,
@@ -18,7 +15,7 @@
     "https://huggingface.co/papers/2612.18324": 1797220503.791963,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
     "https://huggingface.co/papers/2612.18167": 1797220503.791983,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1798266189.9195147,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1798351919.780923,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
     "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
     "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
@@ -147,10 +144,12 @@
     "https://huggingface.co/papers/2612.38130": 1798307177.9987533,
     "https://huggingface.co/papers/2612.41450": 1798224786.592814,
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798307177.9987645,
-    "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798266189.919485,
-    "https://eugeneyan.com/writing/2026-review": 1798266189.919506,
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798351919.7809002,
+    "https://eugeneyan.com/writing/2026-review": 1798351919.7809107,
     "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798307177.9987736,
-    "https://huggingface.co/papers/2612.41052": 1798307177.9987893
+    "https://huggingface.co/papers/2612.41052": 1798307177.9987893,
+    "https://latent.space/p/goodfire-2": 1798351919.7808805,
+    "https://github.com/ZhuLinsen/daily_stock_analysis": 1798351919.7809336
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -224,15 +223,6 @@
       "normalized_title": "gpt",
       "content_hash": "",
       "last_sent": 1797488297.2341013,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/index/introducing-gpt-6-3-astra": {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "OpenAI Releases GPT-6.3 Astra with Native Motion and Audio Perception",
-      "normalized_title": "openai releases gpt",
-      "content_hash": "",
-      "last_sent": 1797137048.4689136,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -326,60 +316,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "title:openai releases gpt": {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "OpenAI Releases GPT-6.3 Astra with Native Motion and Audio Perception",
-      "normalized_title": "openai releases gpt",
-      "content_hash": "",
-      "last_sent": 1797137048.4689136,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:codewhale open": {
-      "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Open-Source Rust Coding Agent Supporting MCP and OS Sandboxing",
-      "normalized_title": "codewhale open",
-      "content_hash": "",
-      "last_sent": 1797137048.4689372,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.08451": {
-      "url": "https://huggingface.co/papers/2612.08451",
-      "title": "EffiMem: Optimizing Long-Horizon Multimodal Agent Memory and KV Cache",
-      "normalized_title": "effimem optimizing long",
-      "content_hash": "",
-      "last_sent": 1797137048.4689498,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:effimem optimizing long": {
-      "url": "https://huggingface.co/papers/2612.08451",
-      "title": "EffiMem: Optimizing Long-Horizon Multimodal Agent Memory and KV Cache",
-      "normalized_title": "effimem optimizing long",
-      "content_hash": "",
-      "last_sent": 1797137048.4689498,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.14114": {
-      "url": "https://huggingface.co/papers/2612.14114",
-      "title": "Retention-Guided Self-Play Mitigates Principle Forgetting in Tool-Calling LLMs",
-      "normalized_title": "retention guided self play mitigates principle forgetting in tool",
-      "content_hash": "",
-      "last_sent": 1797137048.4689615,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:retention guided self play mitigates principle forgetting in tool": {
-      "url": "https://huggingface.co/papers/2612.14114",
-      "title": "Retention-Guided Self-Play Mitigates Principle Forgetting in Tool-Calling LLMs",
-      "normalized_title": "retention guided self play mitigates principle forgetting in tool",
-      "content_hash": "",
-      "last_sent": 1797137048.4689615,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": {
       "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
       "title": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -389,33 +325,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "title:trace act proposes regulatory tracking on open": {
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "TRACE Act Proposes Regulatory Tracking on Open-Weight Foundation Model Downloads",
-      "normalized_title": "trace act proposes regulatory tracking on open",
-      "content_hash": "",
-      "last_sent": 1797137048.468977,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette adds graphql endpoint and agent": {
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Datasette Adds GraphQL Endpoint and Agent-Assisted Query Assembly",
-      "normalized_title": "datasette adds graphql endpoint and agent",
-      "content_hash": "",
-      "last_sent": 1797137048.4689882,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:deepmind deploys canos models for real": {
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "DeepMind Deploys CANOS Models for Real-Time Power Grid Optimization",
-      "normalized_title": "deepmind deploys canos models for real",
-      "content_hash": "",
-      "last_sent": 1797137048.4689994,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
       "title": "datasette-auth-atproto 0.1",
@@ -423,15 +332,6 @@
       "content_hash": "",
       "last_sent": 1797259108.8129478,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:decentralized at protocol authentication integrated into datasette": {
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "Decentralized AT Protocol Authentication Integrated into Datasette",
-      "normalized_title": "decentralized at protocol authentication integrated into datasette",
-      "content_hash": "",
-      "last_sent": 1797137048.4690154,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": {
@@ -553,10 +453,10 @@
     },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (78,296 stars)",
+      "title": "ccch1mneyyy/dsh-Go (80,482 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798266189.9195094,
+      "last_sent": 1798351919.780916,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2869,7 +2769,7 @@
       "title": "Quoting Sholto Douglas, Anthropic",
       "normalized_title": "quoting sholto douglas anthropic",
       "content_hash": "",
-      "last_sent": 1798266189.9194803,
+      "last_sent": 1798351919.7808928,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2878,7 +2778,7 @@
       "title": "Quoting Sholto Douglas, Anthropic",
       "normalized_title": "quoting sholto douglas anthropic",
       "content_hash": "",
-      "last_sent": 1798266189.9194803,
+      "last_sent": 1798351919.7808928,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2887,7 +2787,7 @@
       "title": "2026 Year in Review",
       "normalized_title": "2026 year in review",
       "content_hash": "",
-      "last_sent": 1798266189.9195025,
+      "last_sent": 1798351919.780906,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2896,16 +2796,16 @@
       "title": "2026 Year in Review",
       "normalized_title": "2026 year in review",
       "content_hash": "",
-      "last_sent": 1798266189.9195025,
+      "last_sent": 1798351919.780906,
       "digest_type": "morning",
       "score": 0.0
     },
     "title:ccch1mneyyy dsh": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (78,296 stars)",
+      "title": "ccch1mneyyy/dsh-Go (80,482 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798266189.9195094,
+      "last_sent": 1798351919.780916,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2934,6 +2834,42 @@
       "content_hash": "",
       "last_sent": 1798307177.9987779,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/goodfire-2": {
+      "url": "https://latent.space/p/goodfire-2",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "normalized_title": "do ai models know when they re cheating daniel balsam goodfire cto",
+      "content_hash": "",
+      "last_sent": 1798351919.7808504,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:do ai models know when they re cheating daniel balsam goodfire cto": {
+      "url": "https://latent.space/p/goodfire-2",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "normalized_title": "do ai models know when they re cheating daniel balsam goodfire cto",
+      "content_hash": "",
+      "last_sent": 1798351919.7808504,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://github.com/ZhuLinsen/daily_stock_analysis": {
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "title": "ZhuLinsen/daily_stock_analysis (78,829 stars)",
+      "normalized_title": "zhulinsen daily_stock_analysis",
+      "content_hash": "",
+      "last_sent": 1798351919.7809286,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:zhulinsen daily_stock_analysis": {
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "title": "ZhuLinsen/daily_stock_analysis (78,829 stars)",
+      "normalized_title": "zhulinsen daily_stock_analysis",
+      "content_hash": "",
+      "last_sent": 1798351919.7809286,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
