@@ -2,14 +2,7 @@
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": 1797169374.3117309,
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797169374.3116746,
-    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": 1797169374.311627,
-    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": 1797169374.3117554,
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797169374.3117182,
-    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": 1797169374.3117785,
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797259108.8129523,
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797169374.3117058,
     "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797259108.8129406,
     "https://huggingface.co/papers/2612.18627": 1797220503.7919521,
     "https://huggingface.co/papers/2612.18324": 1797220503.791963,
@@ -141,7 +134,7 @@
     "https://huggingface.co/papers/2612.39173": 1798180768.5895326,
     "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798266189.9194963,
     "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798307177.9987373,
-    "https://huggingface.co/papers/2612.38130": 1798307177.9987533,
+    "https://huggingface.co/papers/2612.38130": 1798394957.4489298,
     "https://huggingface.co/papers/2612.41450": 1798224786.592814,
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798307177.9987645,
     "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798351919.7809002,
@@ -149,7 +142,11 @@
     "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798307177.9987736,
     "https://huggingface.co/papers/2612.41052": 1798307177.9987893,
     "https://latent.space/p/goodfire-2": 1798351919.7808805,
-    "https://github.com/ZhuLinsen/daily_stock_analysis": 1798351919.7809336
+    "https://github.com/ZhuLinsen/daily_stock_analysis": 1798351919.7809336,
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798394957.4489088,
+    "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798394957.4489439,
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798394957.448958,
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798394957.4489713
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -226,129 +223,12 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
-      "normalized_title": "easing power grid congestion",
-      "content_hash": "",
-      "last_sent": 1797169374.3117251,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:easing power grid congestion": {
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
-      "normalized_title": "easing power grid congestion",
-      "content_hash": "",
-      "last_sent": 1797169374.3117251,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": {
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
-      "content_hash": "",
-      "last_sent": 1797169374.311638,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:adding graphql support to datasette and assembling queries with datasette agent": {
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "normalized_title": "adding graphql support to datasette and assembling queries with datasette agent",
-      "content_hash": "",
-      "last_sent": 1797169374.311638,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "normalized_title": "10 years",
-      "content_hash": "",
-      "last_sent": 1797169374.3115122,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:10 years": {
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "normalized_title": "10 years",
-      "content_hash": "",
-      "last_sent": 1797169374.3115122,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": {
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
-      "content_hash": "",
-      "last_sent": 1797169374.311738,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode": {
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "normalized_title": "gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
-      "content_hash": "",
-      "last_sent": 1797169374.311738,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "normalized_title": "how us and chinese llms build on each other",
-      "content_hash": "",
-      "last_sent": 1797169374.3117115,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:how us and chinese llms build on each other": {
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "normalized_title": "how us and chinese llms build on each other",
-      "content_hash": "",
-      "last_sent": 1797169374.3117115,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": {
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "normalized_title": "trace act tracks open weights downloads",
-      "content_hash": "",
-      "last_sent": 1797169374.3117719,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
       "title": "datasette-auth-atproto 0.1",
       "normalized_title": "datasette auth",
       "content_hash": "",
       "last_sent": 1797259108.8129478,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": {
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "title": "GPT-6.3 Astra",
-      "normalized_title": "gpt",
-      "content_hash": "",
-      "last_sent": 1797169374.3116858,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:trace act tracks open weights downloads": {
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "normalized_title": "trace act tracks open weights downloads",
-      "content_hash": "",
-      "last_sent": 1797169374.3117719,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2712,19 +2592,19 @@
     },
     "https://huggingface.co/papers/2612.38130": {
       "url": "https://huggingface.co/papers/2612.38130",
-      "title": "Adaptive Gradient Descent Breaks the Silver Rate (9 upvotes)",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate (10 upvotes)",
       "normalized_title": "adaptive gradient descent breaks the silver rate",
       "content_hash": "",
-      "last_sent": 1798307177.9987469,
+      "last_sent": 1798394957.4489205,
       "digest_type": "evening",
       "score": 0.0
     },
     "title:adaptive gradient descent breaks the silver rate": {
       "url": "https://huggingface.co/papers/2612.38130",
-      "title": "Adaptive Gradient Descent Breaks the Silver Rate (9 upvotes)",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate (10 upvotes)",
       "normalized_title": "adaptive gradient descent breaks the silver rate",
       "content_hash": "",
-      "last_sent": 1798307177.9987469,
+      "last_sent": 1798394957.4489205,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2870,6 +2750,78 @@
       "content_hash": "",
       "last_sent": 1798351919.7809286,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "title": "Endings and Beginnings",
+      "normalized_title": "endings and beginnings",
+      "content_hash": "",
+      "last_sent": 1798394957.448892,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:endings and beginnings": {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "title": "Endings and Beginnings",
+      "normalized_title": "endings and beginnings",
+      "content_hash": "",
+      "last_sent": 1798394957.448892,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/27/git-repos-static": {
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "title": "Publishing Git repos with a static site generator",
+      "normalized_title": "publishing git repos with a static site generator",
+      "content_hash": "",
+      "last_sent": 1798394957.4489377,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:publishing git repos with a static site generator": {
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "title": "Publishing Git repos with a static site generator",
+      "normalized_title": "publishing git repos with a static site generator",
+      "content_hash": "",
+      "last_sent": 1798394957.4489377,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "normalized_title": "you can t force people to fix things",
+      "content_hash": "",
+      "last_sent": 1798394957.4489508,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:you can t force people to fix things": {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "normalized_title": "you can t force people to fix things",
+      "content_hash": "",
+      "last_sent": 1798394957.4489508,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "normalized_title": "dedicated cryptanalysis safeguards for gemini",
+      "content_hash": "",
+      "last_sent": 1798394957.448965,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:dedicated cryptanalysis safeguards for gemini": {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "normalized_title": "dedicated cryptanalysis safeguards for gemini",
+      "content_hash": "",
+      "last_sent": 1798394957.448965,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
