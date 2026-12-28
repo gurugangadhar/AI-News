@@ -2,13 +2,8 @@
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797259108.8129523,
-    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797259108.8129406,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798441696.8234675,
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
-    "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
-    "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
     "https://devin.ai/blog/outcomes-and-budgets": 1797329611.5778408,
     "https://huggingface.co/blog/ibm-research/programmatic-inference": 1797329611.5778558,
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797401022.6092832,
@@ -140,12 +135,14 @@
     "https://huggingface.co/papers/2612.41052": 1798307177.9987893,
     "https://latent.space/p/goodfire-2": 1798441696.8234482,
     "https://github.com/ZhuLinsen/daily_stock_analysis": 1798441696.8234909,
-    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798394957.4489088,
-    "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798394957.4489439,
-    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798394957.448958,
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798394957.4489713,
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798498159.6878078,
+    "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798498159.687815,
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798498159.687823,
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798498159.687831,
     "https://huggingface.co/papers/2612.37753": 1798441696.8234804,
-    "https://github.com/walidboulanouar/freefall": 1798441696.8235
+    "https://github.com/walidboulanouar/freefall": 1798441696.8235,
+    "https://latent.space/p/ai-media-2026": 1798498159.6877801,
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798498159.687797
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -222,33 +219,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "datasette-auth-atproto 0.1",
-      "normalized_title": "datasette auth",
-      "content_hash": "",
-      "last_sent": 1797259108.8129478,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
-      "content_hash": "",
-      "last_sent": 1797259108.812933,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:sign in with bluesky for datasette plus an introduction to datasette permissions": {
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "normalized_title": "sign in with bluesky for datasette plus an introduction to datasette permissions",
-      "content_hash": "",
-      "last_sent": 1797259108.812933,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -267,66 +237,12 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "normalized_title": "gpt",
-      "content_hash": "",
-      "last_sent": 1797259108.8128495,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.15773": {
-      "url": "https://huggingface.co/papers/2612.15773",
-      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation (2 upvotes)",
-      "normalized_title": "decisionscore",
-      "content_hash": "",
-      "last_sent": 1797259108.8128815,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:decisionscore": {
-      "url": "https://huggingface.co/papers/2612.15773",
-      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation (2 upvotes)",
-      "normalized_title": "decisionscore",
-      "content_hash": "",
-      "last_sent": 1797259108.8128815,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "title:shot scraper video to help agents make videos of their work": {
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "normalized_title": "shot scraper video to help agents make videos of their work",
       "content_hash": "",
       "last_sent": 1797329611.5779173,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.18396": {
-      "url": "https://huggingface.co/papers/2612.18396",
-      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration (3 upvotes)",
-      "normalized_title": "σ 0 learning humanoid dexterous whole",
-      "content_hash": "",
-      "last_sent": 1797259108.8129082,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:σ 0 learning humanoid dexterous whole": {
-      "url": "https://huggingface.co/papers/2612.18396",
-      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration (3 upvotes)",
-      "normalized_title": "σ 0 learning humanoid dexterous whole",
-      "content_hash": "",
-      "last_sent": 1797259108.8129082,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:datasette auth": {
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "datasette-auth-atproto 0.1",
-      "normalized_title": "datasette auth",
-      "content_hash": "",
-      "last_sent": 1797259108.8129478,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2666,8 +2582,8 @@
       "title": "Endings and Beginnings",
       "normalized_title": "endings and beginnings",
       "content_hash": "",
-      "last_sent": 1798394957.448892,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878035,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:endings and beginnings": {
@@ -2675,8 +2591,8 @@
       "title": "Endings and Beginnings",
       "normalized_title": "endings and beginnings",
       "content_hash": "",
-      "last_sent": 1798394957.448892,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878035,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/27/git-repos-static": {
@@ -2684,8 +2600,8 @@
       "title": "Publishing Git repos with a static site generator",
       "normalized_title": "publishing git repos with a static site generator",
       "content_hash": "",
-      "last_sent": 1798394957.4489377,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878111,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:publishing git repos with a static site generator": {
@@ -2693,8 +2609,8 @@
       "title": "Publishing Git repos with a static site generator",
       "normalized_title": "publishing git repos with a static site generator",
       "content_hash": "",
-      "last_sent": 1798394957.4489377,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878111,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/27/hn-51072289": {
@@ -2702,8 +2618,8 @@
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "normalized_title": "you can t force people to fix things",
       "content_hash": "",
-      "last_sent": 1798394957.4489508,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878188,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:you can t force people to fix things": {
@@ -2711,8 +2627,8 @@
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "normalized_title": "you can t force people to fix things",
       "content_hash": "",
-      "last_sent": 1798394957.4489508,
-      "digest_type": "evening",
+      "last_sent": 1798498159.6878188,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
@@ -2720,8 +2636,8 @@
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "normalized_title": "dedicated cryptanalysis safeguards for gemini",
       "content_hash": "",
-      "last_sent": 1798394957.448965,
-      "digest_type": "evening",
+      "last_sent": 1798498159.687827,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:dedicated cryptanalysis safeguards for gemini": {
@@ -2729,8 +2645,8 @@
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "normalized_title": "dedicated cryptanalysis safeguards for gemini",
       "content_hash": "",
-      "last_sent": 1798394957.448965,
-      "digest_type": "evening",
+      "last_sent": 1798498159.687827,
+      "digest_type": "morning",
       "score": 0.0
     },
     "https://huggingface.co/papers/2612.37753": {
@@ -2766,6 +2682,42 @@
       "normalized_title": "walidboulanouar freefall",
       "content_hash": "",
       "last_sent": 1798441696.8234956,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ai-media-2026": {
+      "url": "https://latent.space/p/ai-media-2026",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "normalized_title": "ai media in 2026",
+      "content_hash": "",
+      "last_sent": 1798498159.6877644,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:ai media in 2026": {
+      "url": "https://latent.space/p/ai-media-2026",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "normalized_title": "ai media in 2026",
+      "content_hash": "",
+      "last_sent": 1798498159.6877644,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "normalized_title": "re architecting github s dns building a simpler more resilient stack",
+      "content_hash": "",
+      "last_sent": 1798498159.687786,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:re architecting github s dns building a simpler more resilient stack": {
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "normalized_title": "re architecting github s dns building a simpler more resilient stack",
+      "content_hash": "",
+      "last_sent": 1798498159.687786,
       "digest_type": "morning",
       "score": 0.0
     }
