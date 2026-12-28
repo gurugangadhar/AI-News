@@ -4,11 +4,8 @@
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797259108.8129523,
     "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797259108.8129406,
-    "https://huggingface.co/papers/2612.18627": 1797220503.7919521,
-    "https://huggingface.co/papers/2612.18324": 1797220503.791963,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
-    "https://huggingface.co/papers/2612.18167": 1797220503.791983,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1798351919.780923,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1798441696.8234675,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797259108.8128731,
     "https://huggingface.co/papers/2612.15773": 1797259108.8128865,
     "https://huggingface.co/papers/2612.18396": 1797259108.8129234,
@@ -141,12 +138,14 @@
     "https://eugeneyan.com/writing/2026-review": 1798351919.7809107,
     "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798307177.9987736,
     "https://huggingface.co/papers/2612.41052": 1798307177.9987893,
-    "https://latent.space/p/goodfire-2": 1798351919.7808805,
-    "https://github.com/ZhuLinsen/daily_stock_analysis": 1798351919.7809336,
+    "https://latent.space/p/goodfire-2": 1798441696.8234482,
+    "https://github.com/ZhuLinsen/daily_stock_analysis": 1798441696.8234909,
     "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798394957.4489088,
     "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798394957.4489439,
     "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798394957.448958,
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798394957.4489713
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798394957.4489713,
+    "https://huggingface.co/papers/2612.37753": 1798441696.8234804,
+    "https://github.com/walidboulanouar/freefall": 1798441696.8235
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -250,51 +249,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "title:codewhale rust": {
-      "url": "https://github.com/codewhale-hq/Codewhale",
-      "title": "Codewhale: Rust-Based Agentic Coding Runtime with Native MCP and Sandboxing",
-      "normalized_title": "codewhale rust",
-      "content_hash": "",
-      "last_sent": 1797220503.7919185,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.18627": {
-      "url": "https://huggingface.co/papers/2612.18627",
-      "title": "Lento 1.0: Minimal-Complete Interfaces for Low-Latency Embodied Agent Control",
-      "normalized_title": "lento 1 0 minimal complete interfaces for low",
-      "content_hash": "",
-      "last_sent": 1797220503.7919452,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:lento 1 0 minimal complete interfaces for low": {
-      "url": "https://huggingface.co/papers/2612.18627",
-      "title": "Lento 1.0: Minimal-Complete Interfaces for Low-Latency Embodied Agent Control",
-      "normalized_title": "lento 1 0 minimal complete interfaces for low",
-      "content_hash": "",
-      "last_sent": 1797220503.7919452,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.18324": {
-      "url": "https://huggingface.co/papers/2612.18324",
-      "title": "WaveRL: Cross-Tokenizer Speech Distillation for Audio LLMs via Waveform Rewards",
-      "normalized_title": "waverl cross",
-      "content_hash": "",
-      "last_sent": 1797220503.7919586,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:waverl cross": {
-      "url": "https://huggingface.co/papers/2612.18324",
-      "title": "WaveRL: Cross-Tokenizer Speech Distillation for Audio LLMs via Waveform Rewards",
-      "normalized_title": "waverl cross",
-      "content_hash": "",
-      "last_sent": 1797220503.7919586,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -304,57 +258,12 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "title:shot scraper video": {
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "title": "shot-scraper video: Declarative YAML Workflows for Visual Agent Evaluation",
-      "normalized_title": "shot scraper video",
-      "content_hash": "",
-      "last_sent": 1797220503.7919672,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.18167": {
-      "url": "https://huggingface.co/papers/2612.18167",
-      "title": "MolParser-2-Evolving: Autonomous Domain Data Synthesis via Self-Evolving OCSR",
-      "normalized_title": "molparser 2 evolving autonomous domain data synthesis via self",
-      "content_hash": "",
-      "last_sent": 1797220503.7919757,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:molparser 2 evolving autonomous domain data synthesis via self": {
-      "url": "https://huggingface.co/papers/2612.18167",
-      "title": "MolParser-2-Evolving: Autonomous Domain Data Synthesis via Self-Evolving OCSR",
-      "normalized_title": "molparser 2 evolving autonomous domain data synthesis via self",
-      "content_hash": "",
-      "last_sent": 1797220503.7919757,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (80,482 stars)",
+      "title": "ccch1mneyyy/dsh-Go (82,334 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798351919.780916,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:dsh go lightweight cross": {
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "dsh-Go: Lightweight Cross-Device Agent Runtime for Mobile and Desktop",
-      "normalized_title": "dsh go lightweight cross",
-      "content_hash": "",
-      "last_sent": 1797220503.7919896,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette auth atproto decentralized zero": {
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "title": "datasette-auth-atproto: Decentralized Zero-Config Authentication for Data Applications",
-      "normalized_title": "datasette auth atproto decentralized zero",
-      "content_hash": "",
-      "last_sent": 1797220503.7919984,
+      "last_sent": 1798441696.8234599,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2682,10 +2591,10 @@
     },
     "title:ccch1mneyyy dsh": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (80,482 stars)",
+      "title": "ccch1mneyyy/dsh-Go (82,334 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798351919.780916,
+      "last_sent": 1798441696.8234599,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2721,7 +2630,7 @@
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "normalized_title": "do ai models know when they re cheating daniel balsam goodfire cto",
       "content_hash": "",
-      "last_sent": 1798351919.7808504,
+      "last_sent": 1798441696.823411,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2730,25 +2639,25 @@
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "normalized_title": "do ai models know when they re cheating daniel balsam goodfire cto",
       "content_hash": "",
-      "last_sent": 1798351919.7808504,
+      "last_sent": 1798441696.823411,
       "digest_type": "morning",
       "score": 0.0
     },
     "https://github.com/ZhuLinsen/daily_stock_analysis": {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (78,829 stars)",
+      "title": "ZhuLinsen/daily_stock_analysis (78,894 stars)",
       "normalized_title": "zhulinsen daily_stock_analysis",
       "content_hash": "",
-      "last_sent": 1798351919.7809286,
+      "last_sent": 1798441696.8234859,
       "digest_type": "morning",
       "score": 0.0
     },
     "title:zhulinsen daily_stock_analysis": {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "title": "ZhuLinsen/daily_stock_analysis (78,829 stars)",
+      "title": "ZhuLinsen/daily_stock_analysis (78,894 stars)",
       "normalized_title": "zhulinsen daily_stock_analysis",
       "content_hash": "",
-      "last_sent": 1798351919.7809286,
+      "last_sent": 1798441696.8234859,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2822,6 +2731,42 @@
       "content_hash": "",
       "last_sent": 1798394957.448965,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.37753": {
+      "url": "https://huggingface.co/papers/2612.37753",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation (3 upvotes)",
+      "normalized_title": "univa skill a full",
+      "content_hash": "",
+      "last_sent": 1798441696.8234735,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:univa skill a full": {
+      "url": "https://huggingface.co/papers/2612.37753",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation (3 upvotes)",
+      "normalized_title": "univa skill a full",
+      "content_hash": "",
+      "last_sent": 1798441696.8234735,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://github.com/walidboulanouar/freefall": {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall (45,665 stars)",
+      "normalized_title": "walidboulanouar freefall",
+      "content_hash": "",
+      "last_sent": 1798441696.8234956,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:walidboulanouar freefall": {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall (45,665 stars)",
+      "normalized_title": "walidboulanouar freefall",
+      "content_hash": "",
+      "last_sent": 1798441696.8234956,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
