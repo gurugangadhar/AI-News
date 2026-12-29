@@ -3,7 +3,7 @@
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1798441696.8234675,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
     "https://devin.ai/blog/outcomes-and-budgets": 1797329611.5778408,
     "https://huggingface.co/blog/ibm-research/programmatic-inference": 1797329611.5778558,
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797401022.6092832,
@@ -142,7 +142,11 @@
     "https://huggingface.co/papers/2612.37753": 1798441696.8234804,
     "https://github.com/walidboulanouar/freefall": 1798441696.8235,
     "https://latent.space/p/ai-media-2026": 1798498159.6877801,
-    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798498159.687797
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798498159.687797,
+    "https://latent.space/p/ainews-declaude": 1798529432.4177575,
+    "https://huggingface.co/papers/2612.41976": 1798529432.417783,
+    "https://huggingface.co/papers/2612.44397": 1798529432.4177945,
+    "https://huggingface.co/papers/2612.44071": 1798529432.4178174
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -230,10 +234,10 @@
     },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (82,334 stars)",
+      "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798441696.8234599,
+      "last_sent": 1798529432.4177988,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2507,10 +2511,10 @@
     },
     "title:ccch1mneyyy dsh": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (82,334 stars)",
+      "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798441696.8234599,
+      "last_sent": 1798529432.4177988,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2718,6 +2722,78 @@
       "normalized_title": "re architecting github s dns building a simpler more resilient stack",
       "content_hash": "",
       "last_sent": 1798498159.687786,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-declaude": {
+      "url": "https://latent.space/p/ainews-declaude",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "normalized_title": "declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion",
+      "content_hash": "",
+      "last_sent": 1798529432.4177191,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion": {
+      "url": "https://latent.space/p/ainews-declaude",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "normalized_title": "declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion",
+      "content_hash": "",
+      "last_sent": 1798529432.4177191,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.41976": {
+      "url": "https://huggingface.co/papers/2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play (1 upvotes)",
+      "normalized_title": "real time computer use agents with asymmetric self",
+      "content_hash": "",
+      "last_sent": 1798529432.417773,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:real time computer use agents with asymmetric self": {
+      "url": "https://huggingface.co/papers/2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play (1 upvotes)",
+      "normalized_title": "real time computer use agents with asymmetric self",
+      "content_hash": "",
+      "last_sent": 1798529432.417773,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.44397": {
+      "url": "https://huggingface.co/papers/2612.44397",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "normalized_title": "redapt",
+      "content_hash": "",
+      "last_sent": 1798529432.4177902,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:redapt": {
+      "url": "https://huggingface.co/papers/2612.44397",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "normalized_title": "redapt",
+      "content_hash": "",
+      "last_sent": 1798529432.4177902,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.44071": {
+      "url": "https://huggingface.co/papers/2612.44071",
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "normalized_title": "touchorpose auditing whether vision to",
+      "content_hash": "",
+      "last_sent": 1798529432.4178107,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:touchorpose auditing whether vision to": {
+      "url": "https://huggingface.co/papers/2612.44071",
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "normalized_title": "touchorpose auditing whether vision to",
+      "content_hash": "",
+      "last_sent": 1798529432.4178107,
       "digest_type": "morning",
       "score": 0.0
     }
