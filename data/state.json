@@ -2,24 +2,12 @@
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797329611.577923,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
-    "https://devin.ai/blog/outcomes-and-budgets": 1797329611.5778408,
-    "https://huggingface.co/blog/ibm-research/programmatic-inference": 1797329611.5778558,
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797401022.6092832,
-    "https://openai.com/index/preserving-human-understanding": 1797329611.5778732,
-    "https://openai.com/index/meet-skydive": 1797329611.5778797,
     "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797401022.6093113,
-    "https://simonwillison.net/2026/Dec/14/refactoring-tables": 1797329611.5779016,
-    "https://simonwillison.net/2026/Dec/14/sarah-drasner": 1797329611.5779147,
-    "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797329611.5779321,
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": 1797455860.2388177,
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797455860.2388337,
-    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": 1797363927.3493814,
-    "https://huggingface.co/papers/2612.18291": 1797363927.349395,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797455860.2388842,
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797363927.349423,
-    "https://simonwillison.net/2026/Dec/15/hn-50906511": 1797363927.349434,
     "https://openai.com/index/dynamic-weird-machine-programming": 1797530404.6291265,
     "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797488297.234118,
     "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": 1797401022.6092527,
@@ -141,12 +129,15 @@
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": 1798498159.687831,
     "https://huggingface.co/papers/2612.37753": 1798441696.8234804,
     "https://github.com/walidboulanouar/freefall": 1798441696.8235,
-    "https://latent.space/p/ai-media-2026": 1798498159.6877801,
-    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798498159.687797,
+    "https://latent.space/p/ai-media-2026": 1798575319.9269662,
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798575319.9269893,
     "https://latent.space/p/ainews-declaude": 1798529432.4177575,
     "https://huggingface.co/papers/2612.41976": 1798529432.417783,
     "https://huggingface.co/papers/2612.44397": 1798529432.4177945,
-    "https://huggingface.co/papers/2612.44071": 1798529432.4178174
+    "https://huggingface.co/papers/2612.44071": 1798529432.4178174,
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": 1798575319.9270098,
+    "https://huggingface.co/papers/2612.21216": 1798575319.9270253,
+    "https://huggingface.co/papers/2612.42892": 1798575319.9270418
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -175,15 +166,6 @@
       "normalized_title": "codewhale hq codewhale",
       "content_hash": "",
       "last_sent": 1797787652.6497228,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:sqlite": {
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "title": "sqlite-utils 4.4",
-      "normalized_title": "sqlite",
-      "content_hash": "",
-      "last_sent": 1797329611.5779297,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -223,15 +205,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "normalized_title": "shot scraper video to help agents make videos of their work",
-      "content_hash": "",
-      "last_sent": 1797329611.5779173,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
@@ -239,51 +212,6 @@
       "content_hash": "",
       "last_sent": 1798529432.4177988,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:shot scraper video to help agents make videos of their work": {
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "normalized_title": "shot scraper video to help agents make videos of their work",
-      "content_hash": "",
-      "last_sent": 1797329611.5779173,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://devin.ai/blog/outcomes-and-budgets": {
-      "url": "https://devin.ai/blog/outcomes-and-budgets",
-      "title": "Outcomes and Budgets",
-      "normalized_title": "outcomes and budgets",
-      "content_hash": "",
-      "last_sent": 1797329611.5778224,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:outcomes and budgets": {
-      "url": "https://devin.ai/blog/outcomes-and-budgets",
-      "title": "Outcomes and Budgets",
-      "normalized_title": "outcomes and budgets",
-      "content_hash": "",
-      "last_sent": 1797329611.5778224,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ibm-research/programmatic-inference": {
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "normalized_title": "programmatic inference compiling requests into self",
-      "content_hash": "",
-      "last_sent": 1797329611.5778484,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:programmatic inference compiling requests into self": {
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "normalized_title": "programmatic inference compiling requests into self",
-      "content_hash": "",
-      "last_sent": 1797329611.5778484,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
@@ -304,42 +232,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://openai.com/index/preserving-human-understanding": {
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "normalized_title": "preserving human understanding in the age of superintelligence",
-      "content_hash": "",
-      "last_sent": 1797329611.5778697,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:preserving human understanding in the age of superintelligence": {
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "normalized_title": "preserving human understanding in the age of superintelligence",
-      "content_hash": "",
-      "last_sent": 1797329611.5778697,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://openai.com/index/meet-skydive": {
-      "url": "https://openai.com/index/meet-skydive",
-      "title": "Meet Skydive",
-      "normalized_title": "meet skydive",
-      "content_hash": "",
-      "last_sent": 1797329611.5778775,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:meet skydive": {
-      "url": "https://openai.com/index/meet-skydive",
-      "title": "Meet Skydive",
-      "normalized_title": "meet skydive",
-      "content_hash": "",
-      "last_sent": 1797329611.5778775,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": {
       "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
@@ -356,51 +248,6 @@
       "content_hash": "",
       "last_sent": 1797401022.6093054,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/14/refactoring-tables": {
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "normalized_title": "refactoring tables in datasette with extract columns",
-      "content_hash": "",
-      "last_sent": 1797329611.5778964,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:refactoring tables in datasette with extract columns": {
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "normalized_title": "refactoring tables in datasette with extract columns",
-      "content_hash": "",
-      "last_sent": 1797329611.5778964,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "title": "Quoting Sarah Drasner",
-      "normalized_title": "quoting sarah drasner",
-      "content_hash": "",
-      "last_sent": 1797329611.5779116,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting sarah drasner": {
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "title": "Quoting Sarah Drasner",
-      "normalized_title": "quoting sarah drasner",
-      "content_hash": "",
-      "last_sent": 1797329611.5779116,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/14/sqlite-utils": {
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "title": "sqlite-utils 4.4",
-      "normalized_title": "sqlite",
-      "content_hash": "",
-      "last_sent": 1797329611.5779297,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": {
@@ -439,42 +286,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "normalized_title": "how gemini 4 is helping scientists accelerate their research",
-      "content_hash": "",
-      "last_sent": 1797363927.3493752,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:how gemini 4 is helping scientists accelerate their research": {
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "normalized_title": "how gemini 4 is helping scientists accelerate their research",
-      "content_hash": "",
-      "last_sent": 1797363927.3493752,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.18291": {
-      "url": "https://huggingface.co/papers/2612.18291",
-      "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
-      "normalized_title": "stochastic rounding enables end to end low",
-      "content_hash": "",
-      "last_sent": 1797363927.349388,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:stochastic rounding enables end to end low": {
-      "url": "https://huggingface.co/papers/2612.18291",
-      "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
-      "normalized_title": "stochastic rounding enables end to end low",
-      "content_hash": "",
-      "last_sent": 1797363927.349388,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -491,42 +302,6 @@
       "content_hash": "",
       "last_sent": 1797455860.2388775,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "normalized_title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
-      "content_hash": "",
-      "last_sent": 1797363927.3494146,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:ash drives a real robot arm from an 8 gb jetson with skills learned in simulation": {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "normalized_title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
-      "content_hash": "",
-      "last_sent": 1797363927.3494146,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/15/hn-50906511": {
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
-      "title": "Ask HN: How do I stop getting dumber",
-      "normalized_title": "ask hn",
-      "content_hash": "",
-      "last_sent": 1797363927.34943,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:ask hn": {
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
-      "title": "Ask HN: How do I stop getting dumber",
-      "normalized_title": "ask hn",
-      "content_hash": "",
-      "last_sent": 1797363927.34943,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://openai.com/index/dynamic-weird-machine-programming": {
@@ -2694,8 +2469,8 @@
       "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
       "normalized_title": "ai media in 2026",
       "content_hash": "",
-      "last_sent": 1798498159.6877644,
-      "digest_type": "morning",
+      "last_sent": 1798575319.9269454,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:ai media in 2026": {
@@ -2703,8 +2478,8 @@
       "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
       "normalized_title": "ai media in 2026",
       "content_hash": "",
-      "last_sent": 1798498159.6877644,
-      "digest_type": "morning",
+      "last_sent": 1798575319.9269454,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
@@ -2712,8 +2487,8 @@
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "normalized_title": "re architecting github s dns building a simpler more resilient stack",
       "content_hash": "",
-      "last_sent": 1798498159.687786,
-      "digest_type": "morning",
+      "last_sent": 1798575319.926975,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:re architecting github s dns building a simpler more resilient stack": {
@@ -2721,8 +2496,8 @@
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "normalized_title": "re architecting github s dns building a simpler more resilient stack",
       "content_hash": "",
-      "last_sent": 1798498159.687786,
-      "digest_type": "morning",
+      "last_sent": 1798575319.926975,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/ainews-declaude": {
@@ -2795,6 +2570,60 @@
       "content_hash": "",
       "last_sent": 1798529432.4178107,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "normalized_title": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+      "content_hash": "",
+      "last_sent": 1798575319.927001,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:niels provos on bcrypt honeypots ai agents and imagining how things go wrong": {
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "normalized_title": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+      "content_hash": "",
+      "last_sent": 1798575319.927001,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.21216": {
+      "url": "https://huggingface.co/papers/2612.21216",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs (1 upvotes)",
+      "normalized_title": "covert attenuation and trainable persistence of antagonistic behavior in llms",
+      "content_hash": "",
+      "last_sent": 1798575319.927018,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:covert attenuation and trainable persistence of antagonistic behavior in llms": {
+      "url": "https://huggingface.co/papers/2612.21216",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs (1 upvotes)",
+      "normalized_title": "covert attenuation and trainable persistence of antagonistic behavior in llms",
+      "content_hash": "",
+      "last_sent": 1798575319.927018,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.42892": {
+      "url": "https://huggingface.co/papers/2612.42892",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "normalized_title": "hoidirector unified co generation of motion and videos for hand",
+      "content_hash": "",
+      "last_sent": 1798575319.9270334,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:hoidirector unified co generation of motion and videos for hand": {
+      "url": "https://huggingface.co/papers/2612.42892",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "normalized_title": "hoidirector unified co generation of motion and videos for hand",
+      "content_hash": "",
+      "last_sent": 1798575319.9270334,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
