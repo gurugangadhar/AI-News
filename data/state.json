@@ -3,20 +3,13 @@
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
-    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": 1797401022.6092832,
-    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": 1797401022.6093113,
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": 1797455860.2388177,
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797455860.2388337,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1797455860.2388842,
     "https://openai.com/index/dynamic-weird-machine-programming": 1797530404.6291265,
     "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797488297.234118,
-    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": 1797401022.6092527,
-    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": 1797401022.6092627,
     "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": 1797488297.2341301,
     "https://latent.space/p/harbor": 1797488297.234159,
-    "https://anthropic.com/news/policy-principles-embedded-evaluators": 1797401022.6093276,
-    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": 1797401022.6093385,
-    "https://simonwillison.net/2026/Dec/16/datasette": 1797401022.6093476,
     "https://huggingface.co/papers/2612.18018": 1797421880.9302852,
     "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": 1797421880.9302998,
     "https://huggingface.co/papers/2612.20089": 1797421880.9303095,
@@ -131,13 +124,19 @@
     "https://github.com/walidboulanouar/freefall": 1798441696.8235,
     "https://latent.space/p/ai-media-2026": 1798575319.9269662,
     "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": 1798575319.9269893,
-    "https://latent.space/p/ainews-declaude": 1798529432.4177575,
+    "https://latent.space/p/ainews-declaude": 1798613875.455784,
     "https://huggingface.co/papers/2612.41976": 1798529432.417783,
     "https://huggingface.co/papers/2612.44397": 1798529432.4177945,
     "https://huggingface.co/papers/2612.44071": 1798529432.4178174,
     "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": 1798575319.9270098,
     "https://huggingface.co/papers/2612.21216": 1798575319.9270253,
-    "https://huggingface.co/papers/2612.42892": 1798575319.9270418
+    "https://huggingface.co/papers/2612.42892": 1798575319.9270418,
+    "https://latent.space/p/dailygram": 1798613875.455803,
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": 1798613875.455813,
+    "https://huggingface.co/papers/2612.46997": 1798613875.4558246,
+    "https://huggingface.co/papers/2612.45943": 1798613875.455834,
+    "https://simonwillison.net/2026/Dec/30/jarvis": 1798613875.4558384,
+    "https://simonwillison.net/2026/Dec/30/amos-wenger": 1798613875.4558432
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -211,42 +210,6 @@
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
       "last_sent": 1798529432.4177988,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "normalized_title": "what should companies invest in when ai models keep getting better",
-      "content_hash": "",
-      "last_sent": 1797401022.6092782,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:what should companies invest in when ai models keep getting better": {
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "normalized_title": "what should companies invest in when ai models keep getting better",
-      "content_hash": "",
-      "last_sent": 1797401022.6092782,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": {
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "normalized_title": "openai s skydive makes for 10x",
-      "content_hash": "",
-      "last_sent": 1797401022.6093054,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:openai s skydive makes for 10x": {
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "normalized_title": "openai s skydive makes for 10x",
-      "content_hash": "",
-      "last_sent": 1797401022.6093054,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -331,42 +294,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "normalized_title": "gemini decision 2",
-      "content_hash": "",
-      "last_sent": 1797401022.6092494,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:gemini decision 2": {
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "normalized_title": "gemini decision 2",
-      "content_hash": "",
-      "last_sent": 1797401022.6092494,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "normalized_title": "using fly sprites as a sandboxed code execution environment for datasette agent",
-      "content_hash": "",
-      "last_sent": 1797401022.6092567,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:using fly sprites as a sandboxed code execution environment for datasette agent": {
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "normalized_title": "using fly sprites as a sandboxed code execution environment for datasette agent",
-      "content_hash": "",
-      "last_sent": 1797401022.6092567,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": {
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
@@ -400,60 +327,6 @@
       "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
       "content_hash": "",
       "last_sent": 1797488297.2341506,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/news/policy-principles-embedded-evaluators": {
-      "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "normalized_title": "policy principles for embedding independent evaluators in frontier ai companies",
-      "content_hash": "",
-      "last_sent": 1797401022.6093218,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:policy principles for embedding independent evaluators in frontier ai companies": {
-      "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "normalized_title": "policy principles for embedding independent evaluators in frontier ai companies",
-      "content_hash": "",
-      "last_sent": 1797401022.6093218,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
-      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "normalized_title": "disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine",
-      "content_hash": "",
-      "last_sent": 1797401022.6093323,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine": {
-      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "normalized_title": "disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine",
-      "content_hash": "",
-      "last_sent": 1797401022.6093323,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/16/datasette": {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "title": "datasette 1.0a49",
-      "normalized_title": "datasette 1 0a49",
-      "content_hash": "",
-      "last_sent": 1797401022.6093445,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette 1 0a49": {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "title": "datasette 1.0a49",
-      "normalized_title": "datasette 1 0a49",
-      "content_hash": "",
-      "last_sent": 1797401022.6093445,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2505,7 +2378,7 @@
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "normalized_title": "declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion",
       "content_hash": "",
-      "last_sent": 1798529432.4177191,
+      "last_sent": 1798613875.4557273,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2514,7 +2387,7 @@
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "normalized_title": "declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion",
       "content_hash": "",
-      "last_sent": 1798529432.4177191,
+      "last_sent": 1798613875.4557273,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2624,6 +2497,114 @@
       "content_hash": "",
       "last_sent": 1798575319.9270334,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/dailygram": {
+      "url": "https://latent.space/p/dailygram",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "normalized_title": "the future of computing is a conversation kwindla hultman kramer deepgram",
+      "content_hash": "",
+      "last_sent": 1798613875.4557962,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:the future of computing is a conversation kwindla hultman kramer deepgram": {
+      "url": "https://latent.space/p/dailygram",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "normalized_title": "the future of computing is a conversation kwindla hultman kramer deepgram",
+      "content_hash": "",
+      "last_sent": 1798613875.4557962,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "title": "Datasette video advent calendar retrospective",
+      "normalized_title": "datasette video advent calendar retrospective",
+      "content_hash": "",
+      "last_sent": 1798613875.4558089,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:datasette video advent calendar retrospective": {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "title": "Datasette video advent calendar retrospective",
+      "normalized_title": "datasette video advent calendar retrospective",
+      "content_hash": "",
+      "last_sent": 1798613875.4558089,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.46997": {
+      "url": "https://huggingface.co/papers/2612.46997",
+      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation (1 upvotes)",
+      "normalized_title": "pwp panoramas without panoramas camera controlled 360 circ video from any view via perspective",
+      "content_hash": "",
+      "last_sent": 1798613875.4558165,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:pwp panoramas without panoramas camera controlled 360 circ video from any view via perspective": {
+      "url": "https://huggingface.co/papers/2612.46997",
+      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation (1 upvotes)",
+      "normalized_title": "pwp panoramas without panoramas camera controlled 360 circ video from any view via perspective",
+      "content_hash": "",
+      "last_sent": 1798613875.4558165,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.45943": {
+      "url": "https://huggingface.co/papers/2612.45943",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models (10 upvotes)",
+      "normalized_title": "memgist",
+      "content_hash": "",
+      "last_sent": 1798613875.455831,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:memgist": {
+      "url": "https://huggingface.co/papers/2612.45943",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models (10 upvotes)",
+      "normalized_title": "memgist",
+      "content_hash": "",
+      "last_sent": 1798613875.455831,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/30/jarvis": {
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "title": "Jarvis",
+      "normalized_title": "jarvis",
+      "content_hash": "",
+      "last_sent": 1798613875.455837,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:jarvis": {
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "title": "Jarvis",
+      "normalized_title": "jarvis",
+      "content_hash": "",
+      "last_sent": 1798613875.455837,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/30/amos-wenger": {
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "title": "Quoting Amos Wenger",
+      "normalized_title": "quoting amos wenger",
+      "content_hash": "",
+      "last_sent": 1798613875.4558408,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting amos wenger": {
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "title": "Quoting Amos Wenger",
+      "normalized_title": "quoting amos wenger",
+      "content_hash": "",
+      "last_sent": 1798613875.4558408,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
