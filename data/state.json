@@ -3,15 +3,8 @@
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
-    "https://openai.com/index/dynamic-weird-machine-programming": 1797530404.6291265,
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797616038.009439,
-    "https://simonwillison.net/2026/Dec/16/datasette-enrichments": 1797530404.6291173,
-    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": 1797530404.6290133,
-    "https://huggingface.co/blog/smolswarm": 1797530404.6290278,
     "https://latent.space/p/top-5-ai-dev-trends-2026": 1797616038.0093913,
-    "https://huggingface.co/blog/mapping-evaluation-ecosystem": 1797530404.6290529,
-    "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": 1797530404.6290646,
-    "https://latent.space/p/langchain-agents": 1797530404.6290822,
     "https://latent.space/p/ainews-claude-conjectures": 1797658381.5572171,
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797658381.557244,
     "https://huggingface.co/blog/allenai/molmo3-vllm": 1797658381.5573163,
@@ -118,11 +111,16 @@
     "https://simonwillison.net/2026/Dec/30/jarvis": 1798700442.0580723,
     "https://simonwillison.net/2026/Dec/30/amos-wenger": 1798700442.0580785,
     "https://latent.space/p/ainews-gemini-4-breach": 1798673759.6199138,
-    "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": 1798673759.6199257,
+    "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": 1798747274.439008,
     "https://huggingface.co/papers/2612.45578": 1798673759.6199517,
-    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798673759.6199598,
+    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798747274.4390192,
     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": 1798700442.0580509,
-    "https://arxiv.org/abs/2612.47207": 1798700442.0580878
+    "https://arxiv.org/abs/2612.47207": 1798700442.0580878,
+    "https://huggingface.co/blog/agentic-resource-discovery": 1798747274.4389188,
+    "https://huggingface.co/papers/2612.29415": 1798747274.4389343,
+    "https://huggingface.co/papers/2612.49042": 1798747274.4389462,
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798747274.4389803,
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": 1798747274.4389966
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -181,24 +179,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://openai.com/index/dynamic-weird-machine-programming": {
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
-      "normalized_title": "dynamic weird machine programming",
-      "content_hash": "",
-      "last_sent": 1797530404.6291223,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:dynamic weird machine programming": {
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
-      "normalized_title": "dynamic weird machine programming",
-      "content_hash": "",
-      "last_sent": 1797530404.6291223,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -217,15 +197,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "title": "datasette-enrichments 0.7a0",
-      "normalized_title": "datasette",
-      "content_hash": "",
-      "last_sent": 1797530404.6291122,
-      "digest_type": "evening",
-      "score": 0.0
-    },
     "title:datasette enrichments": {
       "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
       "title": "datasette-enrichments-re2 0.2a0",
@@ -233,42 +204,6 @@
       "content_hash": "",
       "last_sent": 1797572583.0137837,
       "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "normalized_title": "granite switch 4 1 2",
-      "content_hash": "",
-      "last_sent": 1797530404.6289885,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:granite switch 4 1 2": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "normalized_title": "granite switch 4 1 2",
-      "content_hash": "",
-      "last_sent": 1797530404.6289885,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/smolswarm": {
-      "url": "https://huggingface.co/blog/smolswarm",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "normalized_title": "smolswarm learning to collaborate through self",
-      "content_hash": "",
-      "last_sent": 1797530404.629021,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:smolswarm learning to collaborate through self": {
-      "url": "https://huggingface.co/blog/smolswarm",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "normalized_title": "smolswarm learning to collaborate through self",
-      "content_hash": "",
-      "last_sent": 1797530404.629021,
-      "digest_type": "evening",
       "score": 0.0
     },
     "https://latent.space/p/top-5-ai-dev-trends-2026": {
@@ -286,60 +221,6 @@
       "normalized_title": "top 5 ai software development trends of 2026",
       "content_hash": "",
       "last_sent": 1797616038.0093675,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "normalized_title": "mapping the ai evaluation ecosystem expertise access and openness",
-      "content_hash": "",
-      "last_sent": 1797530404.6290472,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:mapping the ai evaluation ecosystem expertise access and openness": {
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "normalized_title": "mapping the ai evaluation ecosystem expertise access and openness",
-      "content_hash": "",
-      "last_sent": 1797530404.6290472,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "normalized_title": "gemini titanium frontier blue red team cybersecurity",
-      "content_hash": "",
-      "last_sent": 1797530404.6290581,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:gemini titanium frontier blue red team cybersecurity": {
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "normalized_title": "gemini titanium frontier blue red team cybersecurity",
-      "content_hash": "",
-      "last_sent": 1797530404.6290581,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/langchain-agents": {
-      "url": "https://latent.space/p/langchain-agents",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "normalized_title": "the state of agent engineering harrison chase julia schottenstein langchain",
-      "content_hash": "",
-      "last_sent": 1797530404.62907,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:the state of agent engineering harrison chase julia schottenstein langchain": {
-      "url": "https://latent.space/p/langchain-agents",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "normalized_title": "the state of agent engineering harrison chase julia schottenstein langchain",
-      "content_hash": "",
-      "last_sent": 1797530404.62907,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2253,11 +2134,11 @@
     },
     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": {
       "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "normalized_title": "how ai agents are transforming healthcare dhruv parthasarathy commure",
+      "title": "Autonomous Agent Economics in Regulated Environments: Commure Case Study",
+      "normalized_title": "autonomous agent economics in regulated environments",
       "content_hash": "",
-      "last_sent": 1798673759.619919,
-      "digest_type": "morning",
+      "last_sent": 1798747274.439002,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:how ai agents are transforming healthcare dhruv parthasarathy commure": {
@@ -2289,11 +2170,11 @@
     },
     "https://simonwillison.net/2026/Dec/30/helen-toner": {
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
-      "title": "Quoting Helen Toner",
-      "normalized_title": "quoting helen toner",
+      "title": "Model Security and Exfiltration Risks in AI Test Environments",
+      "normalized_title": "model security and exfiltration risks in ai test environments",
       "content_hash": "",
-      "last_sent": 1798673759.6199572,
-      "digest_type": "morning",
+      "last_sent": 1798747274.439013,
+      "digest_type": "evening",
       "score": 0.0
     },
     "title:quoting helen toner": {
@@ -2339,6 +2220,114 @@
       "content_hash": "",
       "last_sent": 1798700442.0580819,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://huggingface.co/blog/agentic-resource-discovery": {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 & Banyan: Open Protocol for Runtime Tool and Data Resolution",
+      "normalized_title": "agentic resource discovery 1 0 banyan",
+      "content_hash": "",
+      "last_sent": 1798747274.4388962,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:agentic resource discovery 1 0 banyan": {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 & Banyan: Open Protocol for Runtime Tool and Data Resolution",
+      "normalized_title": "agentic resource discovery 1 0 banyan",
+      "content_hash": "",
+      "last_sent": 1798747274.4388962,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.29415": {
+      "url": "https://huggingface.co/papers/2612.29415",
+      "title": "DuplexKV: Learned L0-Gated KV Cache Eviction for Full-Duplex Real-Time Audio Models",
+      "normalized_title": "duplexkv learned l0 gated kv cache eviction for full duplex real",
+      "content_hash": "",
+      "last_sent": 1798747274.4389267,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:duplexkv learned l0 gated kv cache eviction for full duplex real": {
+      "url": "https://huggingface.co/papers/2612.29415",
+      "title": "DuplexKV: Learned L0-Gated KV Cache Eviction for Full-Duplex Real-Time Audio Models",
+      "normalized_title": "duplexkv learned l0 gated kv cache eviction for full duplex real",
+      "content_hash": "",
+      "last_sent": 1798747274.4389267,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.49042": {
+      "url": "https://huggingface.co/papers/2612.49042",
+      "title": "Evaluating Clarification Dynamics in Agentic Workflows: Sweet Spots and User Simulator Biases",
+      "normalized_title": "evaluating clarification dynamics in agentic workflows",
+      "content_hash": "",
+      "last_sent": 1798747274.438941,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:evaluating clarification dynamics in agentic workflows": {
+      "url": "https://huggingface.co/papers/2612.49042",
+      "title": "Evaluating Clarification Dynamics in Agentic Workflows: Sweet Spots and User Simulator Biases",
+      "normalized_title": "evaluating clarification dynamics in agentic workflows",
+      "content_hash": "",
+      "last_sent": 1798747274.438941,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "State of LLMs 2026: The Rise of Modular Open-Weight Architectures and Outcome Engines",
+      "normalized_title": "state of llms 2026 the rise of modular open",
+      "content_hash": "",
+      "last_sent": 1798747274.438951,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:state of llms 2026 the rise of modular open": {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "State of LLMs 2026: The Rise of Modular Open-Weight Architectures and Outcome Engines",
+      "normalized_title": "state of llms 2026 the rise of modular open",
+      "content_hash": "",
+      "last_sent": 1798747274.438951,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "title": "GitHub Multi-Agent Architecture: Shared Agentic Memory and HydraFusion Orchestration",
+      "normalized_title": "github multi agent architecture",
+      "content_hash": "",
+      "last_sent": 1798747274.4389892,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:github multi agent architecture": {
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "title": "GitHub Multi-Agent Architecture: Shared Agentic Memory and HydraFusion Orchestration",
+      "normalized_title": "github multi agent architecture",
+      "content_hash": "",
+      "last_sent": 1798747274.4389892,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:autonomous agent economics in regulated environments": {
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "title": "Autonomous Agent Economics in Regulated Environments: Commure Case Study",
+      "normalized_title": "autonomous agent economics in regulated environments",
+      "content_hash": "",
+      "last_sent": 1798747274.439002,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:model security and exfiltration risks in ai test environments": {
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "title": "Model Security and Exfiltration Risks in AI Test Environments",
+      "normalized_title": "model security and exfiltration risks in ai test environments",
+      "content_hash": "",
+      "last_sent": 1798747274.439013,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
