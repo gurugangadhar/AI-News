@@ -4,17 +4,8 @@
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
     "https://openai.com/index/dynamic-weird-machine-programming": 1797530404.6291265,
-    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": 1797488297.234118,
-    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": 1797488297.2341301,
-    "https://latent.space/p/harbor": 1797488297.234159,
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797488297.2341824,
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797616038.009439,
-    "https://latent.space/p/dyno": 1797488297.234145,
     "https://simonwillison.net/2026/Dec/16/datasette-enrichments": 1797530404.6291173,
-    "https://anthropic.com/news/model-hardware-standard-arm": 1797488297.234176,
-    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": 1797488297.234195,
-    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": 1797488297.2342017,
-    "https://simonwillison.net/2026/Dec/16/sighting-420517649": 1797488297.234206,
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": 1797530404.6290133,
     "https://huggingface.co/blog/smolswarm": 1797530404.6290278,
     "https://latent.space/p/top-5-ai-dev-trends-2026": 1797616038.0093913,
@@ -121,15 +112,17 @@
     "https://huggingface.co/papers/2612.21216": 1798575319.9270253,
     "https://huggingface.co/papers/2612.42892": 1798575319.9270418,
     "https://latent.space/p/dailygram": 1798613875.455803,
-    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": 1798613875.455813,
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": 1798700442.0580647,
     "https://huggingface.co/papers/2612.46997": 1798613875.4558246,
     "https://huggingface.co/papers/2612.45943": 1798613875.455834,
-    "https://simonwillison.net/2026/Dec/30/jarvis": 1798613875.4558384,
-    "https://simonwillison.net/2026/Dec/30/amos-wenger": 1798613875.4558432,
+    "https://simonwillison.net/2026/Dec/30/jarvis": 1798700442.0580723,
+    "https://simonwillison.net/2026/Dec/30/amos-wenger": 1798700442.0580785,
     "https://latent.space/p/ainews-gemini-4-breach": 1798673759.6199138,
     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": 1798673759.6199257,
     "https://huggingface.co/papers/2612.45578": 1798673759.6199517,
-    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798673759.6199598
+    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798673759.6199598,
+    "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": 1798700442.0580509,
+    "https://arxiv.org/abs/2612.47207": 1798700442.0580878
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -179,15 +172,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "title:gpt": {
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "normalized_title": "gpt",
-      "content_hash": "",
-      "last_sent": 1797488297.2341013,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
@@ -215,69 +199,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "normalized_title": "gpt",
-      "content_hash": "",
-      "last_sent": 1797488297.2341013,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs": {
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
-      "content_hash": "",
-      "last_sent": 1797488297.2341237,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:google research 2026 asking bold questions accelerating breakthroughs": {
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "normalized_title": "google research 2026 asking bold questions accelerating breakthroughs",
-      "content_hash": "",
-      "last_sent": 1797488297.2341237,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://latent.space/p/harbor": {
-      "url": "https://latent.space/p/harbor",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
-      "content_hash": "",
-      "last_sent": 1797488297.2341506,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how harbor became the standard for ai agent evals alex shaw manifest": {
-      "url": "https://latent.space/p/harbor",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "normalized_title": "how harbor became the standard for ai agent evals alex shaw manifest",
-      "content_hash": "",
-      "last_sent": 1797488297.2341506,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "normalized_title": "how deutsche telekom turns conversation into connection",
-      "content_hash": "",
-      "last_sent": 1797488297.2341788,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how deutsche telekom turns conversation into connection": {
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "normalized_title": "how deutsche telekom turns conversation into connection",
-      "content_hash": "",
-      "last_sent": 1797488297.2341788,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -296,24 +217,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://latent.space/p/dyno": {
-      "url": "https://latent.space/p/dyno",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "normalized_title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
-      "content_hash": "",
-      "last_sent": 1797488297.2341352,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:a gpu for biology adrian veres sam sinai dyno therapeutics": {
-      "url": "https://latent.space/p/dyno",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "normalized_title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
-      "content_hash": "",
-      "last_sent": 1797488297.2341352,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
       "title": "datasette-enrichments 0.7a0",
@@ -329,78 +232,6 @@
       "normalized_title": "datasette enrichments",
       "content_hash": "",
       "last_sent": 1797572583.0137837,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://anthropic.com/news/model-hardware-standard-arm": {
-      "url": "https://anthropic.com/news/model-hardware-standard-arm",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "normalized_title": "advancing the model hardware standard with arm",
-      "content_hash": "",
-      "last_sent": 1797488297.2341733,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:advancing the model hardware standard with arm": {
-      "url": "https://anthropic.com/news/model-hardware-standard-arm",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "normalized_title": "advancing the model hardware standard with arm",
-      "content_hash": "",
-      "last_sent": 1797488297.2341733,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "normalized_title": "how brex is testing daybreak to speed up security reviews",
-      "content_hash": "",
-      "last_sent": 1797488297.234191,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:how brex is testing daybreak to speed up security reviews": {
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "normalized_title": "how brex is testing daybreak to speed up security reviews",
-      "content_hash": "",
-      "last_sent": 1797488297.234191,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": {
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "title": "xkcd 3338: Internet Friends",
-      "normalized_title": "xkcd 3338",
-      "content_hash": "",
-      "last_sent": 1797488297.2341988,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:xkcd 3338": {
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "title": "xkcd 3338: Internet Friends",
-      "normalized_title": "xkcd 3338",
-      "content_hash": "",
-      "last_sent": 1797488297.2341988,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/16/sighting-420517649": {
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "title": "California Brown Pelican",
-      "normalized_title": "california brown pelican",
-      "content_hash": "",
-      "last_sent": 1797488297.2342038,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:california brown pelican": {
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "title": "California Brown Pelican",
-      "normalized_title": "california brown pelican",
-      "content_hash": "",
-      "last_sent": 1797488297.2342038,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2317,7 +2148,7 @@
       "title": "Datasette video advent calendar retrospective",
       "normalized_title": "datasette video advent calendar retrospective",
       "content_hash": "",
-      "last_sent": 1798613875.4558089,
+      "last_sent": 1798700442.0580587,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2326,7 +2157,7 @@
       "title": "Datasette video advent calendar retrospective",
       "normalized_title": "datasette video advent calendar retrospective",
       "content_hash": "",
-      "last_sent": 1798613875.4558089,
+      "last_sent": 1798700442.0580587,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2371,7 +2202,7 @@
       "title": "Jarvis",
       "normalized_title": "jarvis",
       "content_hash": "",
-      "last_sent": 1798613875.455837,
+      "last_sent": 1798700442.0580695,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2380,7 +2211,7 @@
       "title": "Jarvis",
       "normalized_title": "jarvis",
       "content_hash": "",
-      "last_sent": 1798613875.455837,
+      "last_sent": 1798700442.0580695,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2389,7 +2220,7 @@
       "title": "Quoting Amos Wenger",
       "normalized_title": "quoting amos wenger",
       "content_hash": "",
-      "last_sent": 1798613875.4558408,
+      "last_sent": 1798700442.0580754,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2398,7 +2229,7 @@
       "title": "Quoting Amos Wenger",
       "normalized_title": "quoting amos wenger",
       "content_hash": "",
-      "last_sent": 1798613875.4558408,
+      "last_sent": 1798700442.0580754,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2471,6 +2302,42 @@
       "normalized_title": "quoting helen toner",
       "content_hash": "",
       "last_sent": 1798673759.6199572,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": {
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "normalized_title": "alibaba ships the 3 image model",
+      "content_hash": "",
+      "last_sent": 1798700442.058025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:alibaba ships the 3 image model": {
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "normalized_title": "alibaba ships the 3 image model",
+      "content_hash": "",
+      "last_sent": 1798700442.058025,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://arxiv.org/abs/2612.47207": {
+      "url": "https://arxiv.org/abs/2612.47207",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "normalized_title": "executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "content_hash": "",
+      "last_sent": 1798700442.0580819,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:executable guideline graphs improve large language model decision making in acute myeloid leukaemia": {
+      "url": "https://arxiv.org/abs/2612.47207",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "normalized_title": "executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "content_hash": "",
+      "last_sent": 1798700442.0580819,
       "digest_type": "morning",
       "score": 0.0
     }
