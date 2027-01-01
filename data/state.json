@@ -2,9 +2,7 @@
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
-    "https://github.com/ccch1mneyyy/dsh-Go": 1798529432.4178042,
-    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": 1797616038.009439,
-    "https://latent.space/p/top-5-ai-dev-trends-2026": 1797616038.0093913,
+    "https://github.com/ccch1mneyyy/dsh-Go": 1798834238.5465968,
     "https://latent.space/p/ainews-claude-conjectures": 1797658381.5572171,
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797658381.557244,
     "https://huggingface.co/blog/allenai/molmo3-vllm": 1797658381.5573163,
@@ -12,9 +10,6 @@
     "https://latent.space/p/atlassian": 1797700456.441826,
     "https://huggingface.co/blog/qwen4-harness-adapters": 1797700456.4418418,
     "https://openai.com/index/how-we-built-intelligent-ui": 1797700456.4418523,
-    "https://anthropic.com/conjectures": 1797616038.0094604,
-    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": 1797616038.0094743,
-    "https://simonwillison.net/2026/Dec/18/hang-xu": 1797616038.009481,
     "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": 1797744507.3618703,
     "https://openai.com/index/human-oversight-of-ai-research": 1797744507.361886,
     "https://anthropic.com/news/expanding-safeguards-ai-research": 1797658381.5572913,
@@ -110,16 +105,18 @@
     "https://simonwillison.net/2026/Dec/30/helen-toner": 1798788253.3734002,
     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": 1798788253.3733644,
     "https://arxiv.org/abs/2612.47207": 1798700442.0580878,
-    "https://huggingface.co/blog/agentic-resource-discovery": 1798747274.4389188,
+    "https://huggingface.co/blog/agentic-resource-discovery": 1798834238.54655,
     "https://huggingface.co/papers/2612.29415": 1798747274.4389343,
     "https://huggingface.co/papers/2612.49042": 1798747274.4389462,
-    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798747274.4389803,
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798834238.5465674,
     "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": 1798747274.4389966,
     "https://latent.space/p/ainews-grok-5": 1798788253.3733478,
     "https://latent.space/p/2026-recap": 1798788253.373376,
     "https://simonwillison.net/2026/Dec/31/unkernel": 1798788253.3733828,
     "https://simonwillison.net/2026/Dec/31/grok-5-river-1": 1798788253.373389,
-    "https://simonwillison.net/2027/Jan/1/ben-collins": 1798788253.373395
+    "https://simonwillison.net/2027/Jan/1/ben-collins": 1798788253.373395,
+    "https://huggingface.co/papers/2612.48539": 1798834238.546579,
+    "https://arxiv.org/abs/2612.49216": 1798834238.5465884
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -171,46 +168,10 @@
     },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
+      "title": "ccch1mneyyy/dsh-Go (88,682 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798529432.4177988,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
-      "content_hash": "",
-      "last_sent": 1797616038.0094323,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1": {
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "normalized_title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
-      "content_hash": "",
-      "last_sent": 1797616038.0094323,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/top-5-ai-dev-trends-2026": {
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "normalized_title": "top 5 ai software development trends of 2026",
-      "content_hash": "",
-      "last_sent": 1797616038.0093675,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:top 5 ai software development trends of 2026": {
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "normalized_title": "top 5 ai software development trends of 2026",
-      "content_hash": "",
-      "last_sent": 1797616038.0093675,
+      "last_sent": 1798834238.5465927,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -337,60 +298,6 @@
       "normalized_title": "how we built intelligent ui in chatgpt",
       "content_hash": "",
       "last_sent": 1797700456.441848,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://anthropic.com/conjectures": {
-      "url": "https://anthropic.com/conjectures",
-      "title": "Introducing Claude Conjectures",
-      "normalized_title": "introducing claude conjectures",
-      "content_hash": "",
-      "last_sent": 1797616038.0094576,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:introducing claude conjectures": {
-      "url": "https://anthropic.com/conjectures",
-      "title": "Introducing Claude Conjectures",
-      "normalized_title": "introducing claude conjectures",
-      "content_hash": "",
-      "last_sent": 1797616038.0094576,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "title": "llm-openai-via-codex 0.1a1",
-      "normalized_title": "llm openai via",
-      "content_hash": "",
-      "last_sent": 1797616038.009469,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:llm openai via": {
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "title": "llm-openai-via-codex 0.1a1",
-      "normalized_title": "llm openai via",
-      "content_hash": "",
-      "last_sent": 1797616038.009469,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/18/hang-xu": {
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
-      "title": "Quoting Hang Xu",
-      "normalized_title": "quoting hang xu",
-      "content_hash": "",
-      "last_sent": 1797616038.009478,
-      "digest_type": "evening",
-      "score": 0.0
-    },
-    "title:quoting hang xu": {
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
-      "title": "Quoting Hang Xu",
-      "normalized_title": "quoting hang xu",
-      "content_hash": "",
-      "last_sent": 1797616038.009478,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -1557,11 +1464,11 @@
     },
     "title:ccch1mneyyy dsh": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "title": "ccch1mneyyy/dsh-Go (83,872 stars)",
+      "title": "ccch1mneyyy/dsh-Go (88,682 stars)",
       "normalized_title": "ccch1mneyyy dsh",
       "content_hash": "",
-      "last_sent": 1798529432.4177988,
-      "digest_type": "morning",
+      "last_sent": 1798834238.5465927,
+      "digest_type": "evening",
       "score": 0.0
     },
     "https://simonwillison.net/2026/Dec/25/datasette-sparklines": {
@@ -2115,10 +2022,10 @@
     },
     "https://huggingface.co/blog/agentic-resource-discovery": {
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "title": "Agentic Resource Discovery 1.0 & Banyan: Open Protocol for Runtime Tool and Data Resolution",
-      "normalized_title": "agentic resource discovery 1 0 banyan",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "normalized_title": "agentic resource discovery 1 0 and banyan connecting agents to the world s open data",
       "content_hash": "",
-      "last_sent": 1798747274.4388962,
+      "last_sent": 1798834238.5465324,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2169,10 +2076,10 @@
     },
     "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
       "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-      "title": "State of LLMs 2026: The Rise of Modular Open-Weight Architectures and Outcome Engines",
-      "normalized_title": "state of llms 2026 the rise of modular open",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "normalized_title": "the state of llms 2026 what changed what worked and what s next",
       "content_hash": "",
-      "last_sent": 1798747274.438951,
+      "last_sent": 1798834238.546558,
       "digest_type": "evening",
       "score": 0.0
     },
@@ -2309,6 +2216,60 @@
       "content_hash": "",
       "last_sent": 1798788253.3733926,
       "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:agentic resource discovery 1 0 and banyan connecting agents to the world s open data": {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "normalized_title": "agentic resource discovery 1 0 and banyan connecting agents to the world s open data",
+      "content_hash": "",
+      "last_sent": 1798834238.5465324,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:the state of llms 2026 what changed what worked and what s next": {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "normalized_title": "the state of llms 2026 what changed what worked and what s next",
+      "content_hash": "",
+      "last_sent": 1798834238.546558,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://huggingface.co/papers/2612.48539": {
+      "url": "https://huggingface.co/papers/2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction (1 upvotes)",
+      "normalized_title": "reconviagen agent enhancing open",
+      "content_hash": "",
+      "last_sent": 1798834238.5465736,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:reconviagen agent enhancing open": {
+      "url": "https://huggingface.co/papers/2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction (1 upvotes)",
+      "normalized_title": "reconviagen agent enhancing open",
+      "content_hash": "",
+      "last_sent": 1798834238.5465736,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://arxiv.org/abs/2612.49216": {
+      "url": "https://arxiv.org/abs/2612.49216",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "normalized_title": "slmcoach context adaptive lm head caching with cross",
+      "content_hash": "",
+      "last_sent": 1798834238.5465837,
+      "digest_type": "evening",
+      "score": 0.0
+    },
+    "title:slmcoach context adaptive lm head caching with cross": {
+      "url": "https://arxiv.org/abs/2612.49216",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "normalized_title": "slmcoach context adaptive lm head caching with cross",
+      "content_hash": "",
+      "last_sent": 1798834238.5465837,
+      "digest_type": "evening",
       "score": 0.0
     }
   }
