@@ -8,12 +8,6 @@
     "https://latent.space/p/ainews-claude-conjectures": 1797658381.5572171,
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797658381.557244,
     "https://huggingface.co/blog/allenai/molmo3-vllm": 1797658381.5573163,
-    "https://huggingface.co/papers/2612.29160": 1797572583.0137584,
-    "https://openai.com/business/customer-stories/perfectted": 1797572583.0137794,
-    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": 1797572583.0137925,
-    "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797572583.013806,
-    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797572583.0138123,
-    "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797572583.0138218,
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": 1797700456.4417822,
     "https://latent.space/p/atlassian": 1797700456.441826,
     "https://huggingface.co/blog/qwen4-harness-adapters": 1797700456.4418418,
@@ -113,14 +107,19 @@
     "https://latent.space/p/ainews-gemini-4-breach": 1798673759.6199138,
     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": 1798747274.439008,
     "https://huggingface.co/papers/2612.45578": 1798673759.6199517,
-    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798747274.4390192,
-    "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": 1798700442.0580509,
+    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798788253.3734002,
+    "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": 1798788253.3733644,
     "https://arxiv.org/abs/2612.47207": 1798700442.0580878,
     "https://huggingface.co/blog/agentic-resource-discovery": 1798747274.4389188,
     "https://huggingface.co/papers/2612.29415": 1798747274.4389343,
     "https://huggingface.co/papers/2612.49042": 1798747274.4389462,
     "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798747274.4389803,
-    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": 1798747274.4389966
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": 1798747274.4389966,
+    "https://latent.space/p/ainews-grok-5": 1798788253.3733478,
+    "https://latent.space/p/2026-recap": 1798788253.373376,
+    "https://simonwillison.net/2026/Dec/31/unkernel": 1798788253.3733828,
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": 1798788253.373389,
+    "https://simonwillison.net/2027/Jan/1/ben-collins": 1798788253.373395
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -197,15 +196,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "title:datasette enrichments": {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "normalized_title": "datasette enrichments",
-      "content_hash": "",
-      "last_sent": 1797572583.0137837,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://latent.space/p/top-5-ai-dev-trends-2026": {
       "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
       "title": "Top 5 AI Software Development Trends of 2026",
@@ -275,105 +265,6 @@
       "normalized_title": "adding segmentation and text",
       "content_hash": "",
       "last_sent": 1797658381.557311,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/papers/2612.29160": {
-      "url": "https://huggingface.co/papers/2612.29160",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices (2 upvotes)",
-      "normalized_title": "espa an efficient and secure personal assistant powered by trillion",
-      "content_hash": "",
-      "last_sent": 1797572583.0137506,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:espa an efficient and secure personal assistant powered by trillion": {
-      "url": "https://huggingface.co/papers/2612.29160",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices (2 upvotes)",
-      "normalized_title": "espa an efficient and secure personal assistant powered by trillion",
-      "content_hash": "",
-      "last_sent": 1797572583.0137506,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://openai.com/business/customer-stories/perfectted": {
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "normalized_title": "perfectted is making ai everyone s advantage",
-      "content_hash": "",
-      "last_sent": 1797572583.0137744,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:perfectted is making ai everyone s advantage": {
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "normalized_title": "perfectted is making ai everyone s advantage",
-      "content_hash": "",
-      "last_sent": 1797572583.0137744,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "normalized_title": "datasette enrichments",
-      "content_hash": "",
-      "last_sent": 1797572583.0137837,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "title": "Quoting Gilad Edelman",
-      "normalized_title": "quoting gilad edelman",
-      "content_hash": "",
-      "last_sent": 1797572583.0138025,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:quoting gilad edelman": {
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "title": "Quoting Gilad Edelman",
-      "normalized_title": "quoting gilad edelman",
-      "content_hash": "",
-      "last_sent": 1797572583.0138025,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
-      "title": "UK mountains in the Grand Canyon",
-      "normalized_title": "uk mountains in the grand canyon",
-      "content_hash": "",
-      "last_sent": 1797572583.013809,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:uk mountains in the grand canyon": {
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
-      "title": "UK mountains in the Grand Canyon",
-      "normalized_title": "uk mountains in the grand canyon",
-      "content_hash": "",
-      "last_sent": 1797572583.013809,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/17/datasette-paper": {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "normalized_title": "datasette paper collaborative markdown documents inside of datasette",
-      "content_hash": "",
-      "last_sent": 1797572583.0138168,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:datasette paper collaborative markdown documents inside of datasette": {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "normalized_title": "datasette paper collaborative markdown documents inside of datasette",
-      "content_hash": "",
-      "last_sent": 1797572583.0138168,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2170,11 +2061,11 @@
     },
     "https://simonwillison.net/2026/Dec/30/helen-toner": {
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
-      "title": "Model Security and Exfiltration Risks in AI Test Environments",
-      "normalized_title": "model security and exfiltration risks in ai test environments",
+      "title": "Quoting Helen Toner",
+      "normalized_title": "quoting helen toner",
       "content_hash": "",
-      "last_sent": 1798747274.439013,
-      "digest_type": "evening",
+      "last_sent": 1798788253.3733976,
+      "digest_type": "morning",
       "score": 0.0
     },
     "title:quoting helen toner": {
@@ -2182,7 +2073,7 @@
       "title": "Quoting Helen Toner",
       "normalized_title": "quoting helen toner",
       "content_hash": "",
-      "last_sent": 1798673759.6199572,
+      "last_sent": 1798788253.3733976,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2191,7 +2082,7 @@
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "normalized_title": "alibaba ships the 3 image model",
       "content_hash": "",
-      "last_sent": 1798700442.058025,
+      "last_sent": 1798788253.3733573,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2200,7 +2091,7 @@
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "normalized_title": "alibaba ships the 3 image model",
       "content_hash": "",
-      "last_sent": 1798700442.058025,
+      "last_sent": 1798788253.3733573,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2328,6 +2219,96 @@
       "content_hash": "",
       "last_sent": 1798747274.439013,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://latent.space/p/ainews-grok-5": {
+      "url": "https://latent.space/p/ainews-grok-5",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "normalized_title": "grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research",
+      "content_hash": "",
+      "last_sent": 1798788253.373324,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research": {
+      "url": "https://latent.space/p/ainews-grok-5",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "normalized_title": "grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research",
+      "content_hash": "",
+      "last_sent": 1798788253.373324,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://latent.space/p/2026-recap": {
+      "url": "https://latent.space/p/2026-recap",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "normalized_title": "creating luck and latent space ft gergely orosz and 2026 greatest hits",
+      "content_hash": "",
+      "last_sent": 1798788253.3733706,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:creating luck and latent space ft gergely orosz and 2026 greatest hits": {
+      "url": "https://latent.space/p/2026-recap",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "normalized_title": "creating luck and latent space ft gergely orosz and 2026 greatest hits",
+      "content_hash": "",
+      "last_sent": 1798788253.3733706,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/31/unkernel": {
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "title": "unkernel",
+      "normalized_title": "unkernel",
+      "content_hash": "",
+      "last_sent": 1798788253.373381,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:unkernel": {
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "title": "unkernel",
+      "normalized_title": "unkernel",
+      "content_hash": "",
+      "last_sent": 1798788253.373381,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "title": "Grok 5 and River-1-Base",
+      "normalized_title": "grok 5 and river 1",
+      "content_hash": "",
+      "last_sent": 1798788253.3733854,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:grok 5 and river 1": {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "title": "Grok 5 and River-1-Base",
+      "normalized_title": "grok 5 and river 1",
+      "content_hash": "",
+      "last_sent": 1798788253.3733854,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2027/Jan/1/ben-collins": {
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "title": "Quoting Ben Collins",
+      "normalized_title": "quoting ben collins",
+      "content_hash": "",
+      "last_sent": 1798788253.3733926,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:quoting ben collins": {
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "title": "Quoting Ben Collins",
+      "normalized_title": "quoting ben collins",
+      "content_hash": "",
+      "last_sent": 1798788253.3733926,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
