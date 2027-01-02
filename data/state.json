@@ -1,21 +1,15 @@
 {
   "seenArticles": {
     "https://github.com/codewhale-hq/Codewhale": 1797787652.649728,
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": 1797658381.5573354,
     "https://github.com/ccch1mneyyy/dsh-Go": 1798834238.5465968,
-    "https://latent.space/p/ainews-claude-conjectures": 1797658381.5572171,
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797658381.557244,
-    "https://huggingface.co/blog/allenai/molmo3-vllm": 1797658381.5573163,
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": 1797700456.4417822,
     "https://latent.space/p/atlassian": 1797700456.441826,
     "https://huggingface.co/blog/qwen4-harness-adapters": 1797700456.4418418,
     "https://openai.com/index/how-we-built-intelligent-ui": 1797700456.4418523,
     "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": 1797744507.3618703,
     "https://openai.com/index/human-oversight-of-ai-research": 1797744507.361886,
-    "https://anthropic.com/news/expanding-safeguards-ai-research": 1797658381.5572913,
     "https://latent.space/p/databricks-unity-ontology": 1797744507.3619106,
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797744507.361943,
-    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797658381.5573604,
     "https://latent.space/p/ainews-gpt-live-1-2": 1797787652.6496928,
     "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797787652.6497085,
     "https://research.google/blog/mathematical-proof-discovery-with-gemini": 1797787652.6497188,
@@ -110,13 +104,15 @@
     "https://huggingface.co/papers/2612.49042": 1798747274.4389462,
     "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798834238.5465674,
     "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": 1798747274.4389966,
-    "https://latent.space/p/ainews-grok-5": 1798788253.3733478,
-    "https://latent.space/p/2026-recap": 1798788253.373376,
-    "https://simonwillison.net/2026/Dec/31/unkernel": 1798788253.3733828,
-    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": 1798788253.373389,
+    "https://latent.space/p/ainews-grok-5": 1798872930.6979504,
+    "https://latent.space/p/2026-recap": 1798872930.6979666,
+    "https://simonwillison.net/2026/Dec/31/unkernel": 1798872930.697981,
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": 1798872930.6979873,
     "https://simonwillison.net/2027/Jan/1/ben-collins": 1798788253.373395,
     "https://huggingface.co/papers/2612.48539": 1798834238.546579,
-    "https://arxiv.org/abs/2612.49216": 1798834238.5465884
+    "https://arxiv.org/abs/2612.49216": 1798834238.5465884,
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": 1798872930.6979759,
+    "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756": 1798872930.6979933
   },
   "seenTweets": {},
   "seenVideos": {},
@@ -148,24 +144,6 @@
       "digest_type": "evening",
       "score": 0.0
     },
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "normalized_title": "into the omniverse",
-      "content_hash": "",
-      "last_sent": 1797658381.557328,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:into the omniverse": {
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "normalized_title": "into the omniverse",
-      "content_hash": "",
-      "last_sent": 1797658381.557328,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://github.com/ccch1mneyyy/dsh-Go": {
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "title": "ccch1mneyyy/dsh-Go (88,682 stars)",
@@ -173,60 +151,6 @@
       "content_hash": "",
       "last_sent": 1798834238.5465927,
       "digest_type": "evening",
-      "score": 0.0
-    },
-    "https://latent.space/p/ainews-claude-conjectures": {
-      "url": "https://latent.space/p/ainews-claude-conjectures",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
-      "content_hash": "",
-      "last_sent": 1797658381.5571783,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:claude conjectures up to 100m to test hypotheses from 2 3 million ai": {
-      "url": "https://latent.space/p/ainews-claude-conjectures",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "normalized_title": "claude conjectures up to 100m to test hypotheses from 2 3 million ai",
-      "content_hash": "",
-      "last_sent": 1797658381.5571783,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
-      "content_hash": "",
-      "last_sent": 1797658381.5572352,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:arabic asr with nvidia nemotron 3 5 transcribe": {
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "normalized_title": "arabic asr with nvidia nemotron 3 5 transcribe",
-      "content_hash": "",
-      "last_sent": 1797658381.5572352,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://huggingface.co/blog/allenai/molmo3-vllm": {
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "normalized_title": "adding segmentation and text",
-      "content_hash": "",
-      "last_sent": 1797658381.557311,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:adding segmentation and text": {
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "normalized_title": "adding segmentation and text",
-      "content_hash": "",
-      "last_sent": 1797658381.557311,
-      "digest_type": "morning",
       "score": 0.0
     },
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
@@ -337,24 +261,6 @@
       "digest_type": "morning",
       "score": 0.0
     },
-    "https://anthropic.com/news/expanding-safeguards-ai-research": {
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "normalized_title": "expanding our safeguards on ai research",
-      "content_hash": "",
-      "last_sent": 1797658381.5572858,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:expanding our safeguards on ai research": {
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "normalized_title": "expanding our safeguards on ai research",
-      "content_hash": "",
-      "last_sent": 1797658381.5572858,
-      "digest_type": "morning",
-      "score": 0.0
-    },
     "https://latent.space/p/databricks-unity-ontology": {
       "url": "https://latent.space/p/databricks-unity-ontology",
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
@@ -388,24 +294,6 @@
       "normalized_title": "search open data portals and import data into datasette",
       "content_hash": "",
       "last_sent": 1797744507.3619375,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": {
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "normalized_title": "ijson",
-      "content_hash": "",
-      "last_sent": 1797658381.5573564,
-      "digest_type": "morning",
-      "score": 0.0
-    },
-    "title:ijson": {
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "normalized_title": "ijson",
-      "content_hash": "",
-      "last_sent": 1797658381.5573564,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2133,7 +2021,7 @@
       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
       "normalized_title": "grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research",
       "content_hash": "",
-      "last_sent": 1798788253.373324,
+      "last_sent": 1798872930.6979218,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2142,7 +2030,7 @@
       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
       "normalized_title": "grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research",
       "content_hash": "",
-      "last_sent": 1798788253.373324,
+      "last_sent": 1798872930.6979218,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2151,7 +2039,7 @@
       "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "normalized_title": "creating luck and latent space ft gergely orosz and 2026 greatest hits",
       "content_hash": "",
-      "last_sent": 1798788253.3733706,
+      "last_sent": 1798872930.6979604,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2160,7 +2048,7 @@
       "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "normalized_title": "creating luck and latent space ft gergely orosz and 2026 greatest hits",
       "content_hash": "",
-      "last_sent": 1798788253.3733706,
+      "last_sent": 1798872930.6979604,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2169,7 +2057,7 @@
       "title": "unkernel",
       "normalized_title": "unkernel",
       "content_hash": "",
-      "last_sent": 1798788253.373381,
+      "last_sent": 1798872930.6979792,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2178,7 +2066,7 @@
       "title": "unkernel",
       "normalized_title": "unkernel",
       "content_hash": "",
-      "last_sent": 1798788253.373381,
+      "last_sent": 1798872930.6979792,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2187,7 +2075,7 @@
       "title": "Grok 5 and River-1-Base",
       "normalized_title": "grok 5 and river 1",
       "content_hash": "",
-      "last_sent": 1798788253.3733854,
+      "last_sent": 1798872930.697984,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2196,7 +2084,7 @@
       "title": "Grok 5 and River-1-Base",
       "normalized_title": "grok 5 and river 1",
       "content_hash": "",
-      "last_sent": 1798788253.3733854,
+      "last_sent": 1798872930.697984,
       "digest_type": "morning",
       "score": 0.0
     },
@@ -2270,6 +2158,42 @@
       "content_hash": "",
       "last_sent": 1798834238.5465837,
       "digest_type": "evening",
+      "score": 0.0
+    },
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "normalized_title": "2026 in llms",
+      "content_hash": "",
+      "last_sent": 1798872930.6979725,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:2026 in llms": {
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "normalized_title": "2026 in llms",
+      "content_hash": "",
+      "last_sent": 1798872930.6979725,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756": {
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "title": "My AI Predictions for 2027",
+      "normalized_title": "my ai predictions for 2027",
+      "content_hash": "",
+      "last_sent": 1798872930.6979907,
+      "digest_type": "morning",
+      "score": 0.0
+    },
+    "title:my ai predictions for 2027": {
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "title": "My AI Predictions for 2027",
+      "normalized_title": "my ai predictions for 2027",
+      "content_hash": "",
+      "last_sent": 1798872930.6979907,
+      "digest_type": "morning",
       "score": 0.0
     }
   }
